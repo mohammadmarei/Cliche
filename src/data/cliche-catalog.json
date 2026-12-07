@@ -1,0 +1,2979 @@
+{
+  "importedAt": "2026-12-07T13:23:51.458Z",
+  "source": "https://www.cliche.ps",
+  "categories": [
+    {
+      "id": "1",
+      "name": {
+        "en": "Bags",
+        "ar": "حقائب"
+      }
+    },
+    {
+      "id": "3",
+      "name": {
+        "en": "Posters",
+        "ar": "بوسترات"
+      }
+    },
+    {
+      "id": "28",
+      "name": {
+        "en": "GOWNS",
+        "ar": "ارواب تخرج"
+      }
+    },
+    {
+      "id": "29",
+      "name": {
+        "en": "Planners & Journals",
+        "ar": "دفاتر التنظيم والكتابة"
+      }
+    },
+    {
+      "id": "30",
+      "name": {
+        "en": "Drinkware",
+        "ar": "الزجاجات والأكواب"
+      }
+    },
+    {
+      "id": "32",
+      "name": {
+        "en": "T-Shirts",
+        "ar": "تيشيرتات"
+      }
+    },
+    {
+      "id": "33",
+      "name": {
+        "en": "Kids’ Clothing",
+        "ar": "ملابس الأطفال"
+      }
+    },
+    {
+      "id": "34",
+      "name": {
+        "en": "Packages",
+        "ar": "باكيجات"
+      }
+    },
+    {
+      "id": "35",
+      "name": {
+        "en": "Kuffiyeh",
+        "ar": "كوفية"
+      }
+    },
+    {
+      "id": "37",
+      "name": {
+        "en": "Hoodies",
+        "ar": "هوديز"
+      }
+    },
+    {
+      "id": "38",
+      "name": {
+        "en": "Caps",
+        "ar": "طواقي"
+      }
+    },
+    {
+      "id": "39",
+      "name": {
+        "en": "coasters",
+        "ar": "كوسترات"
+      }
+    },
+    {
+      "id": "40",
+      "name": {
+        "en": "Magnets",
+        "ar": "مغناطيسات"
+      }
+    },
+    {
+      "id": "41",
+      "name": {
+        "en": "Charms",
+        "ar": "تعليقات"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "e390d64b41ea7e31c2306aec03d85e04",
+      "categoryId": "1",
+      "category": "Bags",
+      "price": 30,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755687236_tote%20bag.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "Tarweeda Tote Bag",
+        "ar": "حقيبة قماشية: ترويدة"
+      },
+      "description": {
+        "en": "Designed to be carried in silence… just like the Tarweeda, the whisper that opened women's songs and carried the homeland's messages between the lines. In every stitch, there is a story.",
+        "ar": "صُمّمت لتُحمل بصمت… تمامًا كالترويدة، تلك الهمسة التي كانت تفتتح أغاني النساء وتنقل رسائل الوطن بين السطور. في كل غرزة، حكاية."
+      }
+    },
+    {
+      "id": "21bcb12e86631ba445157e377cbbad74",
+      "categoryId": "1",
+      "category": "Bags",
+      "price": 55,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783846789_WhatsApp%20Image%202026-07-12%20at%2011.56.43%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783846797_WhatsApp%20Image%202026-07-12%20at%2011.56.43%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783846802_WhatsApp%20Image%202026-07-12%20at%2011.56.51%20AM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Palestinian Watermelon Wallet large",
+        "ar": "محفظة بطيخة فلسطينية كبير"
+      },
+      "description": {
+        "en": "A watermelon-shaped wallet inspired by the colors of Palestinian identity, featuring patterns inspired by traditional Palestinian embroidery.",
+        "ar": "محفظة بتصميم بطيخة مستوحى من ألوان الهوية الفلسطينية، مزينة بنقوش مستوحاة من التطريز الفلسطيني التقليدي.A watermelon-shaped wallet inspired by the colors of Palestinian identity, featuring patterns inspired by traditional Palestinian embroidery."
+      }
+    },
+    {
+      "id": "e983e3b3189dd07a64601f20269bde92",
+      "categoryId": "1",
+      "category": "Bags",
+      "price": 25,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783846900_WhatsApp%20Image%202026-07-12%20at%2011.56.58%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783846907_WhatsApp%20Image%202026-07-12%20at%2011.56.58%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783846907_WhatsApp%20Image%202026-07-12%20at%2011.56.51%20AM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Palestinian Watermelon Wallet Small",
+        "ar": "محفظة بطيخة فلسطينية صغير"
+      },
+      "description": {
+        "en": "A watermelon-shaped wallet inspired by the colors of Palestinian identity, featuring patterns inspired by traditional Palestinian embroidery.",
+        "ar": "محفظة بتصميم بطيخة مستوحى من ألوان الهوية الفلسطينية، مزينة بنقوش مستوحاة من التطريز الفلسطيني التقليدي.A watermelon-shaped wallet inspired by the colors of Palestinian identity, featuring patterns inspired by traditional Palestinian embroidery."
+      }
+    },
+    {
+      "id": "c9f8e8992bfa0431091cd3b854fef4b8",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784023760_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 19,
+      "name": {
+        "en": "Rick and Morty Poster",
+        "ar": "بوستر ريك ومورتي"
+      },
+      "description": {
+        "en": "From the heart of the multiverse… to a galaxy that looks like us. A \"Rick and Morty\" poster with a unique Palestinian design, combining the madness of science fiction with the spirit of the land.",
+        "ar": "من قلب الأكوان المتعددة… لمجرة بتشبهنـا. بوستر \"ريك ومورتي\" بتصميم فلسطيني فريد، بيجمع بين جنون الخيال العلمي وروح الأرض."
+      }
+    },
+    {
+      "id": "33a3f52163e4a9a6fc2e31ef872d28d5",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784023740_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "Stranger Things Poster",
+        "ar": "بوستر: أشياء غريبة"
+      },
+      "description": {
+        "en": "For lovers of mystery and upside-down worlds… This poster is inspired by the atmosphere of the series *Stranger Things*, but with the spirit of an artistic design that carries a distinctive Arab touch.",
+        "ar": "لعشاق الغموض والعوالم المقلوبة… هذا البوستر مستوحى من أجواء مسلسل \"أشياء غريبة\"، لكن بروح تصميم فني يحمل لمسة عربية مميزة."
+      }
+    },
+    {
+      "id": "5650ee18ef560fd4783e82368b69c3ed",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783856955_WhatsApp%20Image%202026-07-12%20at%202.32.29%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "The Weeknd \"Akher Al-Usbou'\" Poster",
+        "ar": "بوستر: اخر الاسبوع (The Weeknd)"
+      },
+      "description": {
+        "en": "When a global pop star meets the art of the classic Arab poster… The \"Akher Al-Usbou'\" poster is a visual reimagining of The Weeknd with an authentic Arab touch.",
+        "ar": "عندما يلتقي نجم البوب العالمي بفن البوستر العربي الكلاسيكي… بوستر \"آخر الأسبوع\" هو إعادة تخيّل بصرية لـThe Weeknd بلمسة عربية أصيلة."
+      }
+    },
+    {
+      "id": "58a71dff74b98d1f237aa9bd50bda216",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784024716_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Billie Eilish Poster",
+        "ar": "بوستر بيلي عايليش"
+      },
+      "description": {
+        "en": "A poster inspired by Billie Eilish, featuring a bold contemporary design that combines her image with vibrant colors and graphic elements inspired by music and modern pop culture.",
+        "ar": "بوستر مستوحى من الفنانة بيلي عايليش، بتصميم عصري وجريء يجمع بين صورتها وألوان نابضة وتفاصيل غرافيكية مستوحاة من عالم الموسيقى والثقافة المعاصرة."
+      }
+    },
+    {
+      "id": "2412ccde4b050a26d45e89afa971bd22",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784024924_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Ghassan Kanafani Poster",
+        "ar": "بوستر غسان كنفاني"
+      },
+      "description": {
+        "en": "A poster inspired by Palestinian writer and intellectual Ghassan Kanafani, featuring a classic visual style that celebrates his literary and cultural legacy.",
+        "ar": "بوستر مستوحى من الكاتب والمناضل الفلسطيني غسان كنفاني، بتصميم بصري يحمل طابعًا كلاسيكيًا ويحتفي بإرثه الأدبي والثقافي الفلسطيني."
+      }
+    },
+    {
+      "id": "efc780003e10de44844d5c679f4b8b41",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784025038_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Lana Del Rey Poster",
+        "ar": "بوستر لانا دل راي"
+      },
+      "description": {
+        "en": "A poster inspired by Lana Del Rey, featuring a bold artistic design that combines her image with layered visual elements, dark tones, and striking red accents.",
+        "ar": "بوستر مستوحى من الفنانة لانا دل راي، بتصميم فني جريء يجمع بين صورتها وعناصر بصرية متداخلة بألوان داكنة ولمسات حمراء."
+      }
+    },
+    {
+      "id": "c80c376e5bc1b4be08f5033feb42fdb3",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784025178_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Ziad Al Rahbani Poster",
+        "ar": "بوستر زياد الرحباني"
+      },
+      "description": {
+        "en": "A poster inspired by artist and musician Ziad Al Rahbani, featuring a vintage postage-stamp-inspired design that celebrates his distinctive presence in Arab music and theatre.",
+        "ar": "بوستر مستوحى من الفنان والموسيقي زياد الرحباني، بتصميم فني يحاكي طابع الطوابع البريدية الكلاسيكية ويحتفي بحضوره المميز في الموسيقى والمسرح العربي."
+      }
+    },
+    {
+      "id": "e11d9eeadcdd46ab20fcf6ee46adc88e",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784025315_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(7).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Taylor Swift Poster",
+        "ar": "بوستر تايلور سويفت"
+      },
+      "description": {
+        "en": "A poster inspired by Taylor Swift, featuring an artistic design that combines her image with visual elements inspired by music and contemporary pop culture.",
+        "ar": "بوستر مستوحى من الفنانة تايلور سويفت، بتصميم فني يجمع بين صورتها والعناصر البصرية المستوحاة من عالم الموسيقى والثقافة المعاصرة."
+      }
+    },
+    {
+      "id": "8ab51c43ea9b83c7c786c968df8a892a",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784026700_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(5).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Cairokee Poster",
+        "ar": "بوستر كايروكي"
+      },
+      "description": {
+        "en": "A poster inspired by Cairokee, featuring a bold artistic design that combines musical influences with contemporary graphic elements and striking colors.",
+        "ar": "بوستر مستوحى من فرقة كايروكي، بتصميم فني جريء يجمع بين الطابع الموسيقي والعناصر الغرافيكية المعاصرة بألوان قوية وتكوين بصري مميز."
+      }
+    },
+    {
+      "id": "466bfcfb85eb2375ee3e9b122a5edae9",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784026788_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(8).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Billie Eilish Poster",
+        "ar": "بوستر بيلي ايليش"
+      },
+      "description": {
+        "en": "A poster inspired by Billie Eilish, featuring a contemporary artistic design that combines her image with distinctive graphic elements and cool blue tones.",
+        "ar": "بوستر مستوحى من الفنانة بيلي عايليش، بتصميم فني معاصر يجمع بين صورتها والعناصر الغرافيكية المميزة بألوان هادئة ودرجات زرقاء."
+      }
+    },
+    {
+      "id": "8008f9455c1e02cfe2c029c32e922c12",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784026869_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM%20(9).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Tilka Qadiya” Poster",
+        "ar": "بوستر تلك قضية"
+      },
+      "description": {
+        "en": "The “Tilka Qadiya” Poster features an artistic design inspired by the song, combining Palestinian identity and symbolic visual elements in a bold contemporary style.",
+        "ar": "بوستر «تلك قضية» بتصميم فني مستوحى من الأغنية، يجمع بين الهوية الفلسطينية والعناصر البصرية الرمزية بأسلوب جريء ومعاصر."
+      }
+    },
+    {
+      "id": "d5275fc39c85a8469edff864d307de43",
+      "categoryId": "3",
+      "category": "Posters",
+      "price": 20,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784026963_WhatsApp%20Image%202026-07-14%20at%201.08.26%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "TUL8TE – Atrab El Ghayeb Poster",
+        "ar": "بوستر توليت – أطرب الغايب"
+      },
+      "description": {
+        "en": "A poster inspired by TUL8TE and the album “Atrab El Ghayeb,” featuring an artistic design that blends music-inspired visuals with elements influenced by cinema and classic poster aesthetics.",
+        "ar": "بوستر مستوحى من الفنان توليت وألبوم «أطرب الغايب»، بتصميم فني يجمع بين أجواء الموسيقى والعناصر البصرية المستوحاة من السينما والملصقات الكلاسيكية بأسلوب معاصر ومميز."
+      }
+    },
+    {
+      "id": "989c2a9933284442548b4f3dd0223450",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 12,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1754906912_3%20(4).png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 19,
+      "name": {
+        "en": "Ajwa Notebook",
+        "ar": "دفتر أجواء"
+      },
+      "description": {
+        "en": "A notebook bursting with energy and colors! A fun, vibrant design that brings a lively vibe to any boring school day.",
+        "ar": "دفتر ألوانه كلها طاقة وحياة! تصميم مجنون ومرح يضيف لمسة أجواء لأي يوم ممل."
+      }
+    },
+    {
+      "id": "41f9a7c261b11d641889549f027b1e42",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755503541_11.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "Tarweeda To-Do List",
+        "ar": "قائمة مهام ترويدة"
+      },
+      "description": {
+        "en": "Not every loud voice is heard; sometimes, it's the whisper that creates change. The \"Tarweeda\" To-Do List… to organize your day with a quietness that speaks of an entire homeland.",
+        "ar": "مش كل صوت عالي بيوصل، أوقات الهمس هو اللي بيغيّر. قائمة مهام \"ترويدة\"… لتنظيم يومك بهدوء يحكي وطن كامل."
+      }
+    },
+    {
+      "id": "0e68c172cee867bb50a0b7d1d2c9d339",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755507738_10.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 17,
+      "name": {
+        "en": "Tawjihi 2026 To-Do List",
+        "ar": "قائمة مهام توجيهي"
+      },
+      "description": {
+        "en": "Welcome to Tawjihi 2026… The year of endless tasks and never-ending planning. This To-Do notebook is your secret weapon to stay focused and not forget a thing.",
+        "ar": "أهلاً بتوجيهي 2026… سنة المهام الكتيرة، والتخطيط اللي ما إله نهاية. هاد دفتر الـTo-Do هو سلاحك السري عشان تضل مركز وما تنسى شي."
+      }
+    },
+    {
+      "id": "d9391fe19313447c5c47a221510d8488",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783851194_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851200_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851200_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Dopamine Notebook",
+        "ar": "دفتر دوبامين"
+      },
+      "description": {
+        "en": "The “Dopamine” Notebook features a bold and colorful design that brings energy and vibrancy to your everyday writing and ideas.",
+        "ar": "دفتر «دوبامين» بتصميم جريء ومليء بالألوان، يضيف طاقة وحيوية إلى الكتابة وتدوين الأفكار اليومية."
+      }
+    },
+    {
+      "id": "9160a2d873911157c402183ddcd49472",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783851381_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851388_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(3).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851388_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Al-Tarweeda Notebook",
+        "ar": "دفتر الترويدة"
+      },
+      "description": {
+        "en": "The “Al-Tarweeda” Notebook features a distinctive design inspired by Palestinian musical heritage, combining words and identity in a contemporary style.",
+        "ar": "دفتر «الترويدة» بتصميم مميز مستوحى من التراث الغنائي الفلسطيني، يجمع بين الكلمات والهوية بأسلوب عصري."
+      }
+    },
+    {
+      "id": "36e06ceea1d8af6556cd2cb42774d824",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783851519_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(4).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851523_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(5).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851523_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Ramallah Notebook",
+        "ar": "دفتر رام الله"
+      },
+      "description": {
+        "en": "The “Ramallah” Notebook features a design inspired by the city and its character, combining local identity with a contemporary style.",
+        "ar": "دفتر «رام الله» بتصميم مستوحى من المدينة وتفاصيلها، يجمع بين الهوية المحلية والأسلوب العصري."
+      }
+    },
+    {
+      "id": "712a1512b04ef79a6754afeff0fd25a8",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783851773_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(6).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851792_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(7).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783851792_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(6).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Palestine Notebook",
+        "ar": "دفتر فلسطين"
+      },
+      "description": {
+        "en": "The “Palestine” Notebook features a distinctive design inspired by Palestinian identity, combining meaningful symbols and details in a contemporary style.",
+        "ar": "دفتر «فلسطين» بتصميم مستوحى من الهوية الفلسطينية، يجمع بين الرموز والتفاصيل المميزة بأسلوب عصري."
+      }
+    },
+    {
+      "id": "c58cc1ed2d7f844ac2c7f314d0d1620b",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783852025_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(8).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852028_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(9).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852029_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(8).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Speak So I Can See You Notebook",
+        "ar": "دفتر تكلم حتى أراك"
+      },
+      "description": {
+        "en": "The “Speak So I Can See You” Notebook features an expressive Arabic design that combines a meaningful phrase with a contemporary visual style.",
+        "ar": "دفتر «تكلم حتى أراك» بتصميم عربي معبر، يجمع بين العبارة ذات المعنى والأسلوب البصري العصري."
+      }
+    },
+    {
+      "id": "7cad6b2c18d68c634e9f1820d1cac700",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783852193_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(10).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852199_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(11).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852199_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(10).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Yafa Notebook",
+        "ar": "دفتر يافا"
+      },
+      "description": {
+        "en": "The “Yafa” Notebook features a distinctive design inspired by the spirit and identity of the city, combining Palestinian character with a contemporary style.",
+        "ar": "دفتر «يافا» بتصميم مستوحى من روح المدينة وهويتها، يجمع بين الطابع الفلسطيني والأسلوب العصري."
+      }
+    },
+    {
+      "id": "0617e50a905143f60b849e3e8f8d10d7",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783852481_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(12).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852484_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(12).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Mish Ishi Aadi Notebook",
+        "ar": "دفتر مش إشي عادي"
+      },
+      "description": {
+        "en": "The “Mish Ishi Aadi” Notebook features a bold and colorful design that combines Arabic lettering with a distinctive contemporary style.",
+        "ar": "دفتر «مش إشي عادي» بتصميم جريء وملون، يجمع بين الخط العربي والأسلوب العصري بطريقة مميزة."
+      }
+    },
+    {
+      "id": "aa19ade952820318b385a6e7d40b1f6a",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783852713_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(13).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783852726_WhatsApp%20Image%202026-07-12%20at%2012.11.41%20PM%20(13).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "he Butterfly’s Effect Cannot Be Seen, The Butterfly’s Effect Never Fades Notebook",
+        "ar": "دفتر أثر الفراشة لا يُرى، أثر الفراشة لا يزول"
+      },
+      "description": {
+        "en": "The “The Butterfly’s Effect Cannot Be Seen, The Butterfly’s Effect Never Fades” Notebook features an artistic and expressive design celebrating the lasting impact of small details and moments.",
+        "ar": "دفتر «أثر الفراشة لا يُرى، أثر الفراشة لا يزول» بتصميم فني ومعبر، يحتفي بالأثر الذي تتركه التفاصيل واللحظات الصغيرة. English Introduction:"
+      }
+    },
+    {
+      "id": "edda1b4222fbe76a2f16051b52cdf48a",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783853508_WhatsApp%20Image%202026-07-12%20at%201.49.16%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783853514_WhatsApp%20Image%202026-07-12%20at%201.49.16%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "If the Road Is Hard, Know the Ending Is Beautiful Notebook",
+        "ar": "دفتر لو طريقك صعب اعرف النهاية حلوة"
+      },
+      "description": {
+        "en": "The “If the Road Is Hard, Know the Ending Is Beautiful” Notebook features a colorful, youthful design and an encouraging message to accompany students throughout their senior-year journey.",
+        "ar": "دفتر «لو طريقك صعب اعرف النهاية حلوة» بتصميم شبابي ملون وعبارة تحفيزية ترافقك خلال رحلة التوجيهي."
+      }
+    },
+    {
+      "id": "72eab07490c07bce88dae406b6bce4ae",
+      "categoryId": "29",
+      "category": "Planners & Journals",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783854108_WhatsApp%20Image%202026-07-12%20at%201.49.16%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783854116_WhatsApp%20Image%202026-07-12%20at%201.49.16%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Mish Ishi Aadi Notebook",
+        "ar": "دفتر مش إشي عادي"
+      },
+      "description": {
+        "en": "The “Mish Ishi Aadi” Notebook features a bold and youthful design that blends graffiti art with Arabic lettering in a vibrant, colorful style.",
+        "ar": "دفتر «مش إشي عادي» بتصميم جريء وشبابي، يجمع بين فن الجرافيتي والخط العربي بأسلوب مليء بالطاقة والألوان."
+      }
+    },
+    {
+      "id": "b742510692ec736e67c88d482502c197",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 35,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755762257_1%20(1).png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "\"Speak, So I may See You\" Bottle",
+        "ar": "مطرة: تكلم حتى أراك"
+      },
+      "description": {
+        "en": "\"Speak, so that I may see you\"... because words reveal what is unsaid, and what cannot be seen by the eye.",
+        "ar": "\"تكلم حتى أراك\"… لأن الكلمات تكشف ما لا يُقال، وما لا يُرى بالعين."
+      }
+    },
+    {
+      "id": "234d3377fc5c3e1e2ef940c829b0da09",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 35,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755763520_2%20(1).png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 17,
+      "name": {
+        "en": "Palestine Bottle",
+        "ar": "مطرة: فلسطين"
+      },
+      "description": {
+        "en": "A bottle that carries the name Palestine… because identity isn't just a place, it's a constant presence with you, wherever you are.",
+        "ar": "مطرة تحمل اسم فلسطين… لأن الهوية مش بس مكان، هي حضور دائم معك وين ما كنت."
+      }
+    },
+    {
+      "id": "85dc0fc8857026e479e6b9661cc031d2",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 35,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755766775_4.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 16,
+      "name": {
+        "en": "Yaffa Bottle",
+        "ar": "مطرة: يافا"
+      },
+      "description": {
+        "en": "A tribute to the \"Bride of the Sea,\" Yaffa. A bottle the color of its famous oranges, carrying its name proudly in authentic, artistic Arabic calligraphy.",
+        "ar": "تحية لعروس البحر… يافا. مطرة بلون برتقالها واسمها اللي عمره ما غاب عن القلب."
+      }
+    },
+    {
+      "id": "0c9e549ec5c8d67119a64b8f93caea03",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 40,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1756021285_5.png"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "stock": 19,
+      "name": {
+        "en": "Personalized Insulated Tumbler",
+        "ar": "كوب حراري بتصميك الخاص"
+      },
+      "description": {
+        "en": "Your drink, completely your style. Now you can design your own insulated tumbler with any idea, photo, or phrase you can imagine!",
+        "ar": "كوب حراري يحافظ على مشروبك الساخن لأطول وقت، بتصميمك الخاص. اختر العبارة، الرسمة، أو الفكرة اللي بتشبهك، وخلّي كوبك يكون نسخة عنك. مثالي للقهوة، الشاي، أو أي لحظة بدك تكون فيها أنت… حتى بأبسط التفاصيل."
+      }
+    },
+    {
+      "id": "56aeee9c59c1f9f19fe753f5f852f890",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784032996_WhatsApp%20Image%202026-07-14%20at%203.43.01%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784034017_WhatsApp%20Image%202026-07-14%20at%203.59.27%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Made in Palestine” Mug",
+        "ar": "كوب «صُنع في فلسطين»"
+      },
+      "description": {
+        "en": "A white mug featuring a bold black and yellow “Made in Palestine” design, celebrating Palestinian identity in a simple and distinctive style.",
+        "ar": "كوب أبيض بتصميم «Made in Palestine» باللونين الأسود والأصفر، يعكس الهوية الفلسطينية بأسلوب جريء وبسيط."
+      }
+    },
+    {
+      "id": "dd1786e8d371786aed9c0860e57a2208",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033126_WhatsApp%20Image%202026-07-14%20at%203.45.13%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Tawjihi 2026” Mug",
+        "ar": "كوب «توجيهي 2026»"
+      },
+      "description": {
+        "en": "A white “Tawjihi 2026” mug featuring a fun, youthful design inspired by study life and exam season.",
+        "ar": "كوب أبيض بتصميم «توجيهي 2026» مستوحى من أجواء الدراسة والامتحانات، بلمسة شبابية مرحة ومميزة."
+      }
+    },
+    {
+      "id": "ff9fcba9563211723eb40c00e787ae6a",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033214_WhatsApp%20Image%202026-07-14%20at%203.46.39%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Not Something Ordinary” Mug",
+        "ar": "كوب «مش إشي عادي»"
+      },
+      "description": {
+        "en": "A white mug featuring the Arabic phrase “مش إشي عادي” in a playful graphic design made for those who are anything but ordinary.",
+        "ar": "كوب أبيض بتصميم «مش إشي عادي» بلمسة جرافيكية مرحة تعكس شخصية مختلفة وغير تقليدية."
+      }
+    },
+    {
+      "id": "b5ba12c25da8a0ea5b16f87d959cd26a",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033495_WhatsApp%20Image%202026-07-14%20at%203.51.16%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Ajwaa” Mug",
+        "ar": "كوب «أجواء»"
+      },
+      "description": {
+        "en": "A white mug featuring the Arabic word “Ajwaa” in a bold contemporary Arabic lettering style, adding a fun and youthful touch to your everyday drink.",
+        "ar": "كوب أبيض بتصميم «أجواء» بأسلوب خط عربي عصري وجريء، يضيف لمسة شبابية مميزة لمشروبك اليومي."
+      }
+    },
+    {
+      "id": "4833726b136e00471412664a0438b805",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033571_WhatsApp%20Image%202026-07-14%20at%203.51.16%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Speak So I Can See You” Mug",
+        "ar": "كوب «تكلم حتى أراك»"
+      },
+      "description": {
+        "en": "A white mug featuring the phrase “Speak So I Can See You,” combining Arabic lettering with an eye motif in a contemporary artistic design that reflects how words reveal character.",
+        "ar": "كوب أبيض بتصميم «تكلم حتى أراك»، يجمع بين العبارة العربية ورمز العين بأسلوب فني معاصر يحمل معنى أن كلمات الإنسان تكشف شخصيته."
+      }
+    },
+    {
+      "id": "91265550519b1e672c56875e2f0ce5bc",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033791_WhatsApp%20Image%202026-07-14%20at%203.51.16%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Al-Tarweedeh” Mug",
+        "ar": "كوب «الترويدة»"
+      },
+      "description": {
+        "en": "The “Al-Tarweedeh” Mug features a design inspired by Palestinian heritage and the tradition of Al-Tarweedeh, bringing cultural elements and Palestinian identity together in a distinctive artistic piece.",
+        "ar": "كوب «الترويدة» بتصميم مستوحى من التراث الفلسطيني والترويدة الفلسطينية، يجمع بين العناصر التراثية والهوية الفلسطينية في قطعة فنية مميزة."
+      }
+    },
+    {
+      "id": "66970cfbb98770928fd29ce237225786",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 15,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784033908_WhatsApp%20Image%202026-07-14%20at%203.51.16%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Butterfly Effect” Mug",
+        "ar": "كوب «أثر الفراشة»"
+      },
+      "description": {
+        "en": "The “Butterfly Effect” Mug features an artistic design inspired by the phrase “The butterfly’s effect cannot be seen; the butterfly’s effect never disappears,” combining butterfly and floral details in a meaningful design.",
+        "ar": "كوب «أثر الفراشة» بتصميم فني مستوحى من العبارة «أثر الفراشة لا يُرى، أثر الفراشة لا يزول»، يجمع بين الفراشة والتفاصيل الزهرية في قطعة تحمل معنى الأثر الذي يبقى."
+      }
+    },
+    {
+      "id": "56495129254cc5e50205e32be49aa0d7",
+      "categoryId": "30",
+      "category": "Drinkware",
+      "price": 37,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784192532_WhatsApp%20Image%202026-07-16%20at%2012.02.01%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784192597_WhatsApp%20Image%202026-07-16%20at%2012.02.44%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Arabic Quotes Coffee Mug Set with Metal Stand",
+        "ar": "طقم اكواب قهوة"
+      },
+      "description": {
+        "en": "A coffee mug set featuring humorous Arabic quotes, complete with an elegant metal stand for organized storage and a stylish coffee corner.",
+        "ar": "طقم أكواب قهوة بتصاميم عبارات عربية مرحة، يأتي مع ستاند معدني أنيق لتنظيم الأكواب وإضفاء لمسة مميزة على ركن القهوة."
+      }
+    },
+    {
+      "id": "dd47491790a15b9bda531dbf0d44cd85",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 95,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783861187_WhatsApp%20Image%202026-07-12%20at%203.46.23%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783861193_WhatsApp%20Image%202026-07-12%20at%203.46.23%20PM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783861193_WhatsApp%20Image%202026-07-12%20at%203.46.23%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783861193_WhatsApp%20Image%202026-07-12%20at%203.46.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Gaza Embroidery T-Shirt – Petrol Blue",
+        "ar": "بلوزة تطريز غزة – بترولي"
+      },
+      "description": {
+        "en": "The “Gaza Embroidery” T-Shirt in petrol blue features a design inspired by traditional Palestinian embroidery, blending Palestinian heritage with a contemporary style.",
+        "ar": "بلوزة «تطريز غزة» باللون البترولي، بتصميم مستوحى من التطريز الفلسطيني التقليدي، يجمع بين الهوية الفلسطينية والأسلوب العصري."
+      }
+    },
+    {
+      "id": "68ebeaa3ef5374a4a621030f26e85464",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 95,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783926306_WhatsApp%20Image%202026-07-13%20at%2010.04.20%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783929488_WhatsApp%20Image%202026-07-13%20at%2010.04.20%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783929603_WhatsApp%20Image%202026-07-13%20at%2010.59.36%20AM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Gaza Embroidery T-Shirt – Light Purple",
+        "ar": "بلوزة تطريز غزة – بنفسجي فاتح"
+      },
+      "description": {
+        "en": "The “Gaza Embroidery” T-Shirt in light purple features a design inspired by traditional Palestinian embroidery, blending Palestinian heritage with a contemporary style.",
+        "ar": "بلوزة «تطريز غزة» باللون البنفسجي الفاتح، بتصميم مستوحى من التطريز الفلسطيني التقليدي، يجمع بين الهوية الفلسطينية والأسلوب العصري."
+      }
+    },
+    {
+      "id": "981f9dad46dab69829ed466ee7ce43f0",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 115,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783928377_3131123.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783928379_3121232.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783928380_12354.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Embroidered Phoenix T-Shirt - white",
+        "ar": "بلوزة العنقاء المطرزة - ابيض"
+      },
+      "description": {
+        "en": "Rise again, stronger every time",
+        "ar": "انهض من جديد، أقوى في كل مرة."
+      }
+    },
+    {
+      "id": "b6a32041be55a86f5aba0d414f2c3822",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783929226_WhatsApp%20Image%202026-07-13%20at%2010.19.26%20AM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783929231_WhatsApp%20Image%202026-07-13%20at%2010.19.26%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784027398_WhatsApp%20Image%202026-07-14%20at%202.09.46%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 8,
+      "name": {
+        "en": "Jerusalem T-Shirt",
+        "ar": "بلوزة القدس - اسود"
+      },
+      "description": {
+        "en": "The “Jerusalem” T-Shirt in black features an embroidered design of the city’s landmarks, framed by pomegranate branches and fruits, capturing details of Jerusalem’s identity and spirit.",
+        "ar": "بلوزة «القدس» باللون الأسود، بتصميم مطرّز يجسّد معالم المدينة محاطة بأغصان وثمار الرمان، في قطعة تحمل تفاصيل من هوية القدس وروحها."
+      }
+    },
+    {
+      "id": "31ec4e9f79e7b151e95d17284df80641",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 110,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783939992_WhatsApp%20Image%202026-07-13%20at%2011.02.14%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784027334_WhatsApp%20Image%202026-07-14%20at%202.08.28%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784027334_WhatsApp%20Image%202026-07-14%20at%202.08.28%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Embroidered Phoenix T-Shirt – Grey",
+        "ar": "بلوزة العنقاء المطرزة – سكني"
+      },
+      "description": {
+        "en": "The “Phoenix” T-Shirt in grey features an embroidered design inspired by the phoenix, a symbol of rebirth and renewal, with detailed embroidery extending across the sleeves.",
+        "ar": "بلوزة «العنقاء» باللون السكني، بتصميم مطرّز مستوحى من طائر العنقاء، رمز النهوض والتجدد، مع تفاصيل تطريز ممتدة على الأكمام."
+      }
+    },
+    {
+      "id": "a9a2171507853bd7666ce48f03fd46d6",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 110,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784013534_WhatsApp%20Image%202026-07-14%20at%2010.17.05%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028219_WhatsApp%20Image%202026-07-14%20at%202.23.23%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028220_WhatsApp%20Image%202026-07-14%20at%202.23.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Embroidered Olive Branch T-Shirt – Black",
+        "ar": "بلوزة غصن الزيتون المطرزة – أسود"
+      },
+      "description": {
+        "en": "The “Olive Branch” T-Shirt in black features an embroidered design inspired by the olive tree, a powerful symbol of Palestinian land, resilience, and deep-rooted heritage, with white embroidery extending across the shoulders and sleeves.",
+        "ar": "بلوزة «غصن الزيتون» باللون الأسود، بتصميم مطرّز مستوحى من شجرة الزيتون، أحد أبرز رموز الأرض والصمود والجذور الفلسطينية، مع تطريز أبيض يمتد على الأكتاف والأكمام."
+      }
+    },
+    {
+      "id": "34d3022c61dab2e5c118ca2a681d49f9",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784014208_WhatsApp%20Image%202026-07-14%20at%2010.29.41%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028304_WhatsApp%20Image%202026-07-14%20at%202.24.54%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 8,
+      "name": {
+        "en": "“Speak So I Can See You” Embroidered T-Shirt – Grey",
+        "ar": "بلوزة «تكلم حتى أراك» المطرزة – سكني"
+      },
+      "description": {
+        "en": "The “Speak So I Can See You” T-Shirt in grey features an embroidered artistic design combining Arabic calligraphy with an eye motif, expressing the idea that a person’s words reveal their character and identity.",
+        "ar": "بلوزة «تكلم حتى أراك» باللون السكني، بتصميم مطرّز يجمع بين العبارة العربية والعين بأسلوب فني معاصر، ليعبّر عن فكرة أن الكلمات تكشف شخصية الإنسان وهويته."
+      }
+    },
+    {
+      "id": "eae2e705e054c1ea041f51d73f4165dd",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784014425_WhatsApp%20Image%202026-07-14%20at%2010.33.29%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028414_WhatsApp%20Image%202026-07-14%20at%202.26.39%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028414_WhatsApp%20Image%202026-07-14%20at%202.26.39%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Butterfly Effect” Embroidered T-Shirt – Navy Blue",
+        "ar": "بلوزة «أثر الفراشة» المطرزة – كحلي"
+      },
+      "description": {
+        "en": "The “Butterfly Effect” T-Shirt in navy blue features an embroidered design inspired by Mahmoud Darwish’s words, combining a butterfly and flowers in an artistic composition that symbolizes the lasting impact of even the smallest moments.",
+        "ar": "بلوزة «أثر الفراشة» باللون الكحلي، بتصميم مطرّز مستوحى من كلمات محمود درويش: «أثر الفراشة لا يُرى، أثر الفراشة لا يزول»، يجمع بين الفراشة والزهور في تصميم فني يحمل معنى الأثر الذي يبقى."
+      }
+    },
+    {
+      "id": "832732e797241f35307c263ccd48b2b3",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784014665_WhatsApp%20Image%202026-07-14%20at%2010.37.01%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028750_WhatsApp%20Image%202026-07-14%20at%202.32.17%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784028750_WhatsApp%20Image%202026-07-14%20at%202.32.17%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Embroidered T-Shirt – White",
+        "ar": "بلوزة مطرزة – أبيض"
+      },
+      "description": {
+        "en": "The “From the River to the Sea” T-Shirt in white features the phrase embroidered in an artistic Arabic calligraphy style, combining Palestinian identity with a clean, contemporary design.",
+        "ar": "بلوزة «من البحر إلى النهر» باللون الأبيض، بتصميم مطرّز يحمل العبارة بأسلوب خط عربي فني وبسيط، في قطعة تجمع بين الهوية الفلسطينية والتصميم المعاصر."
+      }
+    },
+    {
+      "id": "87ab0f11ed5d909e8eac7d13debc1275",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784014861_WhatsApp%20Image%202026-07-14%20at%2010.40.21%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029009_WhatsApp%20Image%202026-07-14%20at%202.36.18%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029009_WhatsApp%20Image%202026-07-14%20at%202.36.18%20PM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029010_WhatsApp%20Image%202026-07-14%20at%202.36.18%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Embroidered T-Shirt – Black",
+        "ar": "بلوزة مطرزة – أسود"
+      },
+      "description": {
+        "en": "The “From the River to the Sea” T-Shirt in black features the phrase embroidered in an artistic Arabic calligraphy style, combining Palestinian identity with a clean, contemporary design.",
+        "ar": "بلوزة «من البحر إلى النهر» باللون الأسود، بتصميم مطرّز يحمل العبارة بأسلوب خط عربي فني وبسيط، في قطعة تجمع بين الهوية الفلسطينية والتصميم المعاصر."
+      }
+    },
+    {
+      "id": "9899ff5e4a05cd24c73e18eac3979737",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784015923_WhatsApp%20Image%202026-07-14%20at%2010.44.59%20AM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029238_WhatsApp%20Image%202026-07-14%20at%202.39.40%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029238_WhatsApp%20Image%202026-07-14%20at%202.40.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Palestinian” Embroidered T-Shirt – Black",
+        "ar": "بلوزة «فلسطينية» المطرزة – أسود"
+      },
+      "description": {
+        "en": "The “Palestinian” T-Shirt in black features an embroidered Arabic design complemented by details inspired by traditional Palestinian embroidery, expressing identity and belonging in a clean, contemporary style.",
+        "ar": "بلوزة «فلسطينية» باللون الأسود، بتصميم مطرّز يجمع بين الكلمة العربية والزخارف المستوحاة من التطريز الفلسطيني، في قطعة تعبّر عن الهوية والانتماء بأسلوب بسيط ومعاصر."
+      }
+    },
+    {
+      "id": "a569b6487c4c154b9407fdce99324164",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784016222_WhatsApp%20Image%202026-07-14%20at%2011.03.26%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029783_WhatsApp%20Image%202026-07-14%20at%202.48.56%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029783_WhatsApp%20Image%202026-07-14%20at%202.48.56%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Palestinian” Embroidered T-Shirt – White",
+        "ar": "بلوزة «فلسطينية» المطرزة – أبيض"
+      },
+      "description": {
+        "en": "The “Palestinian” T-Shirt in white features an embroidered Arabic design complemented by details inspired by traditional Palestinian embroidery, expressing identity and belonging in a clean, contemporary style.",
+        "ar": "بلوزة «فلسطينية» باللون الأبيض، بتصميم مطرّز يجمع بين الكلمة العربية والزخارف المستوحاة من التطريز الفلسطيني، في قطعة تعبّر عن الهوية والانتماء بأسلوب بسيط ومعاصر."
+      }
+    },
+    {
+      "id": "34f4ea1049590b49e932648a86efff71",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 70,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784016609_WhatsApp%20Image%202026-07-14%20at%2011.09.47%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030144_WhatsApp%20Image%202026-07-14%20at%202.55.16%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030145_WhatsApp%20Image%202026-07-14%20at%202.55.16%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“His Eyes Are Black” T-Shirt – Light Blue",
+        "ar": "لوزة «السود عيونه» – أزرق سماوي"
+      },
+      "description": {
+        "en": "The “His Eyes Are Black” T-Shirt in light blue features a bold Arabic calligraphy design on the chest, complemented by subtle decorative details for a contemporary look.",
+        "ar": "بلوزة «السود عيونه» باللون الأزرق السماوي، بتصميم خط عربي بارز على الصدر وتفاصيل زخرفية بسيطة، في قطعة تجمع بين العبارة العربية والتصميم المعاصر."
+      }
+    },
+    {
+      "id": "ab8b83e514cc9470b4754a7383983f4a",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784016872_WhatsApp%20Image%202026-07-14%20at%2011.14.15%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030288_WhatsApp%20Image%202026-07-14%20at%202.57.30%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030288_WhatsApp%20Image%202026-07-14%20at%202.57.54%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Al-Tarweedeh T-Shirt – Green",
+        "ar": "بلوزة «الترويدة» – أخضر"
+      },
+      "description": {
+        "en": "The “Al-Tarweedeh” T-Shirt in green features a design inspired by the Palestinian folk song tradition of Al-Tarweedeh, combining a traditional figure with Arabic lettering in a design rooted in Palestinian identity and cultural memory.",
+        "ar": "بلوزة «الترويدة» باللون الأخضر، بتصميم مستوحى من التراث الغنائي الفلسطيني والترويدة الفلسطينية، يجمع بين شخصية تراثية وعبارة عربية في تصميم يحمل روح الهوية والذاكرة الشعبية."
+      }
+    },
+    {
+      "id": "2b0424b6f4be7c2d61cf5e556e5399a7",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784017265_WhatsApp%20Image%202026-07-14%20at%2011.19.42%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030437_WhatsApp%20Image%202026-07-14%20at%203.00.21%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030437_WhatsApp%20Image%202026-07-14%20at%203.00.21%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 5,
+      "name": {
+        "en": "Al-Tarweedeh Women’s T-Shirt – Burgundy",
+        "ar": "بلوزة «الترويدة» – بنت – خمري"
+      },
+      "description": {
+        "en": "The women’s “Al-Tarweedeh” T-Shirt in burgundy features an embroidered design inspired by Palestinian heritage, portraying a Palestinian woman in traditional attire surrounded by details rooted in the land and cultural identity.",
+        "ar": "بلوزة «الترويدة» النسائية باللون الخمري، بتصميم مطرّز مستوحى من التراث الفلسطيني، يجسّد امرأة فلسطينية بزي تقليدي ضمن تفاصيل مستوحاة من الأرض والهوية."
+      }
+    },
+    {
+      "id": "896a060656de79cf4a48ce341d62c700",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784017725_WhatsApp%20Image%202026-07-14%20at%2011.28.07%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030618_WhatsApp%20Image%202026-07-14%20at%203.03.21%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784030618_WhatsApp%20Image%202026-07-14%20at%203.03.21%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Watermelon T-Shirt – Black",
+        "ar": "بلوزة البطيخة – أسود"
+      },
+      "description": {
+        "en": "The “Watermelon” T-Shirt in black features an embroidered watermelon slice inspired by Palestinian embroidery, combining the iconic watermelon colors with traditional patterns in a simple and distinctive design.",
+        "ar": "بلوزة «البطيخة» باللون الأسود، بتصميم مطرّز لشريحة بطيخ مستوحاة من التطريز الفلسطيني، تجمع بين ألوان البطيخ والنقوش التراثية في تصميم بسيط ومميز."
+      }
+    },
+    {
+      "id": "2669afa19eab5da944e772abf5b7e627",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 95,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784025751_eea0b56a-9506-4f6f-a805-0e6368a1b3c7.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784025755_dea22221-36d0-4fc1-a700-02da0a318cbc.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784025757_405359a8-c0d0-44df-8615-88fd6eb30738.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Embroidered Olive Branch T-Shirt – Petrol Green",
+        "ar": "تيشيرت غصن الزيتون المطرّز – أخضر بترولي"
+      },
+      "description": {
+        "en": "A petrol green T-shirt featuring embroidery inspired by the Palestinian olive branch.",
+        "ar": "تيشيرت أخضر بترولي بتطريز مستوحى من غصن الزيتون الفلسطيني."
+      }
+    },
+    {
+      "id": "87db2b471d3a2fedc72b8fdb26e71258",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784027824_WhatsApp%20Image%202026-07-14%20at%202.14.02%20PM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784027827_WhatsApp%20Image%202026-07-14%20at%202.14.02%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784027830_WhatsApp%20Image%202026-07-14%20at%202.14.02%20PM.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Jerusalem T-Shirt – White",
+        "ar": "بلوزة القدس – أبيض"
+      },
+      "description": {
+        "en": "The white “Jerusalem” T-Shirt features detailed embroidery depicting the iconic landmarks of Jerusalem, framed by olive branches and pomegranates in a design inspired by the city’s beauty and Palestinian identity.",
+        "ar": "بلوزة «القدس» باللون الأبيض، تتميز بتطريز غني بالتفاصيل يجسّد معالم مدينة القدس، محاطة بأغصان الزيتون وثمار الرمان في تصميم مستوحى من جمال المدينة وهويتها الفلسطينية."
+      }
+    },
+    {
+      "id": "f18df93007a8c3b17fc2aa502bea5e00",
+      "categoryId": "32",
+      "category": "T-Shirts",
+      "price": 80,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784029596_WhatsApp%20Image%202026-07-14%20at%202.44.54%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029602_WhatsApp%20Image%202026-07-14%20at%202.45.16%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784029604_WhatsApp%20Image%202026-07-14%20at%202.44.54%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Palestine Map T-Shirt – Black",
+        "ar": "بلوزة خريطة فلسطين – أسود"
+      },
+      "description": {
+        "en": "The black “Palestine Map” T-Shirt features embroidery inspired by traditional Palestinian patterns, arranged in the shape of the map of Palestine with distinctive colors and details that celebrate heritage and identity.",
+        "ar": "بلوزة «خريطة فلسطين» باللون الأسود، تتميز بتطريز مستوحى من نقوش التطريز الفلسطيني التقليدي، مصمم على شكل خريطة فلسطين بألوان وتفاصيل تعبّر عن الهوية والتراث."
+      }
+    },
+    {
+      "id": "d375efc8e83633d713bfe76b3413db53",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1756024973_4.png",
+        "https://www.cliche.ps/storage/images/product/1756024985_4.1.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "Kids’ Jerusalem T-Shirt – White",
+        "ar": "بلوزة القدس للأطفال – أبيض"
+      },
+      "description": {
+        "en": "A touch of the city on fabric.",
+        "ar": "لمسة من المدينة على قماش."
+      }
+    },
+    {
+      "id": "dd2b23b47c55fdc24434352f6b69a4c9",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784018631_WhatsApp%20Image%202026-07-14%20at%2011.43.36%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031144_WhatsApp%20Image%202026-07-14%20at%203.06.28%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031144_WhatsApp%20Image%202026-07-14%20at%203.06.28%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Kids’ Kufiya T-Shirt – Black",
+        "ar": "بلوزة الكوفية للأطفال – أسود"
+      },
+      "description": {
+        "en": "The Kids’ “Kufiya” T-Shirt in black features an embroidered design inspired by the Palestinian kufiya, extending across the upper back with its distinctive patterns and details.",
+        "ar": "بلوزة «الكوفية» للأطفال باللون الأسود، بتصميم مطرّز مستوحى من الكوفية الفلسطينية، يمتد على الجزء العلوي من الظهر بتفاصيلها ونقوشها المميزة."
+      }
+    },
+    {
+      "id": "271449d1f97c721f6dcf72a73f8f71af",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784019784_WhatsApp%20Image%202026-07-14%20at%2012.02.25%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031211_WhatsApp%20Image%202026-07-14%20at%203.13.20%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031212_WhatsApp%20Image%202026-07-14%20at%203.13.20%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Kids’ Palestine Map T-Shirt – Grey",
+        "ar": "بلوزة خريطة فلسطين للأطفال – رمادي"
+      },
+      "description": {
+        "en": "The Kids’ “Palestine Map” T-Shirt in grey features a design inspired by the map of Palestine, combining Palestinian identity with a simple and contemporary style for kids.",
+        "ar": "بلوزة «خريطة فلسطين» للأطفال باللون الرمادي، بتصميم مستوحى من خريطة فلسطين، يجمع بين الهوية الفلسطينية والأسلوب البسيط والمناسب للأطفال."
+      }
+    },
+    {
+      "id": "b24663eaca710166763ee3d0c9a63e24",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784019903_WhatsApp%20Image%202026-07-14%20at%2012.02.25%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031612_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031612_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Kids’ Phoenix T-Shirt – White",
+        "ar": "بلوزة العنقاء للأطفال – أبيض"
+      },
+      "description": {
+        "en": "The Kids’ “Phoenix” T-Shirt in white features an embroidered design inspired by the phoenix, a symbol of rebirth and renewal, combining artistic detail with a contemporary style for kids.",
+        "ar": "بلوزة «العنقاء» للأطفال باللون الأبيض، بتصميم مطرّز مستوحى من طائر العنقاء، رمز النهوض والتجدد، في قطعة مميزة تجمع بين الفن والأسلوب العصري للأطفال."
+      }
+    },
+    {
+      "id": "4c988397d5857bbb959e007a1807af2b",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784020072_WhatsApp%20Image%202026-07-14%20at%2012.02.25%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031668_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM%20(3).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031668_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 7,
+      "name": {
+        "en": "Kids’ Watermelon T-Shirt – Black",
+        "ar": "بلوزة البطيخة للأطفال – أسود"
+      },
+      "description": {
+        "en": "The Kids’ “Watermelon” T-Shirt in black features an embroidered watermelon slice inspired by Palestinian embroidery, combining vibrant colors with traditional patterns in a playful design for kids.",
+        "ar": "بلوزة «البطيخة» للأطفال باللون الأسود، بتصميم مطرّز لشريحة بطيخ مستوحاة من التطريز الفلسطيني، تجمع بين الألوان المميزة والنقوش التراثية في تصميم مرح ومناسب للأطفال."
+      }
+    },
+    {
+      "id": "4832f4735344aed85324ae9f232d4d40",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784020183_WhatsApp%20Image%202026-07-14%20at%2012.02.25%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784025782_WhatsApp%20Image%202026-07-14%20at%201.42.37%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784025782_WhatsApp%20Image%202026-07-14%20at%201.42.37%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Kids’ “Palestinian” T-Shirt – White",
+        "ar": "بلوزة «فلسطينية» للأطفال – أبيض"
+      },
+      "description": {
+        "en": "The Kids’ “Palestinian” T-Shirt in white features a design inspired by Palestinian identity, combining Arabic lettering with heritage-inspired details in a simple and distinctive piece for kids.",
+        "ar": "بلوزة «فلسطينية» للأطفال باللون الأبيض، بتصميم مستوحى من الهوية الفلسطينية، يجمع بين الكلمة العربية والتفاصيل التراثية في قطعة بسيطة ومميزة للأطفال."
+      }
+    },
+    {
+      "id": "5f31aba57c39b1dd723675118683867d",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784022646_WhatsApp%20Image%202026-07-14%20at%2012.47.42%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031877_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784031877_WhatsApp%20Image%202026-07-14%20at%203.17.02%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 8,
+      "name": {
+        "en": "Kids’ Palestine Map T-Shirt – White",
+        "ar": "بلوزة خريطة فلسطين للأطفال – أبيض"
+      },
+      "description": {
+        "en": "The Kids’ “Palestine Map” T-Shirt in white features an embroidered design inspired by the map of Palestine and decorated with Palestinian patterns, combining heritage and identity in a contemporary style for kids.",
+        "ar": "بلوزة «خريطة فلسطين» للأطفال باللون الأبيض، بتصميم مطرّز مستوحى من خريطة فلسطين ومزيّن بنقوش فلسطينية، في قطعة تجمع بين الهوية والتراث بأسلوب عصري للأطفال."
+      }
+    },
+    {
+      "id": "d57f0880a6815f47d20a12a71571bc23",
+      "categoryId": "33",
+      "category": "Kids’ Clothing",
+      "price": 60,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784032137_WhatsApp%20Image%202026-07-14%20at%203.27.34%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784032142_WhatsApp%20Image%202026-07-14%20at%203.27.34%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784032143_WhatsApp%20Image%202026-07-14%20at%203.28.40%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Kids’ Watermelon T-Shirt – Navy Blue",
+        "ar": "بلوزة البطيخة للأطفال – كحلي"
+      },
+      "description": {
+        "en": "The Kids’ “Watermelon” T-Shirt in navy blue features colorful watermelon-inspired embroidery on the chest, a visual symbol associated with Palestine, presented in a simple and playful design for kids.",
+        "ar": "بلوزة «البطيخة» للأطفال باللون الكحلي، تتميز بتطريز ملون على الصدر مستوحى من البطيخ، أحد الرموز البصرية المرتبطة بفلسطين، بتصميم بسيط ومرح يناسب الأطفال."
+      }
+    },
+    {
+      "id": "3c57e6a90ecd29af96b82047998dc534",
+      "categoryId": "34",
+      "category": "Packages",
+      "price": 35,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783856513_WhatsApp%20Image%202026-07-12%20at%202.39.02%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783856518_WhatsApp%20Image%202026-07-12%20at%202.39.02%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783856518_WhatsApp%20Image%202026-07-12%20at%202.39.02%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Mafia game",
+        "ar": "لعبة مافيا"
+      },
+      "description": {
+        "en": "The “Mafia” Card Game features a distinctive Palestinian-inspired design, combining deduction, strategy, and deception in an exciting social game experience.",
+        "ar": "لعبة «مافيا» بتصميم فلسطيني مميز، تجمع بين التخمين والذكاء والخداع في أجواء مليئة بالحماس والتشويق."
+      }
+    },
+    {
+      "id": "d63f054228d1d537d7fdf21215376eef",
+      "categoryId": "34",
+      "category": "Packages",
+      "price": 110,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755680640_2.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 16,
+      "name": {
+        "en": "Tawjihi 2026 Survival Kit",
+        "ar": "عدة النجاة للتوجيهي 2026"
+      },
+      "description": {
+        "en": "Everything a Tawjihi student needs to survive the battle of 2026... is now in one package! We've gathered all the essential tools with a touch of humor to create the ultimate survival kit for the toughest academic year.",
+        "ar": "كل اللي بحتاجه طالب التوجيهي ليصمد في معركة 2026… صار ببكج واحد! جمعنا لك كل الأدوات الأساسية بلمسة فكاهية، لتكون عدة النجاة الكاملة في أصعب سنة دراسية."
+      }
+    },
+    {
+      "id": "cec06661766099a2c54488aaaae9ea75",
+      "categoryId": "34",
+      "category": "Packages",
+      "price": 110,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1755684898_1.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "name": {
+        "en": "Mesh I'shi A'di Package",
+        "ar": "بكج مش إشي عادي"
+      },
+      "description": {
+        "en": "For people whose gifts must be anything but ordinary… just like them. The \"Not Ordinary\" Gift Set is a collection of our boldest and most unique pieces, designed for those who live life their own way.",
+        "ar": "للناس اللي هداياهم لازم تكون مش عادية… تمامًا مثلهم! مجموعة \"مش إشي عادي\" هي تجميعة لأكثر القطع جرأة وتفردًا، مصممة للي بعيشوا حياتهم بطريقتهم الخاصة."
+      }
+    },
+    {
+      "id": "c4979f7fd0030de057f539eae70c8e60",
+      "categoryId": "35",
+      "category": "Kuffiyeh",
+      "price": 70,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1756033813_7.png",
+        "https://www.cliche.ps/storage/images/product/1756033816_7.1.png",
+        "https://www.cliche.ps/storage/images/product/1756033820_7.0.png"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 35,
+      "name": {
+        "en": "Embroidered Palestinian Kuffiyeh",
+        "ar": "كوفية فلسطينية مطرزة"
+      },
+      "description": {
+        "en": "The authentic pattern… with a new touch.",
+        "ar": "النقشة الأصيلة… بلمسة جديدة."
+      }
+    },
+    {
+      "id": "39f91d1173c000d8940f6a4eff2086c1",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 130,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1768323876_4.2.png",
+        "https://www.cliche.ps/storage/images/product/1768324012_4%20(2).png",
+        "https://www.cliche.ps/storage/images/product/1768324013_4.1%20(1).png"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XXXL",
+        "2XL",
+        "XL"
+      ],
+      "stock": 51,
+      "name": {
+        "en": "Butterfly Hoodie",
+        "ar": "هودي الفراشة"
+      },
+      "description": {
+        "en": "Navy hoodie with a butterfly & floral artwork and the Arabic quote: “Butterfly effect can’t be seen… it never fades.” Minimal, warm, and meaningful.",
+        "ar": "هودي كحلي بتفاصيل فراشة وزهور، ومع عبارة: \"أثر الفراشة لا يُرى… أثر الفراشة لا يزول\" قطعة هادئة… بس بتترك أثر."
+      }
+    },
+    {
+      "id": "71344a775cdd178d77990a0b7d47baaa",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 170,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1772482528_da360479-df51-4c6b-ac82-09148536a1a7.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772482540_b2754600-722f-4560-b9eb-b9959cd091c0.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772482540_f04d5638-5861-48d5-a60b-8ae9bd6625ae.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772482541_KUFYAHH2%20.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXXL"
+      ],
+      "stock": 6,
+      "name": {
+        "en": "Wool-Embroidered Kufiya Hoodie — Black",
+        "ar": "هودي الكوفية المطرّزة — أسود"
+      },
+      "description": {
+        "en": "Heavyweight 325 GSM hoodie (80% cotton / 20% polyester) with wool embroidery inspired by the Palestinian kufiya.",
+        "ar": "هودي ثقيل 325 GSM بخامة 80% قطن / 20% بوليستر وتطريز صوف مستوحى من الكوفية الفلسطينية."
+      }
+    },
+    {
+      "id": "6c1d5b291e61e0ce4d27dd10058a15e1",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 115,
+      "compareAt": 134,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1772485302_eeb58f1e-a283-4510-b8af-895a42b9e050.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772485307_db018a9a-eaed-49cb-b386-f7707a3ce023.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772485308_7b21d8bf-1464-4e51-bfd0-1a8cedbc7d38.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772485308_eeb58f1e-a283-4510-b8af-895a42b9e050.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Threads of Palestine Hoodie — Navy Blue",
+        "ar": "هودي خيوط فلسطين — كحلي"
+      },
+      "description": {
+        "en": "Heavyweight 330 GSM navy hoodie with modern Palestinian embroidery on the chest and sleeves.",
+        "ar": "هودي كحلي ثقيل 330 جرام بتطريز فلسطيني عصري على الصدر والأكمام."
+      }
+    },
+    {
+      "id": "d41a7a9678da7dd089453153e611b35a",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 120,
+      "compareAt": 150,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1772493859_9e028381-5c17-4461-a457-2d04e1de4a73.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772486489_86d5f9ca-6e55-47b8-a0f2-edea5d5af0a5.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772486490_f0b32ec2-e43b-48b6-9cfa-eee6ca812ca9.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772486490_f8a992a6-66b4-4944-b206-da399746d761%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1772486490_0d4c5eb9-9feb-4291-83a9-6b7dac62cc81.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 6,
+      "name": {
+        "en": "Olive Branch Embroidered Hoodie — Black",
+        "ar": "هودي غصن الزيتون المطرّز — أسود"
+      },
+      "description": {
+        "en": "Heavyweight 325 GSM black hoodie with an olive branch embroidery (65,000 stitches)—premium detail with a modern everyday fit.",
+        "ar": "هودي أسود ثقيل 325 جرام بتطريز غصن الزيتون بـ 65,000 غرزة—تفاصيل فاخرة ولمسة عصرية تناسب اللبس اليومي."
+      }
+    },
+    {
+      "id": "d69d18ab4ba9475bdc45a79ec9b4b816",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 130,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1772493793_2cbed008-db04-4fcb-952a-b2a12ba1ed75.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772488839_16e11e46-448f-4e04-948f-b02ea8064d12.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772488839_2cbed008-db04-4fcb-952a-b2a12ba1ed75.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Palestinian Troweedeh Embroidered Hoodie — Burgundy",
+        "ar": "هودي الترويدة الفلسطينية (تطريز) — خمري"
+      },
+      "description": {
+        "en": "A women’s hoodie featuring premium embroidery inspired by the Palestinian “Troweedeh” song—warm, stylish, and rooted in heritage.",
+        "ar": "هودي بناتي بتصميم مطرّز مستوحى من “الترويدة الفلسطينية” — قطعة دافئة، أنيقة، ولمستها تراثية عصرية بنفس الوقت."
+      }
+    },
+    {
+      "id": "88e7d8e2d746dd71275f78f0f333b13b",
+      "categoryId": "37",
+      "category": "Hoodies",
+      "price": 110,
+      "compareAt": 130,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1772493761_0d076cc1-df6f-4383-b18e-4a54902682d2.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772489131_03b44105-b368-48c8-a50c-f47e5122c02b.jpeg",
+        "https://www.cliche.ps/storage/images/product/1772489131_0d076cc1-df6f-4383-b18e-4a54902682d2.jpeg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "name": {
+        "en": "Palestinian Troweedeh Embroidered Hoodie — Green | Men",
+        "ar": "هودي الترويدة الفلسطينية (تطريز) — أخضر | شباب"
+      },
+      "description": {
+        "en": "A men’s hoodie with premium embroidery inspired by the Palestinian “Troweedeh” song—heavyweight 350 GSM for warmth and a bold, heritage-driven look.",
+        "ar": "هودي شبابي مطرّز مستوحى من “الترويدة الفلسطينية” — خامة ثقيلة 350 جرام، ستايل قوي ودِفا عالي بلمسة تراثية عصرية"
+      }
+    },
+    {
+      "id": "c38bb3466740b8621b0d958425be8e07",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 62,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783846526_WhatsApp%20Image%202026-07-12%20at%2011.42.48%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783845826_WhatsApp%20Image%202026-07-12%20at%2011.42.48%20AM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783845829_WhatsApp%20Image%202026-07-12%20at%2011.43.35%20AM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Palestine Watermelon Cap",
+        "ar": "طاقية بطيخة فلسطينية"
+      },
+      "description": {
+        "en": "A black cap featuring an embroidered watermelon , carrying a symbol of Palestinian identity",
+        "ar": "طاقية اسود بتطريز بطيخة فلسطينية, يحمل رمزا من رموز الهوية الفلسطينية"
+      }
+    },
+    {
+      "id": "07c56e636bb924a83403eeb312d5ca7b",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 62,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784193715_WhatsApp%20Image%202026-07-16%20at%2012.17.34%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1784193735_WhatsApp%20Image%202026-07-16%20at%2012.17.34%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "\"Speak So I Can See You\" Cap",
+        "ar": "طاقية \"تكلم حتى أراك\""
+      },
+      "description": {
+        "en": "An embroidered cap featuring the Arabic phrase \"Speak So I Can See You,\" combining timeless wisdom with a modern, stylish look.",
+        "ar": "طاقية مطرزة بعبارة \"تكلم حتى أراك\"، تصميم يجمع بين الحكمة والأسلوب العصري بلمسة عربية مميزة."
+      }
+    },
+    {
+      "id": "2df484e8e32d295d95bbef89f162c8c2",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 64,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784194559_WhatsApp%20Image%202026-07-16%20at%2012.31.43%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Watermelon Cap",
+        "ar": "طاقية بطيخة"
+      },
+      "description": {
+        "en": "A black cap embroidered with a watermelon slice, a modern symbol of Palestinian identity, blending simplicity with meaningful design.",
+        "ar": "طاقية سوداء مطرزة بتصميم شريحة البطيخ، أحد أشهر الرموز الفلسطينية المعاصرة، تجمع بين البساطة والهوية في قطعة يومية مميزة."
+      }
+    },
+    {
+      "id": "8d04594071ff178af5dd57619ed4b504",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 90,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784195125_WhatsApp%20Image%202026-07-16%20at%2012.40.51%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Hand-Embroidered Palestinian Cap",
+        "ar": "طاقية تطريز يدوي فلسطيني"
+      },
+      "description": {
+        "en": "A black cap featuring embroidery inspired by traditional Palestinian hand embroidery, combining timeless craftsmanship with a modern everyday style.",
+        "ar": "طاقية سوداء مزينة بنقشة مستوحاة من التطريز الفلسطيني التقليدي، تعكس جمال الحرفة اليدوية وتضيف لمسة تراثية أنيقة إلى الإطلالة اليومية."
+      }
+    },
+    {
+      "id": "b2777f26c3cbc5d98487a068b7c65685",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 64,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784195666_WhatsApp%20Image%202026-07-16%20at%2012.54.11%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Star Cap",
+        "ar": "طاقية النجمة"
+      },
+      "description": {
+        "en": "A black cap featuring a beautifully embroidered star inspired by traditional decorative motifs, offering a clean and timeless everyday style.",
+        "ar": "طاقية سوداء مزينة بتطريز نجمة أنيق مستوحى من الزخارف التراثية، تضيف لمسة بسيطة وعصرية تناسب مختلف الإطلالات."
+      }
+    },
+    {
+      "id": "0ba790f23bc473753eeafb4d2737252a",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 90,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784195876_WhatsApp%20Image%202026-07-16%20at%2012.57.45%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Hand-Embroidered Palestinian Cap",
+        "ar": "طاقية تطريز يدوي فلسطيني"
+      },
+      "description": {
+        "en": "A beige cap featuring embroidery inspired by traditional Palestinian hand embroidery, blending heritage with a clean everyday style.",
+        "ar": "طاقية بلون البيج مزينة بنقشة مستوحاة من التطريز الفلسطيني التقليدي، تجمع بين البساطة والأصالة في تصميم يناسب جميع الإطلالات."
+      }
+    },
+    {
+      "id": "a3c6ec60a48e97bcaecceb7a3a7c0a5d",
+      "categoryId": "38",
+      "category": "Caps",
+      "price": 90,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784195950_WhatsApp%20Image%202026-07-16%20at%2012.57.45%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Hand-Embroidered Palestinian Cap",
+        "ar": "طاقية تطريز يدوي فلسطيني"
+      },
+      "description": {
+        "en": "A gray cap featuring embroidery inspired by traditional Palestinian hand embroidery, combining heritage with contemporary style.",
+        "ar": "طاقية باللون الرمادي مزينة بتطريز مستوحى من الزخارف الفلسطينية التقليدية، تجمع بين التراث والتصميم العصري."
+      }
+    },
+    {
+      "id": "e9e6da2f55a859f4b8b328bc6e0298d6",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783857931_WhatsApp%20Image%202026-07-12%20at%203.02.36%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783857934_WhatsApp%20Image%202026-07-12%20at%203.02.36%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Speak So I Can See You Coaster",
+        "ar": "كوستر تكلّم حتى أراك"
+      },
+      "description": {
+        "en": "The “Speak So I Can See You” Coaster features an elegant Arabic design with a meaningful phrase and a modern artistic touch.",
+        "ar": "كوستر «تكلّم حتى أراك» بتصميم عربي أنيق يحمل عبارة عميقة بلمسة فنية عصرية."
+      }
+    },
+    {
+      "id": "da266fa1a8b90d111699572d674b6d74",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783858097_WhatsApp%20Image%202026-07-12%20at%203.05.56%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783858101_WhatsApp%20Image%202026-07-12%20at%203.05.56%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Jerusalem Coaster",
+        "ar": "كوستر القدس"
+      },
+      "description": {
+        "en": "The “Jerusalem” Coaster features an artistic design combining the city’s iconic landmarks with pomegranates, capturing the spirit of Jerusalem in every detail.",
+        "ar": "كوستر «القدس» بتصميم فني يجمع بين رموز المدينة والرمان، ليحمل روح القدس في تفاصيله."
+      }
+    },
+    {
+      "id": "b079da2e23514ef624dae1ef8cbdfda8",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783858417_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM.jpeg",
+        "https://www.cliche.ps/storage/images/product/1783858422_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "From the River to the Sea Coaster",
+        "ar": "كوستر من البحر إلى النهر"
+      },
+      "description": {
+        "en": "The “From the River to the Sea” Coaster features a Palestinian-inspired design combining an iconic phrase with an artistic illustration of Jerusalem’s skyline.",
+        "ar": "كوستر «من البحر إلى النهر» بتصميم فلسطيني يجمع العبارة الأيقونية مع رسم فني لمعالم القدس."
+      }
+    },
+    {
+      "id": "1337071f03170007ab227e04cd0c0211",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783858743_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(1).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783858748_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Fairuz – Mish Far’a Ma‘ay Coaster",
+        "ar": "كوستر فيروز – مش فارقة معاي"
+      },
+      "description": {
+        "en": "The “Fairuz – Mish Far’a Ma‘ay” Coaster features a bold artistic design inspired by Fairuz and her song “Mish Far’a Ma‘ay.”",
+        "ar": "كوستر «فيروز – مش فارقة معاي» بتصميم فني جريء مستوحى من فيروز وأغنيتها «مش فارقة معاي»."
+      }
+    },
+    {
+      "id": "d2598063b9c2c7e445b32b32506c7393",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783859011_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(2).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783859016_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Fa Inni Qareeb Coaster",
+        "ar": "كوستر فَإِنِّي قَرِيب"
+      },
+      "description": {
+        "en": "The “Fa Inni Qareeb” Coaster features a simple and expressive Arabic design carrying a deeply meaningful phrase with an artistic touch.",
+        "ar": "كوستر «فَإِنِّي قَرِيب» بتصميم عربي بسيط ومعبر، يحمل عبارة ذات معنى عميق بلمسة فنية مميزة."
+      }
+    },
+    {
+      "id": "2ec80b55b80e7ecabaf2ab7779976024",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783859168_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(3).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783859173_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Yafa Coaster",
+        "ar": "كوستر يافا"
+      },
+      "description": {
+        "en": "The “Yafa” Coaster features an artistic design inspired by the spirit of the city and its Palestinian identity, with a distinctive contemporary touch.",
+        "ar": "كوستر «يافا» بتصميم فني مستوحى من روح المدينة وهويتها الفلسطينية، بلمسة عصرية مميزة."
+      }
+    },
+    {
+      "id": "e09b80a3e9798fa71a64cab99187ab48",
+      "categoryId": "39",
+      "category": "coasters",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1783859291_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(4).jpeg",
+        "https://www.cliche.ps/storage/images/product/1783859295_WhatsApp%20Image%202026-07-12%20at%203.10.04%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Dopamine Coaster",
+        "ar": "كوستر دوبامين"
+      },
+      "description": {
+        "en": "The “Dopamine” Coaster features a bold and colorful design that brings energy and vibrancy to your everyday space.",
+        "ar": "كوستر «دوبامين» بتصميم جريء وملون يضيف طاقة وحيوية إلى تفاصيلك اليومية."
+      }
+    },
+    {
+      "id": "f5dafb44f14f34a7cc842ca935c297f8",
+      "categoryId": "40",
+      "category": "Magnets",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784035596_WhatsApp%20Image%202026-07-14%20at%204.26.10%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Al-Tarweeda Magnet",
+        "ar": "مغناطيس الترويدة"
+      },
+      "description": {
+        "en": "The “Al-Tarweeda” Magnet features a design inspired by Palestinian heritage, combining traditional characters, clothing, and the phrase “Shamali Ya Hawa” in a distinctive keepsake.",
+        "ar": "مغناطيس «الترويدة» بتصميم مستوحى من التراث الفلسطيني، يجمع بين الشخصيات والملابس التقليدية وعبارة «شمالي يا الهوى» في قطعة تذكارية مميزة."
+      }
+    },
+    {
+      "id": "ee5c29afd285785f8261a453e8cc1eae",
+      "categoryId": "40",
+      "category": "Magnets",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784035684_WhatsApp%20Image%202026-07-14%20at%204.26.10%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Al-Tarweeda Girl Magnet",
+        "ar": "مغناطيس الترويدة – بنت"
+      },
+      "description": {
+        "en": "The “Al-Tarweeda Girl” Magnet features a design inspired by Palestinian heritage, combining traditional clothing with the phrase “Shamali Ya Hawa” in a distinctive piece that carries the spirit of Palestine.",
+        "ar": "مغناطيس «الترويدة – بنت» بتصميم مستوحى من التراث الفلسطيني، يجمع بين الزي التقليدي وعبارة «شمالي يا الهوى» في قطعة مميزة تحمل روح فلسطين."
+      }
+    },
+    {
+      "id": "d00ec89851fc05f753ac4d758321e6d9",
+      "categoryId": "40",
+      "category": "Magnets",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784035806_WhatsApp%20Image%202026-07-14%20at%204.26.10%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Yafa Magnet",
+        "ar": "مغناطيس يافا"
+      },
+      "description": {
+        "en": "The “Yafa” Magnet features an artistic design inspired by the city of Yafa and its distinctive character, capturing the spirit of the city and its Palestinian identity.",
+        "ar": "مغناطيس «يافا» بتصميم فني مستوحى من مدينة يافا وتفاصيلها المميزة، في قطعة صغيرة تحمل روح المدينة وهويتها الفلسطينية."
+      }
+    },
+    {
+      "id": "25299c303a601b5a9bc10873958fd02c",
+      "categoryId": "40",
+      "category": "Magnets",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784035966_WhatsApp%20Image%202026-07-14%20at%204.26.10%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Jerusalem Magnet",
+        "ar": "مغناطيس القدس"
+      },
+      "description": {
+        "en": "The “Jerusalem” Magnet features an artistic design inspired by the city of Jerusalem, its landmarks, and Palestinian identity, capturing the spirit of the city in a distinctive keepsake.",
+        "ar": "مغناطيس «القدس» بتصميم فني مستوحى من مدينة القدس ومعالمها وهويتها الفلسطينية، في قطعة تذكارية تحمل روح المدينة."
+      }
+    },
+    {
+      "id": "67d6800b9e7bec4a9092ddd15a64d308",
+      "categoryId": "40",
+      "category": "Magnets",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784036031_WhatsApp%20Image%202026-07-14%20at%204.26.10%20PM%20(5).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "Palestine Magnet",
+        "ar": "مغناطيس فلسطين"
+      },
+      "description": {
+        "en": "The “Palestine” Magnet features a design inspired by the land and Palestinian identity, capturing the spirit of Palestine in a distinctive keepsake.",
+        "ar": "مغناطيس «فلسطين» بتصميم مستوحى من الأرض والهوية الفلسطينية، في قطعة تذكارية صغيرة تحمل فلسطين أينما كانت."
+      }
+    },
+    {
+      "id": "db1ecda093d4f7a2c5d38fd816f7c579",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784037167_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 7,
+      "name": {
+        "en": "Mercedes Keychain",
+        "ar": "تعليقة مفاتيح مرسيدس"
+      },
+      "description": {
+        "en": "A distinctive keychain inspired by the Mercedes logo, perfect for car enthusiasts.",
+        "ar": "تعليقة مفاتيح مميزة بتصميم مستوحى من شعار مرسيدس، مثالية لعشاق السيارات."
+      }
+    },
+    {
+      "id": "b0bc9e7af88d4fba19ca596121956f85",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784037302_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Škoda Keychain",
+        "ar": "تعليقة مفاتيح سكودا"
+      },
+      "description": {
+        "en": "A distinctive keychain inspired by the Škoda logo, perfect for car enthusiasts.",
+        "ar": "تعليقة مفاتيح مميزة بتصميم مستوحى من شعار سكودا، مثالية لعشاق السيارات."
+      }
+    },
+    {
+      "id": "29e448184ecdf16d082a1ef63ea55e9a",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784037604_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Maalesh Keychain",
+        "ar": "تعليقة مفاتيح معلش"
+      },
+      "description": {
+        "en": "A playful keychain designed as a bandage with the Arabic word “Maalesh,” adding a fun and distinctive touch to your keys.",
+        "ar": "تعليقة مفاتيح بتصميم طريف على شكل لاصق جروح وكلمة «معلش»، تضيف لمسة مرحة ومميزة لمفاتيحك."
+      }
+    },
+    {
+      "id": "86f6b4413f1048ddc408c5e90dcd251b",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784037746_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Formula 1 Keychain",
+        "ar": "تعليقة مفاتيح فورمولا 1"
+      },
+      "description": {
+        "en": "A keychain inspired by the world of Formula 1 racing, perfect for motorsport and speed enthusiasts.",
+        "ar": "تعليقة مفاتيح بتصميم مستوحى من عالم سباقات الفورمولا 1، مثالية لمحبي السرعة ورياضة السيارات."
+      }
+    },
+    {
+      "id": "125ae960efdb3b80227ffad4e9ca6bd3",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784037836_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Motorcycle Helmet Keychain",
+        "ar": "تعليقة مفاتيح خوذة دراجة نارية"
+      },
+      "description": {
+        "en": "A motorcycle helmet keychain, perfect for motorcycle enthusiasts, riders, and adventure lovers.",
+        "ar": "تعليقة مفاتيح بتصميم خوذة دراجة نارية، مناسبة لمحبي الدراجات والقيادة والمغامرات."
+      }
+    },
+    {
+      "id": "f786b65ba21bc822752ac502445f7fb4",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784038260_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Porsche Keychain",
+        "ar": "تعليقة مفاتيح بورش"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic Porsche logo design, a distinctive choice for car and sports automotive enthusiasts.",
+        "ar": "تعليقة مفاتيح بتصميم شعار بورش الشهير، خيار مميز لمحبي السيارات والتصاميم الرياضية."
+      }
+    },
+    {
+      "id": "4bc7288297105973eb084fba1ea63751",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784038369_WhatsApp%20Image%202026-07-14%20at%204.52.29%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Ferrari Keychain",
+        "ar": "تعليقة مفاتيح فيراري"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic Ferrari logo design, a distinctive choice for car, speed, and motorsport enthusiasts.",
+        "ar": "تعليقة مفاتيح بتصميم شعار فيراري الشهير، خيار مميز لمحبي السيارات والسرعة والتصاميم الرياضية."
+      }
+    },
+    {
+      "id": "58f16f47b8dac369b2a7a9ff1cf37f6f",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784038871_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 8,
+      "name": {
+        "en": "Dopamine Keychain",
+        "ar": "تعليقة مفاتيح دوبامين"
+      },
+      "description": {
+        "en": "A “Dopamine” keychain featuring a distinctive Arabic lettering design, adding a modern and playful touch to your keys or bag.",
+        "ar": "تعليقة مفاتيح بتصميم «دوبامين» بأسلوب خط عربي مميز، تضيف لمسة عصرية ومرحة إلى مفاتيحك أو حقيبتك."
+      }
+    },
+    {
+      "id": "6276b27bdb450770e7279161bb2382a3",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039042_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 9,
+      "name": {
+        "en": "“Speak So I Can See You” Keychain",
+        "ar": "تعليقة مفاتيح «تكلم حتى أراك»"
+      },
+      "description": {
+        "en": "A “Speak So I Can See You” keychain featuring a distinctive Arabic lettering design that combines a meaningful phrase with contemporary artistic style.",
+        "ar": "تعليقة مفاتيح بتصميم «تكلم حتى أراك» بأسلوب خط عربي مميز، تجمع بين العبارة العميقة والتصميم الفني المعاصر."
+      }
+    },
+    {
+      "id": "fc21cab58c049d25e81bb97309a6beaa",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039183_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Aha” Keychain",
+        "ar": "تعليقة مفاتيح «أحا»"
+      },
+      "description": {
+        "en": "An “Aha” keychain featuring a bold and distinctive Arabic lettering design, adding a playful and unconventional touch to your keys or bag.",
+        "ar": "تعليقة مفاتيح بتصميم «أحا» بأسلوب خط عربي جريء ومميز، تضيف لمسة مرحة وغير تقليدية إلى مفاتيحك أو حقيبتك."
+      }
+    },
+    {
+      "id": "cf2bfd111c7893f49d1ce9d5a6c90447",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039332_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "“Leave Me Alone” Keychain",
+        "ar": "تعليقة مفاتيح «حل عني»"
+      },
+      "description": {
+        "en": "A “Leave Me Alone” keychain featuring a bold and playful Arabic lettering design, adding personality to your keys or bag.",
+        "ar": "تعليقة مفاتيح بتصميم «حل عني» بأسلوب خط عربي جريء ومرح، تضيف لمسة من الشخصية إلى مفاتيحك أو حقيبتك."
+      }
+    },
+    {
+      "id": "9612b6602feec48eb9bbcdbeed59bcd1",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039773_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Lightning Bolt Keychain",
+        "ar": "تعليقة مفاتيح برق"
+      },
+      "description": {
+        "en": "A keychain featuring a bold and distinctive lightning bolt design, a great choice for fans of modern designs, energy, and dynamic style.",
+        "ar": "تعليقة مفاتيح بتصميم برق جريء ومميز، خيار رائع لمحبي التصاميم العصرية والطاقة والحركة."
+      }
+    },
+    {
+      "id": "6407fc70af70601908aea6acce3698bf",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039867_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Stranger Things Keychain",
+        "ar": "تعليقة مفاتيح سترينجر ثينغز"
+      },
+      "description": {
+        "en": "A keychain featuring a design inspired by the iconic Stranger Things series, a distinctive choice for fans of the show, mystery, and supernatural themes.",
+        "ar": "تعليقة مفاتيح بتصميم مستوحى من مسلسل سترينجر ثينغز الشهير، خيار مميز لمحبي المسلسل وأجواء الغموض والخيال."
+      }
+    },
+    {
+      "id": "4075f027764aa22c2fa65eb33ae0ca6c",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784039986_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "XO Keychain",
+        "ar": "تعليقة مفاتيح XO"
+      },
+      "description": {
+        "en": "A keychain featuring the distinctive XO design, a great choice for music lovers and fans of modern, minimalist designs.",
+        "ar": "تعليقة مفاتيح بتصميم XO المميز، خيار رائع لمحبي الموسيقى والتصاميم العصرية والبسيطة."
+      }
+    },
+    {
+      "id": "4fed2c84cc15ad1ed911387164e0da2a",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040124_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Red Bull Keychain",
+        "ar": "تعليقة مفاتيح ريد بُل"
+      },
+      "description": {
+        "en": "A keychain featuring a design inspired by the iconic Red Bull can, a distinctive choice for fans of energetic and youthful designs.",
+        "ar": "تعليقة مفاتيح بتصميم مستوحى من علبة ريد بُل الشهيرة، خيار مميز لمحبي التصاميم الشبابية والطاقة والحركة."
+      }
+    },
+    {
+      "id": "f1c9d0462178c5ec6c634b7c96ed3802",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040201_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(1).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Drake Keychain",
+        "ar": "تعليقة مفاتيح دريك"
+      },
+      "description": {
+        "en": "A keychain featuring a Drake-inspired design, a distinctive choice for fans of music, rap, and contemporary style.",
+        "ar": "تعليقة مفاتيح بتصميم مستوحى من دريك، خيار مميز لمحبي الموسيقى والراب والتصاميم العصرية."
+      }
+    },
+    {
+      "id": "a5d2effba2f46b8a20b7cd41a5259211",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040286_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(2).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "تعليقة مفاتيح كرة قدم",
+        "ar": "تعليقة مفاتيح كرة قدم"
+      },
+      "description": {
+        "en": "A keychain featuring a classic football design, a distinctive choice for football and sports enthusiasts.",
+        "ar": "تعليقة مفاتيح بتصميم كرة قدم كلاسيكية، خيار مميز لمحبي كرة القدم والرياضة."
+      }
+    },
+    {
+      "id": "4af7ae6cef2e6fd4a296c3558bd45f1f",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040358_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(3).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Basketball 23 Keychain",
+        "ar": "تعليقة مفاتيح كرة السلة 23"
+      },
+      "description": {
+        "en": "A keychain featuring a basketball design with the number 23, a distinctive choice for basketball and sports enthusiasts.",
+        "ar": "تعليقة مفاتيح بتصميم كرة سلة ورقم 23، خيار مميز لمحبي كرة السلة والرياضة."
+      }
+    },
+    {
+      "id": "e1b2f7b08764db41525090e7665d831d",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040529_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(4).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Billiards Keychain",
+        "ar": "تعليقة مفاتيح بلياردو"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic number 8 billiard ball design, a distinctive choice for billiards fans and lovers of classic designs.",
+        "ar": "تعليقة مفاتيح بتصميم كرة البلياردو رقم 8 الشهيرة، خيار مميز لمحبي البلياردو والتصاميم الكلاسيكية."
+      }
+    },
+    {
+      "id": "7bdd76e8f2a29cdf838566b0249817e9",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040611_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(5).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Captain America Keychain",
+        "ar": "تعليقة مفاتيح كابتن أمريكا"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic Captain America shield design, a distinctive choice for superhero fans and lovers of iconic designs.",
+        "ar": "تعليقة مفاتيح بتصميم درع كابتن أمريكا الشهير، خيار مميز لمحبي الأبطال الخارقين والتصاميم الأيقونية."
+      }
+    },
+    {
+      "id": "24cc126d22835ca8ad02722f053beb0d",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784040700_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(6).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Superman Keychain",
+        "ar": "تعليقة مفاتيح سوبرمان"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic Superman logo design, a distinctive choice for superhero fans and lovers of iconic designs.",
+        "ar": "تعليقة مفاتيح بتصميم شعار سوبرمان الشهير، خيار مميز لمحبي الأبطال الخارقين والتصاميم الأيقونية."
+      }
+    },
+    {
+      "id": "3889366164c404280381249f34d5ae2c",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784041069_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(7).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 8,
+      "name": {
+        "en": "Palestinian Embroidery Keychain",
+        "ar": "تعليقة مفاتيح تطريز فلسطيني"
+      },
+      "description": {
+        "en": "A keychain featuring a design inspired by Palestinian embroidery, combining traditional patterns and Palestinian identity in a distinctive accessory.",
+        "ar": "تعليقة مفاتيح بتصميم مستوحى من التطريز الفلسطيني، تجمع بين النقوش التراثية والهوية الفلسطينية في قطعة صغيرة ومميزة."
+      }
+    },
+    {
+      "id": "5ca531aeb968c4762f0940eea0975f29",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784041146_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(8).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Hello Kitty Keychain",
+        "ar": "تعليقة مفاتيح هيلو كيتي"
+      },
+      "description": {
+        "en": "A keychain featuring the iconic Hello Kitty character, a cute and distinctive choice for fans of cartoon characters and playful designs.",
+        "ar": "تعليقة مفاتيح بتصميم شخصية هيلو كيتي الشهيرة، خيار لطيف ومميز لمحبي الشخصيات الكرتونية والتصاميم المرحة."
+      }
+    },
+    {
+      "id": "f6000a3a9e3ea19078ea5cdc643b2cfe",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784041261_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(10).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041241_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(9).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041241_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(10).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041241_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(11).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041269_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(9).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041269_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(10).jpeg",
+        "https://www.cliche.ps/storage/images/product/1784041269_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM%20(11).jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "The Powerpuff Girls Keychain",
+        "ar": "تعليقة مفاتيح فتيات القوة"
+      },
+      "description": {
+        "en": "تعليقات مفاتيح بتصاميم مستوحاة من شخصيات فتيات القوة الثلاث: بلوسوم، بابلز وباتركاب، بألوان وتفاصيل مميزة لكل شخصية، ومرفقة بحلقة معدنية لتثبيتها بسهولة مع المفاتيح أو الحقائب.",
+        "ar": "تعليقة مفاتيح بتصاميم شخصيات فتيات القوة الثلاث: بلوسوم، بابلز وباتركاب، خيار مرح وملون لمحبي الشخصيات الكرتونية."
+      }
+    },
+    {
+      "id": "bf81b1331b983aa42d0abecd865e67f0",
+      "categoryId": "41",
+      "category": "Charms",
+      "price": 10,
+      "compareAt": null,
+      "images": [
+        "https://www.cliche.ps/storage/images/product/1784041486_WhatsApp%20Image%202026-07-14%20at%205.20.23%20PM.jpeg"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "stock": 10,
+      "name": {
+        "en": "Toothless Keychain",
+        "ar": "تعليقة مفاتيح توثليس"
+      },
+      "description": {
+        "en": "A keychain featuring Toothless, the iconic black dragon with distinctive green eyes, a fun choice for fans of dragons and animated characters.",
+        "ar": "تعليقة مفاتيح بتصميم توثليس، التنين الأسود الشهير بعيونه الخضراء المميزة، خيار مرح لمحبي التنانين والشخصيات الكرتونية."
+      }
+    }
+  ]
+}

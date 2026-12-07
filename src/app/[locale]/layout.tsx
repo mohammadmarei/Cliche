@@ -1,0 +1,61 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { Alexandria, Readex_Pro } from "next/font/google";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { routing } from "@/i18n/routing";
+import { dirOf } from "@/i18n/config";
+import { Providers } from "@/components/Providers";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
+import { Intro } from "@/components/intro/Intro";
+import { introScript, themeScript } from "@/components/intro/intro-script";
+import { getCategories, getProducts } from "@/lib/data";
+import "../globals.css";
+
+// Body text (Arabic + Latin): Readex Pro.
+const body = Readex_Pro({ subsets: ["arabic", "latin"], variable: "--font-body", display: "swap" });
+// Headings: modern geometric Arabic + Latin, for a more editorial look.
+const display = Alexandria({ subsets: ["arabic", "latin"], variable: "--font-head", display: "swap" });
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+  return {
+    title: { default: t("title"), template: `%s · Cliché` },
+    description: t("description"),
+  };
+}
+
+export default async function LocaleLayout({ children, params }: LayoutProps<"/[locale]">) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  const [categories, products] = await Promise.all([getCategories(), getProducts()]);
+  const navCategories = categories.map((c) => ({ ...c, cover: products.find((p) => p.category === c.id && p.image)?.image }));
+
+  return (
+    <html
+      suppressHydrationWarning
+      lang={locale}
+      dir={dirOf(locale)}
+      className={`${body.variable} ${display.variable} antialiased`}
+    >
+      <body className="min-h-dvh flex flex-col font-sans">
+        <script dangerouslySetInnerHTML={{ __html: themeScript + introScript }} />
+        <NextIntlClientProvider>
+          <Providers>
+            <Intro />
+            <Header categories={navCategories} />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </Providers>
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}
