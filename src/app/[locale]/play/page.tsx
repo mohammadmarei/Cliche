@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Games } from "@/components/play/Games";
+import { ExploreMore } from "@/components/ui/ExploreMore";
 import { getProducts } from "@/lib/data";
 import { tx } from "@/lib/i18n-text";
 
@@ -28,6 +29,7 @@ export default async function PlayPage({ params, searchParams }: PageProps<"/[lo
     <>
       <PageHeader eyebrow={t("eyebrow")} title={t("title")} subtitle={t("subtitle")} />
       <Games memoryItems={memoryItems} initial={typeof game === "string" ? game : undefined} />
+      <ExploreMore current="play" className="pb-20" />
     </>
   );
 }

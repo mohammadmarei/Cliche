@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Studio } from "@/components/design/Studio";
+import { ExploreMore } from "@/components/ui/ExploreMore";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/design">) {
   const { locale } = await params;
@@ -10,5 +11,10 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/design">
 export default async function DesignPage({ params }: PageProps<"/[locale]/design">) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <Studio />;
+  return (
+    <>
+      <Studio />
+      <ExploreMore current="design" className="pb-20" />
+    </>
+  );
 }

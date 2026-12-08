@@ -229,3 +229,7 @@ html[data-theme="dark"] body {
 }
 html[data-theme="dark"] header { --tw-bg-opacity: 1; }
 html[data-theme="dark"] .grain::after { opacity: 0.12; }
+
+/* Embedded maps follow the monochrome palette */
+.map-frame { filter: grayscale(1) contrast(1.05); }
+html[data-theme="dark"] .map-frame { filter: grayscale(1) invert(0.92) contrast(0.9); }

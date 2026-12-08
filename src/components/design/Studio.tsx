@@ -30,6 +30,34 @@ async function toPng(svg: string, size = 1600) {
   return c.toDataURL("image/png");
 }
 
+/** Loading overlay while the AI draws: stages that change over time and an estimated progress bar. */
+function Working() {
+  const t = useTranslations("studio");
+  const [sec, setSec] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setSec((s) => s + 1), 1000);
+    return () => clearInterval(id);
+  }, []);
+  const stage = sec < 6 ? 0 : sec < 16 ? 1 : sec < 30 ? 2 : 3;
+  const pct = Math.min(95, Math.round((1 - Math.exp(-sec / 18)) * 100));
+  return (
+    <div className="absolute inset-0 grid place-items-center bg-paper/70 backdrop-blur-sm">
+      <div className="w-64 text-center">
+        <motion.div className="mx-auto h-12 w-12 rounded-full border-2 border-ink border-t-transparent" animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 0.9, ease: "linear" }} />
+        <AnimatePresence mode="wait">
+          <motion.p key={stage} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} className="mt-4 text-sm font-semibold">
+            {t(`workSteps.${stage}`)}
+          </motion.p>
+        </AnimatePresence>
+        <div className="mt-3 h-1 overflow-hidden rounded-full bg-ink/10">
+          <div className="h-full bg-sun transition-[width] duration-1000 ease-linear" style={{ width: `${pct}%` }} />
+        </div>
+        <p className="mt-2 text-[11px] text-mute">{t("workHint")}</p>
+      </div>
+    </div>
+  );
+}
+
 export function Studio() {
   const t = useTranslations("studio");
   const locale = useLocale();
@@ -173,14 +201,7 @@ export function Studio() {
               </motion.div>
             </AnimatePresence>
             {!current && !busy && <p className="absolute bottom-6 rounded-full bg-paper/80 px-4 py-1.5 text-sm text-mute backdrop-blur">{t("sideEmpty")}</p>}
-            {busy && (
-              <div className="absolute inset-0 grid place-items-center bg-paper/60 backdrop-blur-sm">
-                <div className="text-center">
-                  <motion.div className="mx-auto h-12 w-12 rounded-full border-2 border-ink border-t-transparent" animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 0.9, ease: "linear" }} />
-                  <p className="mt-4 text-sm font-semibold">{t("working")}</p>
-                </div>
-              </div>
-            )}
+            {busy && <Working />}
             <span className="absolute start-4 top-4 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold shadow-sm">
               {t(`views.${side}`)}
               {current && <span className="text-mute"> · {current.ai ? "✦ AI" : mode === "manual" ? t("modeManual") : t("local")}</span>}

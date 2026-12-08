@@ -13,6 +13,7 @@ import { Logo } from "./Logo";
 import { LangSwitcher } from "./LangSwitcher";
 import { ThemeToggle } from "./ThemeToggle";
 import { CartDrawer } from "@/components/shop/CartDrawer";
+import { EXPLORE } from "@/components/ui/ExploreMore";
 
 export type NavCategory = Category & { cover?: string | null };
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -22,7 +23,8 @@ export function Header({ categories }: { categories: NavCategory[] }) {
   const locale = useLocale();
   const pathname = usePathname();
   const cart = useCart();
-  const { user, isAdmin } = useAuth();
+  const { user, profile, isAdmin } = useAuth();
+  const initial = (profile?.name || user?.displayName || user?.email || "").slice(0, 1).toUpperCase();
   const [hidden, setHidden] = useState(false);
   const [solid, setSolid] = useState(false);
   const [menu, setMenu] = useState(false);
@@ -86,7 +88,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
                     )}
                   </>
                 );
-                const cls = `relative isolate flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition-colors ${on ? "text-ink" : "text-ink/65 hover:text-ink"}`;
+                const cls = `relative isolate flex items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors ${on ? "text-ink" : "text-ink/65 hover:text-ink"}`;
                 return "mega" in item ? (
                   <button key={item.key} type="button" onMouseEnter={() => { setPill(item.key); openMega(); }} onFocus={openMega} onClick={() => setMega((m) => !m)} className={cls} aria-expanded={mega}>
                     {inner}
@@ -101,7 +103,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
             <Link
               href="/design"
               onMouseEnter={closeMega}
-              className={`group relative flex items-center gap-2 overflow-hidden rounded-full px-4 py-[11px] text-sm font-semibold transition ${pathname.startsWith("/design") ? "bg-sun text-ink" : "bg-ink text-paper hover:bg-sun hover:text-ink"}`}
+              className={`group relative flex shrink-0 items-center gap-2 overflow-hidden whitespace-nowrap rounded-full px-4 py-[11px] text-sm font-semibold transition ${pathname.startsWith("/design") ? "bg-sun text-ink" : "bg-ink text-paper hover:bg-sun hover:text-ink"}`}
             >
               <span className="text-sun transition group-hover:rotate-90 group-hover:text-ink" aria-hidden>✦</span>
               {t("design")}
@@ -122,11 +124,14 @@ export function Header({ categories }: { categories: NavCategory[] }) {
             <LangSwitcher className="me-2 hidden sm:block" />
             <ThemeToggle />
             <Link href="/account" aria-label={t("account")} className="relative hidden h-10 w-10 place-items-center rounded-full transition hover:bg-chalk sm:grid">
-              <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
-                <circle cx="12" cy="8" r="4" />
-                <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" />
-              </svg>
-              {user && <span className="absolute end-2 top-2 h-2 w-2 rounded-full bg-sun ring-2 ring-paper" />}
+              {user ? (
+                <span className="display grid h-8 w-8 place-items-center rounded-full bg-sun text-sm text-ink ring-2 ring-ink/80" title={profile ? `${profile.points} ✦` : undefined}>{initial || "✦"}</span>
+              ) : (
+                <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" />
+                </svg>
+              )}
             </Link>
             <button type="button" onClick={() => cart.setOpen(true)} aria-label={t("cart")} className="relative grid h-10 w-10 place-items-center rounded-full transition hover:bg-chalk">
               <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden>
@@ -207,6 +212,16 @@ export function Header({ categories }: { categories: NavCategory[] }) {
                   </div>
                 </Link>
               </div>
+              <div className="border-t border-ink/10 bg-chalk/50">
+                <div className="wrap flex flex-wrap items-center gap-2 py-3">
+                  <span className="eyebrow me-2 text-mute">{t("more")}</span>
+                  {EXPLORE.filter((k) => k !== "shop").map((k) => (
+                    <Link key={k} href={`/${k}` as "/design"} className="rounded-full border border-ink/10 bg-paper px-4 py-2 text-sm font-medium transition hover:border-ink hover:bg-ink hover:text-paper">
+                      {t(k)}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             </motion.div>
           )}
         </AnimatePresence>
@@ -231,13 +246,23 @@ export function Header({ categories }: { categories: NavCategory[] }) {
               </button>
             </div>
             <nav className="flex flex-1 flex-col justify-center gap-1 overflow-y-auto px-6">
-              {[{ href: "/shop", label: t("shop") }, ...categories.slice(0, 5).map((c) => ({ href: `/shop?category=${c.id}`, label: tx(c.name, locale) })), { href: "/design", label: t("design") }, { href: "/play", label: t("play") }, { href: "/account", label: t("account") }].map((l, i) => (
+              {[{ href: "/shop", label: t("shop") }, { href: "/design", label: t("design") }, { href: "/recycle", label: t("recycle") }, { href: "/secondhand", label: t("secondhand") }, { href: "/play", label: t("play") }, { href: "/account", label: user ? t("myAccount") : t("account") }, ...(isAdmin ? [{ href: "/admin", label: t("admin") }] : [])].map((l, i) => (
                 <div key={l.href} className="overflow-hidden">
                   <motion.div initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ delay: 0.15 + i * 0.05, duration: 0.7, ease: EASE }}>
-                    <Link href={l.href} className="display block py-1 text-5xl transition-colors hover:text-sun">{l.label}</Link>
+                    <Link href={l.href as "/shop"} className="display flex items-center gap-3 py-1 text-4xl transition-colors hover:text-sun">
+                      <span className="text-xs font-sans text-paper/35" dir="ltr">0{i + 1}</span>
+                      {l.label}
+                    </Link>
                   </motion.div>
                 </div>
               ))}
+              <motion.div className="mt-6 flex flex-wrap gap-2" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
+                {categories.slice(0, 8).map((c) => (
+                  <Link key={c.id} href={{ pathname: "/shop", query: { category: c.id } }} className="rounded-full border border-paper/15 px-3.5 py-1.5 text-sm text-paper/75 transition hover:border-sun hover:text-sun">
+                    {tx(c.name, locale)}
+                  </Link>
+                ))}
+              </motion.div>
             </nav>
             <div className="px-6 pb-8">
               <Logo className="h-12 w-auto" />

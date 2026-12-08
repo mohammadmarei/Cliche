@@ -18,6 +18,9 @@ const body = Readex_Pro({ subsets: ["arabic", "latin"], variable: "--font-body",
 // Headings: modern geometric Arabic + Latin, for a more editorial look.
 const display = Alexandria({ subsets: ["arabic", "latin"], variable: "--font-head", display: "swap" });
 
+// Catalogue pages re-read Firestore at most once a minute, so products added in the dashboard show up.
+export const revalidate = 60;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }

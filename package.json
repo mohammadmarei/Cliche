@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "seed:community": "tsx --env-file=.env.local scripts/seed-community.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "rules": "firebase deploy --only firestore"
   },

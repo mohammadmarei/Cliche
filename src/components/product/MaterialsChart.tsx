@@ -9,18 +9,17 @@ export type MaterialSlice = { label: string; percent: number; color: string; eco
 
 export function MaterialsChart({ slices, ecoLabel }: { slices: MaterialSlice[]; ecoLabel: string }) {
   const R = 52, C = 2 * Math.PI * R;
-  let acc = 0;
+  const starts = slices.map((_, i) => slices.slice(0, i).reduce((n, s) => n + (s.percent / 100) * C, 0));
   const ecoShare = slices.filter((s) => s.eco).reduce((n, s) => n + s.percent, 0);
 
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-      <div className="relative mx-auto h-40 w-40 shrink-0">
+      <div className="relative mx-auto h-44 w-44 shrink-0">
         <svg viewBox="0 0 140 140" className="h-full w-full -rotate-90">
           <circle cx="70" cy="70" r={R} fill="none" stroke="rgba(0,0,0,.06)" strokeWidth="20" />
           {slices.map((s, i) => {
             const len = (s.percent / 100) * C;
-            const offset = -acc;
-            acc += len;
+            const offset = -starts[i];
             return (
               <motion.circle
                 key={s.label}
@@ -41,9 +40,9 @@ export function MaterialsChart({ slices, ecoLabel }: { slices: MaterialSlice[]; 
           })}
         </svg>
         <div className="absolute inset-0 grid place-items-center text-center">
-          <div>
-            <div className="font-display text-3xl text-ink" dir="ltr">{ecoShare}%</div>
-            <div className="text-[11px] font-semibold text-ink/50">{ecoLabel}</div>
+          <div className="max-w-[5.75rem]">
+            <div className="font-display text-3xl leading-none text-ink" dir="ltr">{ecoShare}%</div>
+            <div className="mt-1 text-[10px] font-semibold leading-tight text-ink/55 text-balance">{ecoLabel}</div>
           </div>
         </div>
       </div>

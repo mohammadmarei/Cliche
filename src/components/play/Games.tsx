@@ -16,7 +16,7 @@ export function Games({ memoryItems, initial }: { memoryItems: MemoryItem[]; ini
   const [game, setGame] = useState<GameId>(GAMES.includes(initial as GameId) ? (initial as GameId) : "sort");
 
   return (
-    <div className="wrap pb-20">
+    <div className="wrap">
       <div className="grid gap-3 sm:grid-cols-3">
         {GAMES.map((g, i) => (
           <button
