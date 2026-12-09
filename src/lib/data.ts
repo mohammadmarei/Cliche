@@ -39,7 +39,32 @@ export const getRecyclePoints = async () => (await list<RecyclePoint>("recyclePo
 // Apparel first, then accessories, then gifts & paper goods.
 const CATEGORY_RANK = ["hoodies", "tshirts", "caps", "kuffiyeh", "kids", "bags", "packages", "drinkware", "posters", "planners", "charms", "magnets", "coasters"];
 const rank = (id: string) => (CATEGORY_RANK.indexOf(id) + 1 || 99);
-export const getCategories = async () => (await list<Category>("categories", CATEGORIES)).sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order);
+// Category names for languages the catalogue doesn't carry yet (stored names win when present).
+const CATEGORY_NAMES: Record<string, Record<string, string>> = {
+  hoodies: { es: "Sudaderas", fr: "Sweats à capuche", ru: "Худи", zh: "连帽衫" },
+  tshirts: { es: "Camisetas", fr: "T-shirts", ru: "Футболки", zh: "T恤" },
+  caps: { es: "Gorras", fr: "Casquettes", ru: "Кепки", zh: "帽子" },
+  kuffiyeh: { es: "Kufiya", fr: "Keffieh", ru: "Куфии", zh: "库菲亚头巾" },
+  kids: { es: "Ropa infantil", fr: "Vêtements enfants", ru: "Детская одежда", zh: "童装" },
+  bags: { es: "Bolsos", fr: "Sacs", ru: "Сумки", zh: "包袋" },
+  packages: { es: "Paquetes", fr: "Coffrets", ru: "Наборы", zh: "礼盒" },
+  drinkware: { es: "Tazas", fr: "Mugs et gourdes", ru: "Посуда для напитков", zh: "杯具" },
+  posters: { es: "Pósteres", fr: "Affiches", ru: "Постеры", zh: "海报" },
+  planners: { es: "Agendas y cuadernos", fr: "Agendas et carnets", ru: "Ежедневники и блокноты", zh: "手账与笔记本" },
+  charms: { es: "Colgantes", fr: "Breloques", ru: "Брелоки", zh: "挂饰" },
+  magnets: { es: "Imanes", fr: "Magnets", ru: "Магниты", zh: "冰箱贴" },
+  coasters: { es: "Posavasos", fr: "Sous-verres", ru: "Подставки", zh: "杯垫" },
+  gowns: { es: "Togas", fr: "Toges", ru: "Мантии", zh: "学位袍" },
+};
+const withNames = (c: Category): Category => {
+  const extra = CATEGORY_NAMES[c.id];
+  if (!extra) return c;
+  const name = { ...c.name };
+  for (const [l, v] of Object.entries(extra)) if (!name[l] || (l === "es" && name.es === name.en)) name[l] = v;
+  return { ...c, name };
+};
+export const getCategories = async () =>
+  (await list<Category>("categories", CATEGORIES)).map(withNames).sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order);
 
 export async function getCatalog() {
   const [products, patterns, materials, artisans, categories] = await Promise.all([getProducts(), getPatterns(), getMaterials(), getArtisans(), getCategories()]);

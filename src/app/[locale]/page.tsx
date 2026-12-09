@@ -6,7 +6,8 @@ import { Marquee } from "@/components/home/Marquee";
 import { ProductCard } from "@/components/shop/ProductCard";
 import { Reveal } from "@/components/ui/Reveal";
 import { getCategories, getProducts } from "@/lib/data";
-import { tx } from "@/lib/i18n-text";
+import { Anatomy } from "@/components/home/Anatomy";
+import { formatPrice, tx } from "@/lib/i18n-text";
 import { routing } from "@/i18n/routing";
 
 function SectionHead({ n, title, sub, href, cta }: { n: string; title: string; sub?: string; href?: string; cta?: string }) {
@@ -77,6 +78,9 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   const designShots = [pick("tshirts", 1), pick("hoodies", 1), pick("tshirts", 2)].filter(Boolean) as typeof products;
   const storyShot = pick("kuffiyeh") ?? pick("hoodies", 2);
   const storySecond = pick("hoodies", 3) ?? pick("tshirts", 3);
+  // "Anatomy of a hoodie": one piece told through its own five photos.
+  // (its cut-out images live in public/anatomy, so the section only shows when that product exists)
+  const anatomyPiece = withPhoto.find((p) => p.id === "71344a775cdd178d77990a0b7d47baaa");
   const strip =withPhoto.filter((p) => (p.images?.length ?? 0) > 1).slice(0, 12);
 
   return (
@@ -119,6 +123,8 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           ))}
         </div>
       </section>
+
+      {anatomyPiece && <Anatomy product={{ id: anatomyPiece.id, name: tx(anatomyPiece.name, locale), price: formatPrice(anatomyPiece.price, locale) }} />}
 
       {/* Design your own */}
       <section className="wrap pt-20 sm:pt-24">

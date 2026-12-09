@@ -12,7 +12,7 @@ import { Link } from "@/i18n/navigation";
 import { Field, inputClass } from "@/components/ui/Field";
 import { CartThumb } from "./CartDrawer";
 
-const COUNTRIES = ["Palestine", "Jordan", "United Arab Emirates", "Saudi Arabia", "Qatar", "Spain", "France", "Germany", "United Kingdom", "United States", "Other"];
+const COUNTRIES = ["Palestine", "Jordan", "United Arab Emirates", "Saudi Arabia", "Qatar", "Spain", "France", "Russia", "China", "Germany", "United Kingdom", "United States", "Other"];
 export const POINTS_PER_10_ILS = 100;
 
 export function Checkout() {
@@ -115,7 +115,7 @@ export function Checkout() {
           <fieldset className="space-y-4">
             <legend className={legend}>{t("shipping")}</legend>
             <Field label={t("country")}>
-              <select name="country" className={inputClass} defaultValue={locale === "es" ? "Spain" : COUNTRIES[0]}>
+              <select name="country" className={inputClass} defaultValue={({ es: "Spain", fr: "France", ru: "Russia", zh: "China" } as Record<string, string>)[locale] ?? COUNTRIES[0]}>
                 {COUNTRIES.map((c) => <option key={c}>{c}</option>)}
               </select>
             </Field>

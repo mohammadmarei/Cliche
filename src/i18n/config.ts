@@ -1,7 +1,7 @@
 // To add a language (e.g. French): add it here, then create messages/fr.json
 // by copying messages/en.json and translating the values. Products, patterns and
 // materials keep their text as { locale: text } maps, so admins can fill "fr" in the dashboard.
-export const locales = ["ar", "en", "es"] as const;
+export const locales = ["ar", "en", "es", "fr", "ru", "zh"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "ar";
 

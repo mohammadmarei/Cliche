@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Alexandria, Readex_Pro } from "next/font/google";
+import { Alexandria, Instrument_Serif, Montserrat, Readex_Pro } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -17,6 +17,11 @@ import "../globals.css";
 const body = Readex_Pro({ subsets: ["arabic", "latin"], variable: "--font-body", display: "swap" });
 // Headings: modern geometric Arabic + Latin, for a more editorial look.
 const display = Alexandria({ subsets: ["arabic", "latin"], variable: "--font-head", display: "swap" });
+// Editorial accent for Latin scripts only (italic words in big titles). Arabic keeps Alexandria.
+const accent = Instrument_Serif({ subsets: ["latin", "latin-ext"], weight: "400", style: ["normal", "italic"], variable: "--font-accent", display: "swap" });
+
+// Cyrillic fallback (Russian): Readex/Alexandria have no Cyrillic glyphs. Chinese uses system CJK fonts (see globals.css).
+const cyrillic = Montserrat({ subsets: ["cyrillic", "cyrillic-ext"], variable: "--font-cyr", display: "swap", preload: false });
 
 // Catalogue pages re-read Firestore at most once a minute, so products added in the dashboard show up.
 export const revalidate = 60;
@@ -46,7 +51,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       suppressHydrationWarning
       lang={locale}
       dir={dirOf(locale)}
-      className={`${body.variable} ${display.variable} antialiased`}
+      className={`${body.variable} ${display.variable} ${accent.variable} ${cyrillic.variable} antialiased`}
     >
       <body className="min-h-dvh flex flex-col font-sans">
         <script dangerouslySetInnerHTML={{ __html: themeScript + introScript }} />

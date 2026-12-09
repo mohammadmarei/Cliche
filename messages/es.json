@@ -784,5 +784,101 @@
       "title": "Mi cuenta",
       "text": "Pedidos y puntos en un lugar."
     }
+  },
+  "anatomy": {
+    "eyebrow": "De cerca",
+    "title": "La sudadera kufiya, de cerca",
+    "parts": {
+      "hood": "Capucha",
+      "sleeve": "Kufiya bordada en lana",
+      "body": "Borlas bordadas",
+      "pocket": "Bolsillo frontal"
+    },
+    "before": "La prenda",
+    "after": "Las líneas",
+    "ctaRecycle": "Recicla una prenda",
+    "ctaProduct": "Pídela — {price}",
+    "xray": {
+      "kicker": "La prenda",
+      "title": "Sudadera",
+      "em": "Kufiya",
+      "text": "Una sudadera negra y gruesa con una kufiya bordada en lana que rodea los hombros, delante y detrás. Baja para verla de cerca."
+    },
+    "macro": {
+      "kicker": "Bordado",
+      "title": "Lana sobre",
+      "em": "Algodón",
+      "text": "Bordado en hilo de lana inspirado en la kufiya palestina, sobre una sudadera gruesa de 325 g.",
+      "mix": [
+        {
+          "label": "Algodón",
+          "percent": 80,
+          "eco": false
+        },
+        {
+          "label": "Poliéster",
+          "percent": 20,
+          "eco": false
+        }
+      ]
+    },
+    "layers": {
+      "kicker": "Detalles",
+      "title": "Detalles",
+      "em": "que Importan",
+      "text": "Borlas bordadas, puños acanalados y bolsillo delantero: cada detalle hecho con cuidado.",
+      "tiles": {
+        "tassels": "Borlas",
+        "cuff": "Puño",
+        "pocket": "Bolsillo"
+      }
+    },
+    "full": {
+      "kicker": "El corte",
+      "title": "Para",
+      "em": "Cada Día",
+      "text": "Un corte algo holgado, con puños y bajo acanalados que mantienen la forma.",
+      "tag": "Diseñada en Ramallah"
+    },
+    "split": {
+      "kicker": "Tuya",
+      "title": "Lista para",
+      "em": "Enviar",
+      "text": "Pídela hoy en tu talla. Cuando ya no la uses, tráela para reciclar y gana puntos."
+    },
+    "views": {
+      "kicker": "Todos los ángulos",
+      "title": "Mírala desde",
+      "em": "Cada Lado",
+      "text": "Gira la prenda por sus cuatro lados: frente, espalda, derecha e izquierda.",
+      "names": {
+        "front": "Frente",
+        "back": "Espalda",
+        "right": "Derecha",
+        "left": "Izquierda"
+      },
+      "specs": {
+        "front": [
+          "Kufiya bordada en pecho y hombros",
+          "Borlas bordadas que caen en V",
+          "Bolsillo frontal amplio"
+        ],
+        "back": [
+          "La kufiya sigue por la espalda",
+          "Capucha amplia contra el frío",
+          "Corte holgado y cómodo"
+        ],
+        "right": [
+          "El bordado rodea el hombro",
+          "Manga larga con puño acanalado",
+          "Caída cómoda y holgada"
+        ],
+        "left": [
+          "El mismo bordado en el otro hombro, simétrico",
+          "Bajo acanalado que mantiene la forma",
+          "Tejido cálido de 325 g"
+        ]
+      }
+    }
   }
 }

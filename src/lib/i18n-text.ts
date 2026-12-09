@@ -8,11 +8,12 @@ export function tx(value: unknown, locale: string): string {
 }
 
 export function formatPrice(ils: number, locale: string) {
-  // Prices are stored in ILS; show EUR to Spanish visitors (rough demo rate).
-  if (locale === "es") {
-    return new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR" }).format(ils * 0.25);
+  // Prices are stored in ILS; show EUR to Spanish and French visitors (rough demo rate).
+  if (locale === "es" || locale === "fr") {
+    return new Intl.NumberFormat(locale === "fr" ? "fr-FR" : "es-ES", { style: "currency", currency: "EUR" }).format(ils * 0.25);
   }
-  return new Intl.NumberFormat(locale === "ar" ? "ar-PS" : "en-US", {
+  const tag = { ar: "ar-PS", ru: "ru-RU", zh: "zh-CN" }[locale] ?? "en-US";
+  return new Intl.NumberFormat(tag, {
     style: "currency",
     currency: "ILS",
     maximumFractionDigits: 0,

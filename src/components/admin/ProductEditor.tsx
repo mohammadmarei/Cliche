@@ -10,7 +10,7 @@ import { readPhoto } from "@/lib/community";
 import type { Category, EcoTag, Material, Product } from "@/lib/types";
 import { inputClass } from "@/components/ui/Field";
 
-const LANGS = ["ar", "en", "es"] as const;
+const LANGS = ["ar", "en", "es", "fr", "ru", "zh"] as const;
 const SIZES = ["XS", "S", "M", "L", "XL", "XXL", "One size"];
 const ECO: EcoTag[] = ["handmade", "local", "organic", "recycled", "lowWater"];
 const EASE = [0.16, 1, 0.3, 1] as const;

@@ -784,5 +784,101 @@
       "title": "My account",
       "text": "Orders and points in one place."
     }
+  },
+  "anatomy": {
+    "eyebrow": "Up close",
+    "title": "The kufiya hoodie, up close",
+    "parts": {
+      "hood": "Hood",
+      "sleeve": "Wool-embroidered kufiya",
+      "body": "Embroidered tassels",
+      "pocket": "Front pocket"
+    },
+    "before": "The piece",
+    "after": "The lines",
+    "ctaRecycle": "Recycle a piece",
+    "ctaProduct": "Order it — {price}",
+    "xray": {
+      "kicker": "The piece",
+      "title": "The Kufiya",
+      "em": "Hoodie",
+      "text": "A heavy black hoodie with a wool-embroidered kufiya wrapping the shoulders, front and back. Scroll to see it up close."
+    },
+    "macro": {
+      "kicker": "Embroidery",
+      "title": "Wool on",
+      "em": "Cotton",
+      "text": "Wool thread embroidery inspired by the Palestinian kufiya, on a heavy 325 gsm hoodie.",
+      "mix": [
+        {
+          "label": "Cotton",
+          "percent": 80,
+          "eco": false
+        },
+        {
+          "label": "Polyester",
+          "percent": 20,
+          "eco": false
+        }
+      ]
+    },
+    "layers": {
+      "kicker": "Details",
+      "title": "Details",
+      "em": "that Matter",
+      "text": "Embroidered tassels, ribbed cuffs and a front pocket — every detail made with care.",
+      "tiles": {
+        "tassels": "Tassels",
+        "cuff": "Cuff",
+        "pocket": "Pocket"
+      }
+    },
+    "full": {
+      "kicker": "The fit",
+      "title": "Made for",
+      "em": "Every Day",
+      "text": "A slightly relaxed cut, with ribbed cuffs and hem that hold their shape.",
+      "tag": "Designed in Ramallah"
+    },
+    "split": {
+      "kicker": "Yours",
+      "title": "Ready to",
+      "em": "Ship",
+      "text": "Order it in your size today. When you are done with it, bring it back for recycling and earn points."
+    },
+    "views": {
+      "kicker": "Every angle",
+      "title": "See it from",
+      "em": "Every Side",
+      "text": "Turn the piece through all four sides — front, back, right and left.",
+      "names": {
+        "front": "Front",
+        "back": "Back",
+        "right": "Right",
+        "left": "Left"
+      },
+      "specs": {
+        "front": [
+          "Kufiya embroidered across chest and shoulders",
+          "Embroidered tassels falling in a V",
+          "Front pouch pocket"
+        ],
+        "back": [
+          "The kufiya continues across the back",
+          "Roomy hood against the cold",
+          "Relaxed, easy cut"
+        ],
+        "right": [
+          "The embroidery wraps over the shoulder",
+          "Long sleeve with a ribbed cuff",
+          "An easy fit that drapes well"
+        ],
+        "left": [
+          "The same embroidery on the other shoulder — symmetric",
+          "Ribbed hem that keeps the shape",
+          "Warm 325 gsm fabric"
+        ]
+      }
+    }
   }
 }
