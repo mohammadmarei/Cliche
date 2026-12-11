@@ -8,7 +8,7 @@ import { db } from "@/lib/firebase";
 import { useAuth } from "@/lib/auth";
 import { Link } from "@/i18n/navigation";
 import { Field, inputClass } from "@/components/ui/Field";
-import { POINTS_PER_ITEM } from "@/lib/community";
+import { MAX_PIECES_PER_PICKUP, pickupPoints } from "@/lib/loyalty";
 
 /** Pickup request: writes a pending request; points are added by the team once the items are collected. */
 export function PickupForm({ cities }: { cities: string[] }) {
@@ -31,7 +31,7 @@ export function PickupForm({ cities }: { cities: string[] }) {
         items,
         date: String(f.get("date") ?? ""),
         notes: String(f.get("notes") ?? ""),
-        points: items * POINTS_PER_ITEM,
+        points: pickupPoints(items),
         status: "pending",
         createdAt: Date.now(),
       });
@@ -81,10 +81,10 @@ export function PickupForm({ cities }: { cities: string[] }) {
                 <div className="flex items-center rounded-full bg-paper p-1">
                   <button type="button" onClick={() => setItems((n) => Math.max(1, n - 1))} className="grid h-10 w-10 place-items-center rounded-full text-lg transition hover:bg-chalk" aria-label="−">−</button>
                   <motion.span key={items} initial={{ y: -8, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="w-10 text-center text-lg font-semibold">{items}</motion.span>
-                  <button type="button" onClick={() => setItems((n) => Math.min(50, n + 1))} className="grid h-10 w-10 place-items-center rounded-full text-lg transition hover:bg-chalk" aria-label="+">+</button>
+                  <button type="button" onClick={() => setItems((n) => Math.min(MAX_PIECES_PER_PICKUP, n + 1))} className="grid h-10 w-10 place-items-center rounded-full text-lg transition hover:bg-chalk" aria-label="+">+</button>
                 </div>
                 <span className="ms-auto flex items-center gap-2 rounded-full bg-sun px-4 py-2 text-sm font-semibold text-ink">
-                  ✦ {t("earn", { points: items * POINTS_PER_ITEM })}
+                  ✦ {t("earn", { points: pickupPoints(items) })}
                 </span>
               </div>
             </div>

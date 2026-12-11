@@ -8,6 +8,7 @@ import { dirOf } from "@/i18n/config";
 import { Providers } from "@/components/Providers";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { HideOn } from "@/components/layout/HideOn";
 import { Intro } from "@/components/intro/Intro";
 import { introScript, themeScript } from "@/components/intro/intro-script";
 import { getCategories, getProducts } from "@/lib/data";
@@ -30,11 +31,16 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
+const SITE_NAME = "Cliché — Embroidery & Printing";
+
 export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
-    title: { default: t("title"), template: `%s · Cliché` },
+    // One official English name in the browser tab on every page and language.
+    title: { default: SITE_NAME, template: SITE_NAME },
+    applicationName: SITE_NAME,
+    openGraph: { siteName: SITE_NAME, title: SITE_NAME, description: t("description") },
     description: t("description"),
   };
 }
@@ -60,7 +66,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <Intro />
             <Header categories={navCategories} />
             <main className="flex-1">{children}</main>
-            <Footer />
+            <HideOn segment="admin"><Footer /></HideOn>
           </Providers>
         </NextIntlClientProvider>
       </body>

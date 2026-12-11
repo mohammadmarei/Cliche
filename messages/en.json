@@ -24,7 +24,8 @@
     "darkMode": "Dark mode",
     "lightMode": "Light mode",
     "more": "Also explore",
-    "myAccount": "My account"
+    "myAccount": "My account",
+    "track": "Track order"
   },
   "intro": {
     "skip": "Skip",
@@ -179,7 +180,7 @@
   },
   "checkout": {
     "title": "Checkout",
-    "note": "Demo checkout — no real payment is taken.",
+    "note": "Cash on delivery. We'll call you to confirm your order before shipping.",
     "contact": "Contact",
     "shipping": "Shipping",
     "name": "Full name",
@@ -188,14 +189,30 @@
     "country": "Country",
     "address": "Address",
     "points": "Use my points",
-    "pointsHint": "You have {points} points (100 points = ₪10 off)",
-    "discount": "Discount",
+    "pointsHint": "You have {points} points — using {used} points saves {amount} on this order.",
+    "discount": "Points discount",
     "total": "Total",
     "place": "Place order",
     "placing": "Placing…",
-    "success": "Order placed!",
-    "successText": "Thank you. Your order number is {code}. We'll be in touch on WhatsApp.",
-    "error": "Something went wrong. Please try again."
+    "success": "Order received",
+    "successText": "Thank you. Keep your order number to track it — we'll call you to confirm.",
+    "error": "Something went wrong. Please try again.",
+    "city": "City",
+    "notes": "Notes (optional)",
+    "notesPh": "e.g. best time for delivery or directions",
+    "payment": "Payment method",
+    "cod": "Cash on delivery",
+    "codText": "Pay the courier in cash when your order arrives.",
+    "shippingFee": "Shipping",
+    "free": "Free",
+    "orderNumber": "Order number",
+    "trackCta": "Track order",
+    "pointsNotYet": "You have {points} points. Points can be used on orders of {min} or more, up to 10% of the order.",
+    "errStock": "One of the pieces is no longer available in that quantity. Please update your cart and try again.",
+    "errInvalid": "Please check the details you entered.",
+    "agree": "By placing the order you agree to our <link>shipping, returns and privacy policies</link>.",
+    "earnHint": "You'll earn {points} points when this order is delivered.",
+    "otherCountry": "Other country"
   },
   "design": {
     "title": "Design your piece",
@@ -231,8 +248,8 @@
     "subtitle": "Old clothes aren't waste. Drop them at a container or request a pickup, and earn points toward your next piece.",
     "how1": "Collect clothes you no longer wear — any brand.",
     "how2": "Drop them at a point or book a pickup.",
-    "how3": "Get 10 points per item once collected.",
-    "how4": "Redeem 100 points for ₪10 off.",
+    "how3": "Get 5 points per piece once collected.",
+    "how4": "Every 100 points = ₪5 off your next order.",
     "mapTitle": "Drop-off points",
     "hours": "Hours",
     "requestTitle": "Request a pickup",
@@ -263,7 +280,7 @@
     "accept2": "Old bags, scarves and kuffiyehs",
     "accept3": "Pieces from any brand, not only Cliché",
     "accept4": "Good pieces go to our Pass it on program",
-    "mathItem": "item",
+    "mathItem": "pieces max per pickup",
     "mathPoints": "points",
     "mathOff": "off",
     "examplesEyebrow": "Examples from the Cliché range",
@@ -278,7 +295,7 @@
     "faq1q": "What clothes do you take?",
     "faq1a": "Any clean, dry clothes from any brand — even torn or stained. Bags, scarves and kuffiyehs too.",
     "faq2q": "How are points counted?",
-    "faq2a": "Each item = 10 points. Every 100 points gives you ₪10 off, usable right at checkout.",
+    "faq2a": "Each piece = 5 points, counted up to 20 pieces per pickup. Every 100 points is worth ₪5 off, usable on orders of ₪150 or more, up to 10% of the order. You also earn 1 point for every ₪10 you spend.",
     "faq3q": "When do points reach my account?",
     "faq3a": "Once our team collects the items and marks the request as collected. Be signed in when you request so the points go to your account.",
     "faq4q": "How do I know the pickup time?",
@@ -366,7 +383,7 @@
     "panelTitle": "Your Cliché account",
     "panelText": "Your orders, points and the pieces you pass on — all in one place.",
     "perk1Title": "Points on every piece",
-    "perk1Text": "Every 100 points = ₪10 off your next order.",
+    "perk1Text": "1 point per ₪10 spent; 100 points = ₪5 off.",
     "perk2Title": "One-tap recycling",
     "perk2Text": "Book a pickup for old clothes and track it.",
     "perk3Title": "Pass it on",
@@ -390,7 +407,7 @@
     "qaDesign": "Design a piece",
     "qaDesignText": "Your art on a hoodie or tee",
     "qaRecycle": "Book a pickup",
-    "qaRecycleText": "10 points per item",
+    "qaRecycleText": "5 points per piece",
     "qaGive": "Give a piece",
     "qaGiveText": "Pass on what you don't wear",
     "qaPlay": "Play",
@@ -398,7 +415,12 @@
     "shipTo": "Ship to",
     "subtotal": "Subtotal",
     "pointsUsed": "{points} points off",
-    "total": "Total"
+    "total": "Total",
+    "itemsCount": "{count, plural, one {# item} other {# items}}",
+    "pointsEarned": "{points} points added to your balance from this order",
+    "pointsOnDelivery": "You'll earn {points} points when this order is delivered",
+    "trackOrder": "Track order",
+    "needHelp": "Help with this order"
   },
   "status": {
     "new": "New",
@@ -420,11 +442,13 @@
     "visit": "Visit us",
     "address": "ICON Mall, 3rd floor — and Albajeh Center, Alahleah St. — Ramallah",
     "follow": "Follow",
-    "rights": "Hackathon prototype. Product data from cliche.ps",
+    "rights": "All rights reserved.",
     "newsTitle": "Be first to know about the next drop.",
     "newsPlaceholder": "Your email",
     "newsCta": "Subscribe",
-    "explore": "Explore"
+    "explore": "Explore",
+    "policies": "Shipping, returns & privacy",
+    "track": "Track your order"
   },
   "common": {
     "loading": "Loading…",
@@ -565,11 +589,11 @@
     "eyebrow": "Cliché · Dashboard",
     "nav": {
       "overview": "Overview",
-      "orders": "Store orders",
+      "orders": "Orders",
       "pickups": "Recycling pickups",
       "listings": "Pass it on",
       "products": "Products",
-      "users": "Users"
+      "users": "Customers"
     },
     "refresh": "Refresh",
     "loading": "Loading…",
@@ -585,7 +609,11 @@
       "revenue": "Revenue",
       "orders": "Orders",
       "openPickups": "Open pickups",
-      "recycledItems": "Items recycled"
+      "recycledItems": "Items recycled",
+      "month": "Sales this month",
+      "avg": "Average order",
+      "unpaid": "Not yet collected",
+      "liability": "Customer points value"
     },
     "sales14": "Sales — last 14 days",
     "todo": "Waiting for you",
@@ -595,12 +623,18 @@
     "todoStock": "Low-stock products",
     "empty": "Nothing here yet.",
     "col": {
-      "code": "Code",
+      "code": "Order",
       "customer": "Customer",
       "items": "Items",
       "total": "Total",
       "date": "Date",
-      "status": "Status"
+      "status": "Status",
+      "product": "Product",
+      "price": "Price",
+      "stock": "Stock",
+      "actions": "Actions",
+      "points": "Points",
+      "joined": "Joined"
     },
     "flow": {
       "new": "New",
@@ -609,7 +643,7 @@
       "delivered": "Delivered",
       "cancelled": "Cancelled"
     },
-    "itemsCount": "{count} items",
+    "itemsCount": "{count, plural, one {# item} other {# items}}",
     "guest": "Guest without account — no points",
     "schedule": "Schedule",
     "collect": "Collected",
@@ -754,8 +788,45 @@
     "whatNext": "Next steps",
     "pickupStep1": "Contact the customer and set a pickup time.",
     "pickupStep2": "Collect and sort the pieces: reuse or recycle.",
-    "pickupStep3": "Mark it “collected” — {points} points go to the customer automatically.",
-    "printFile": "Print file"
+    "pickupStep3": "Enter the number of pieces actually received, then confirm — {points} points go to the customer.",
+    "printFile": "Print file",
+    "noSales": "No sales in this period.",
+    "searchOrders": "Search by order number, customer, phone or email…",
+    "outOfStock": "Sold out",
+    "freeShipping": "Free",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "markPaid": "Mark as paid",
+    "markUnpaid": "Mark as unpaid",
+    "cod": "Cash on delivery",
+    "pointsOnDelivery": "Customer earns {points} points on delivery",
+    "pointsEarnedDone": "Customer earned {points} points from this order",
+    "fulfilment": "Shipping & follow-up",
+    "carrier": "Carrier",
+    "trackingNo": "Tracking number",
+    "adminNote": "Internal note",
+    "adminNotePh": "Not shown to the customer",
+    "trackingHint": "Carrier and tracking number are shown to the customer on the tracking page.",
+    "cancelConfirm": "The order will be cancelled, its pieces returned to stock and the customer's points refunded. Continue?",
+    "rejectConfirm": "Reject this request?",
+    "collectedCount": "Pieces received",
+    "topSellers": "Best sellers",
+    "soldCount": "{count, plural, one {# sold} other {# sold}}",
+    "adjustPoints": "Adjust",
+    "goTo": "View",
+    "viewStore": "View store",
+    "recentOrders": "Recent orders",
+    "viewAll": "View all",
+    "searchUsers": "Search by name or email…",
+    "acceptOrder": "Accept order",
+    "rejectOrder": "Reject order",
+    "deleteOrder": "Delete order",
+    "deleteConfirm": "The order will be deleted permanently (if it isn't cancelled, it is cancelled first and stock and points are returned). Continue?",
+    "orderDeleted": "Order deleted",
+    "selected": "{count, plural, one {# order selected} other {# orders selected}}",
+    "selectAll": "Select all",
+    "clearSelection": "Clear selection",
+    "exportCsv": "Export CSV"
   },
   "explore": {
     "eyebrow": "Keep exploring",
@@ -879,6 +950,70 @@
           "Warm 325 gsm fabric"
         ]
       }
+    }
+  },
+  "track": {
+    "eyebrow": "Order tracking",
+    "title": "Where is my order?",
+    "subtitle": "Enter your order number and the phone number or email you used at checkout.",
+    "code": "Order number",
+    "contact": "Phone number or email",
+    "submit": "Track order",
+    "searching": "Searching…",
+    "notFound": "We couldn't find an order with these details. Please check the order number and contact.",
+    "error": "Connection problem, please try again.",
+    "placed": "Order date",
+    "items": "Items",
+    "summary": "Payment summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "discount": "Points discount",
+    "total": "Total",
+    "cod": "Cash on delivery",
+    "paid": "Paid",
+    "unpaid": "Payable on delivery",
+    "carrier": "Carrier",
+    "trackingNo": "Tracking number",
+    "custom": "Custom design",
+    "cancelled": "This order was cancelled. If you have any questions, please contact us.",
+    "hint": {
+      "new": "We've received your order and will contact you to confirm it.",
+      "processing": "Your pieces are being prepared and embroidered.",
+      "shipped": "Your order is on its way with the carrier.",
+      "delivered": "Your order has been delivered. We hope you love it."
+    },
+    "help": "Need help? Message us on WhatsApp",
+    "another": "Track another order",
+    "hello": "Hello {name}"
+  },
+  "policies": {
+    "eyebrow": "Store information",
+    "title": "Shipping, returns & privacy",
+    "updated": "Last updated: December 2026",
+    "shipping": {
+      "title": "Shipping & delivery",
+      "text": "Within Palestine: ₪20, free on orders of ₪300 or more; 2–4 business days.\nJordan, Egypt, Lebanon and the Gulf: ₪70; 5–10 business days.\nRest of the world: ₪110; 7–15 business days.\nCustom-designed pieces need 3–5 extra business days for printing or embroidery before shipping."
+    },
+    "returns": {
+      "title": "Exchanges & returns",
+      "text": "Unworn pieces in their original condition, with tags, can be exchanged within 14 days of delivery.\nCustom-designed pieces are made especially for you and can only be returned if there is a manufacturing defect.\nTo request an exchange, contact us with your order number."
+    },
+    "payment": {
+      "title": "Payment",
+      "text": "Payment is cash on delivery. We call to confirm every order before preparing it; orders we cannot confirm within 48 hours may be cancelled.\nPrices shown in other currencies are approximate; the amount due is calculated in shekels."
+    },
+    "points": {
+      "title": "Loyalty points",
+      "text": "Earn 1 point for every ₪10 spent, credited when the order is delivered.\nEarn 5 points per piece you bring for recycling, counted up to 20 pieces per pickup.\nEvery 100 points is worth ₪5 off, usable on orders of ₪150 or more, up to 10% of the order.\nIf an order is cancelled, the points used on it are returned."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "text": "We use your name, phone and address only to prepare and deliver your order and to contact you about it.\nWe share your details only with the courier, as needed for delivery, and never sell them.\nYou can ask us to delete your account and data at any time."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "WhatsApp: +970 59 212 2542\nEmail: cliche.ps@gmail.com\nAddress: ICON Mall, 3rd floor — and Albajeh Center, Alahleah St. — Ramallah"
     }
   }
 }

@@ -12,7 +12,7 @@ export function formatPrice(ils: number, locale: string) {
   if (locale === "es" || locale === "fr") {
     return new Intl.NumberFormat(locale === "fr" ? "fr-FR" : "es-ES", { style: "currency", currency: "EUR" }).format(ils * 0.25);
   }
-  const tag = { ar: "ar-PS", ru: "ru-RU", zh: "zh-CN" }[locale] ?? "en-US";
+  const tag = { ar: "ar-PS-u-nu-latn", ru: "ru-RU", zh: "zh-CN" }[locale] ?? "en-US";
   return new Intl.NumberFormat(tag, {
     style: "currency",
     currency: "ILS",

@@ -24,7 +24,8 @@
     "darkMode": "Mode sombre",
     "lightMode": "Mode clair",
     "more": "À découvrir aussi",
-    "myAccount": "Mon compte"
+    "myAccount": "Mon compte",
+    "track": "Suivre ma commande"
   },
   "intro": {
     "skip": "Passer",
@@ -179,7 +180,7 @@
   },
   "checkout": {
     "title": "Commande",
-    "note": "Commande de démonstration — aucun paiement réel n'est effectué.",
+    "note": "Paiement à la livraison. Nous vous appellerons pour confirmer la commande avant l'expédition.",
     "contact": "Coordonnées",
     "shipping": "Livraison",
     "name": "Nom complet",
@@ -188,14 +189,30 @@
     "country": "Pays",
     "address": "Adresse",
     "points": "Utiliser mes points",
-    "pointsHint": "Vous avez {points} points (100 points = ₪10 de réduction)",
-    "discount": "Réduction",
+    "pointsHint": "Vous avez {points} points — utiliser {used} points vous fait économiser {amount} sur cette commande.",
+    "discount": "Réduction points",
     "total": "Total",
     "place": "Valider la commande",
     "placing": "Validation…",
-    "success": "Commande validée !",
-    "successText": "Merci. Votre numéro de commande est {code}. Nous vous contacterons sur WhatsApp.",
-    "error": "Une erreur est survenue. Veuillez réessayer."
+    "success": "Commande reçue",
+    "successText": "Merci. Conservez votre numéro de commande pour la suivre ; nous vous appellerons pour la confirmer.",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "city": "Ville",
+    "notes": "Remarques (facultatif)",
+    "notesPh": "ex. horaire de livraison idéal ou indications",
+    "payment": "Mode de paiement",
+    "cod": "Paiement à la livraison",
+    "codText": "Vous réglez en espèces au livreur à la réception.",
+    "shippingFee": "Livraison",
+    "free": "Offerte",
+    "orderNumber": "Numéro de commande",
+    "trackCta": "Suivre la commande",
+    "pointsNotYet": "Vous avez {points} points. Ils sont utilisables sur les commandes de {min} ou plus, dans la limite de 10 % de la commande.",
+    "errStock": "Une des pièces n'est plus disponible dans cette quantité. Modifiez votre panier et réessayez.",
+    "errInvalid": "Veuillez vérifier les informations saisies.",
+    "agree": "En validant la commande, vous acceptez nos <link>conditions de livraison, de retour et de confidentialité</link>.",
+    "earnHint": "Vous gagnerez {points} points à la livraison de cette commande.",
+    "otherCountry": "Autre pays"
   },
   "design": {
     "title": "Créez votre pièce",
@@ -231,8 +248,8 @@
     "subtitle": "Les vieux vêtements ne sont pas des déchets. Déposez-les dans un conteneur ou demandez un enlèvement, et gagnez des points pour votre prochaine pièce.",
     "how1": "Rassemblez les vêtements que vous ne portez plus — toutes marques.",
     "how2": "Déposez-les dans un point de collecte ou réservez un enlèvement.",
-    "how3": "Recevez 10 points par article une fois collecté.",
-    "how4": "Échangez 100 points contre ₪10 de réduction.",
+    "how3": "Recevez 5 points par pièce une fois collectée.",
+    "how4": "100 points = ₪5 de réduction sur votre prochaine commande.",
     "mapTitle": "Points de dépôt",
     "hours": "Horaires",
     "requestTitle": "Demander un enlèvement",
@@ -263,7 +280,7 @@
     "accept2": "Vieux sacs, écharpes et keffiehs",
     "accept3": "Pièces de toutes marques, pas seulement Cliché",
     "accept4": "Les pièces en bon état rejoignent notre programme Faire circuler",
-    "mathItem": "article",
+    "mathItem": "pièces max. par enlèvement",
     "mathPoints": "points",
     "mathOff": "de réduction",
     "examplesEyebrow": "Exemples de la gamme Cliché",
@@ -278,7 +295,7 @@
     "faq1q": "Quels vêtements acceptez-vous ?",
     "faq1a": "Tous les vêtements propres et secs, de toutes marques — même déchirés ou tachés. Sacs, écharpes et keffiehs également.",
     "faq2q": "Comment les points sont-ils calculés ?",
-    "faq2a": "Chaque article = 10 points. Chaque tranche de 100 points vous donne ₪10 de réduction, utilisable directement lors de la commande.",
+    "faq2a": "Chaque pièce = 5 points, dans la limite de 20 pièces par enlèvement. 100 points valent ₪5 de réduction, utilisables sur les commandes de ₪150 ou plus, dans la limite de 10 % de la commande. Vous gagnez aussi 1 point par tranche de ₪10 dépensés.",
     "faq3q": "Quand les points arrivent-ils sur mon compte ?",
     "faq3a": "Dès que notre équipe a collecté les articles et marqué la demande comme collectée. Soyez connecté lors de votre demande pour que les points soient crédités sur votre compte.",
     "faq4q": "Comment connaître l'heure de l'enlèvement ?",
@@ -366,7 +383,7 @@
     "panelTitle": "Votre compte Cliché",
     "panelText": "Vos commandes, vos points et les pièces que vous faites circuler — au même endroit.",
     "perk1Title": "Des points sur chaque pièce",
-    "perk1Text": "100 points = ₪10 de réduction sur votre prochaine commande.",
+    "perk1Text": "1 point par tranche de ₪10 ; 100 points = ₪5 de réduction.",
     "perk2Title": "Recyclage en un geste",
     "perk2Text": "Réservez l'enlèvement de vos vieux vêtements et suivez-le.",
     "perk3Title": "Faire circuler",
@@ -390,7 +407,7 @@
     "qaDesign": "Créer une pièce",
     "qaDesignText": "Votre création sur un sweat ou un t-shirt",
     "qaRecycle": "Réserver un enlèvement",
-    "qaRecycleText": "10 points par article",
+    "qaRecycleText": "5 points par pièce",
     "qaGive": "Donner une pièce",
     "qaGiveText": "Faites circuler ce que vous ne portez plus",
     "qaPlay": "Jouer",
@@ -398,7 +415,12 @@
     "shipTo": "Livrer à",
     "subtotal": "Sous-total",
     "pointsUsed": "{points} points déduits",
-    "total": "Total"
+    "total": "Total",
+    "itemsCount": "{count, plural, one {# article} other {# articles}}",
+    "pointsEarned": "{points} points ajoutés à votre solde pour cette commande",
+    "pointsOnDelivery": "Vous gagnerez {points} points à la livraison",
+    "trackOrder": "Suivre la commande",
+    "needHelp": "Aide pour cette commande"
   },
   "status": {
     "new": "Nouvelle",
@@ -420,11 +442,13 @@
     "visit": "Nous rendre visite",
     "address": "ICON Mall, 3e étage — et Albajeh Center, rue Alahleah — Ramallah",
     "follow": "Suivre",
-    "rights": "Prototype de hackathon. Données produits issues de cliche.ps",
+    "rights": "Tous droits réservés.",
     "newsTitle": "Soyez les premiers informés de la prochaine collection.",
     "newsPlaceholder": "Votre e-mail",
     "newsCta": "S'abonner",
-    "explore": "Explorer"
+    "explore": "Explorer",
+    "policies": "Livraison, retours et confidentialité",
+    "track": "Suivre votre commande"
   },
   "common": {
     "loading": "Chargement…",
@@ -585,7 +609,11 @@
       "revenue": "Chiffre d'affaires",
       "orders": "Commandes",
       "openPickups": "Enlèvements en cours",
-      "recycledItems": "Articles recyclés"
+      "recycledItems": "Articles recyclés",
+      "month": "Ventes du mois",
+      "avg": "Panier moyen",
+      "unpaid": "Non encaissé",
+      "liability": "Valeur des points clients"
     },
     "sales14": "Ventes — 14 derniers jours",
     "todo": "En attente",
@@ -595,12 +623,18 @@
     "todoStock": "Produits en stock faible",
     "empty": "Rien pour l'instant.",
     "col": {
-      "code": "Code",
+      "code": "Commande",
       "customer": "Client",
       "items": "Articles",
       "total": "Total",
       "date": "Date",
-      "status": "Statut"
+      "status": "Statut",
+      "product": "Produit",
+      "price": "Prix",
+      "stock": "Stock",
+      "actions": "Actions",
+      "points": "Points",
+      "joined": "Inscription"
     },
     "flow": {
       "new": "Nouvelle",
@@ -609,7 +643,7 @@
       "delivered": "Livrée",
       "cancelled": "Annulée"
     },
-    "itemsCount": "{count} articles",
+    "itemsCount": "{count, plural, one {# article} other {# articles}}",
     "guest": "Invité sans compte — pas de points",
     "schedule": "Planifier",
     "collect": "Collecté",
@@ -754,8 +788,45 @@
     "whatNext": "Prochaines étapes",
     "pickupStep1": "Contacter le client et fixer un horaire d'enlèvement.",
     "pickupStep2": "Collecter et trier les pièces : réemploi ou recyclage.",
-    "pickupStep3": "Marquer comme « collecté » — {points} points sont crédités automatiquement au client.",
-    "printFile": "Fichier d'impression"
+    "pickupStep3": "Saisissez le nombre réel de pièces reçues puis confirmez — {points} points seront crédités au client.",
+    "printFile": "Fichier d'impression",
+    "noSales": "Aucune vente sur cette période.",
+    "searchOrders": "Rechercher par numéro, client, téléphone ou e-mail…",
+    "outOfStock": "Épuisé",
+    "freeShipping": "Offerte",
+    "paid": "Payée",
+    "unpaid": "Non payée",
+    "markPaid": "Marquer comme payée",
+    "markUnpaid": "Marquer comme non payée",
+    "cod": "Paiement à la livraison",
+    "pointsOnDelivery": "Le client gagnera {points} points à la livraison",
+    "pointsEarnedDone": "Le client a gagné {points} points avec cette commande",
+    "fulfilment": "Expédition et suivi",
+    "carrier": "Transporteur",
+    "trackingNo": "Numéro de suivi",
+    "adminNote": "Note interne",
+    "adminNotePh": "Non visible par le client",
+    "trackingHint": "Le transporteur et le numéro de suivi sont visibles par le client sur la page de suivi.",
+    "cancelConfirm": "La commande sera annulée, les pièces remises en stock et les points du client restitués. Continuer ?",
+    "rejectConfirm": "Refuser cette demande ?",
+    "collectedCount": "Pièces reçues",
+    "topSellers": "Meilleures ventes",
+    "soldCount": "{count, plural, one {# vendu} other {# vendus}}",
+    "adjustPoints": "Ajuster",
+    "goTo": "Voir",
+    "viewStore": "Voir la boutique",
+    "recentOrders": "Commandes récentes",
+    "viewAll": "Tout voir",
+    "searchUsers": "Rechercher par nom ou e-mail…",
+    "acceptOrder": "Accepter la commande",
+    "rejectOrder": "Refuser la commande",
+    "deleteOrder": "Supprimer la commande",
+    "deleteConfirm": "La commande sera supprimée définitivement (si elle n'est pas annulée, elle l'est d'abord et le stock et les points sont restitués). Continuer ?",
+    "orderDeleted": "Commande supprimée",
+    "selected": "{count, plural, one {# commande sélectionnée} other {# commandes sélectionnées}}",
+    "selectAll": "Tout sélectionner",
+    "clearSelection": "Désélectionner",
+    "exportCsv": "Exporter CSV"
   },
   "explore": {
     "eyebrow": "Continuez l'exploration",
@@ -879,6 +950,70 @@
           "Molleton chaud de 325 g/m²"
         ]
       }
+    }
+  },
+  "track": {
+    "eyebrow": "Suivi de commande",
+    "title": "Où est ma commande ?",
+    "subtitle": "Saisissez votre numéro de commande et le téléphone ou l'e-mail utilisé lors de l'achat.",
+    "code": "Numéro de commande",
+    "contact": "Téléphone ou e-mail",
+    "submit": "Suivre la commande",
+    "searching": "Recherche…",
+    "notFound": "Aucune commande ne correspond à ces informations. Vérifiez le numéro de commande et le contact.",
+    "error": "Problème de connexion, veuillez réessayer.",
+    "placed": "Date de commande",
+    "items": "Articles",
+    "summary": "Récapitulatif du paiement",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "free": "Offerte",
+    "discount": "Réduction points",
+    "total": "Total",
+    "cod": "Paiement à la livraison",
+    "paid": "Payée",
+    "unpaid": "À régler à la livraison",
+    "carrier": "Transporteur",
+    "trackingNo": "Numéro de suivi",
+    "custom": "Design personnalisé",
+    "cancelled": "Cette commande a été annulée. Pour toute question, contactez-nous.",
+    "hint": {
+      "new": "Nous avons reçu votre commande et vous contacterons pour la confirmer.",
+      "processing": "Vos pièces sont en cours de préparation et de broderie.",
+      "shipped": "Votre commande est en route avec le transporteur.",
+      "delivered": "Votre commande a été livrée. Nous espérons qu'elle vous plaira."
+    },
+    "help": "Besoin d'aide ? Écrivez-nous sur WhatsApp",
+    "another": "Suivre une autre commande",
+    "hello": "Bonjour {name}"
+  },
+  "policies": {
+    "eyebrow": "Informations boutique",
+    "title": "Livraison, retours et confidentialité",
+    "updated": "Dernière mise à jour : décembre 2026",
+    "shipping": {
+      "title": "Livraison",
+      "text": "En Palestine : ₪20, offerte dès ₪300 d'achat ; 2 à 4 jours ouvrés.\nJordanie, Égypte, Liban et pays du Golfe : ₪70 ; 5 à 10 jours ouvrés.\nReste du monde : ₪110 ; 7 à 15 jours ouvrés.\nLes pièces personnalisées nécessitent 3 à 5 jours ouvrés supplémentaires d'impression ou de broderie."
+    },
+    "returns": {
+      "title": "Échanges et retours",
+      "text": "Les pièces non portées, dans leur état d'origine et avec étiquette, peuvent être échangées sous 14 jours après la livraison.\nLes pièces personnalisées sont fabriquées spécialement pour vous et ne sont reprises qu'en cas de défaut de fabrication.\nPour demander un échange, contactez-nous avec votre numéro de commande."
+    },
+    "payment": {
+      "title": "Paiement",
+      "text": "Le paiement s'effectue à la livraison. Nous appelons pour confirmer chaque commande avant de la préparer ; une commande non confirmée sous 48 heures peut être annulée.\nLes prix affichés dans d'autres devises sont indicatifs ; le montant dû est calculé en shekels."
+    },
+    "points": {
+      "title": "Points de fidélité",
+      "text": "Gagnez 1 point par tranche de ₪10 dépensés, crédité à la livraison.\nGagnez 5 points par pièce rapportée au recyclage, dans la limite de 20 pièces par enlèvement.\n100 points valent ₪5 de réduction, sur les commandes de ₪150 ou plus et dans la limite de 10 % de la commande.\nEn cas d'annulation, les points utilisés vous sont restitués."
+    },
+    "privacy": {
+      "title": "Confidentialité",
+      "text": "Nous utilisons vos nom, téléphone et adresse uniquement pour préparer et livrer votre commande et vous contacter à son sujet.\nNous ne partageons vos données qu'avec le transporteur, dans la mesure nécessaire à la livraison, et ne les vendons jamais.\nVous pouvez demander la suppression de votre compte et de vos données à tout moment."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "WhatsApp : +970 59 212 2542\nE-mail : cliche.ps@gmail.com\nAdresse : ICON Mall, 3e étage — et Albajeh Center, rue Alahleah — Ramallah"
     }
   }
 }

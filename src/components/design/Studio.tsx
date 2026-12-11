@@ -10,7 +10,7 @@ import { addDoc, collection } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { useCart } from "@/lib/cart";
 import { formatPrice } from "@/lib/i18n-text";
-import { FABRICS, GARMENTS, svgDataUri, type Garment } from "@/lib/design-art";
+import { EXTRA_SIDE, FABRICS, GARMENTS, svgDataUri, type Garment } from "@/lib/design-art";
 import { Mockup, VIEWS, type View } from "./Mockup";
 import { ManualEditor } from "./ManualEditor";
 import { buildSvg, newId, type Layer } from "@/lib/manual-design";
@@ -18,7 +18,7 @@ import { buildSvg, newId, type Layer } from "@/lib/manual-design";
 type Result = { title: string; svg: string; ai: boolean };
 const STYLES = ["minimal", "street", "retro", "cartoon", "lineart", "bold"] as const;
 const EASE = [0.16, 1, 0.3, 1] as const;
-const EXTRA_SIDE = 20; // ₪ per printed side beyond the first
+
 
 async function toPng(svg: string, size = 1600) {
   const img = new Image();

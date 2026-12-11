@@ -5,13 +5,17 @@ import { db } from "./firebase";
 
 export type OrderItem = { slug: string; name: unknown; price: number; qty: number; size?: string; category?: string; color?: string; design?: OrderDesign | null };
 export type OrderDesign = { garment?: string; fabric?: string; svg?: string; views?: Record<string, string>; prompt?: string; title?: string; scale?: number; designId?: string };
+export type OrderEvent = { status: string; at: number };
 export type Order = {
-  id: string; code: string; userId: string | null; name: string; email: string; phone?: string; country?: string; address?: string;
-  items: OrderItem[]; subtotal: number; discount: number; pointsUsed: number; total: number; status: string; createdAt: number;
+  id: string; code: string; userId: string | null; name: string; email: string; phone?: string; country?: string; city?: string; address?: string;
+  notes?: string; items: OrderItem[]; subtotal: number; shipping?: number; discount: number; pointsUsed: number; total: number;
+  status: string; createdAt: number; history?: OrderEvent[];
+  payment?: string; paid?: boolean; carrier?: string; trackingNo?: string; adminNote?: string;
+  stockReserved?: boolean; pointsRefunded?: boolean; pointsAwarded?: number;
 };
 export type Pickup = {
   id: string; userId: string | null; name: string; phone: string; city: string; address: string; items: number; date?: string; notes?: string;
-  status: string; points?: number; createdAt: number;
+  status: string; points?: number; createdAt: number; collectedItems?: number; pointsAwarded?: boolean;
 };
 export type Listing = {
   id: string; userId: string; userName: string; title: string; description: string; size?: string; condition: string; city: string;
@@ -23,7 +27,6 @@ export type ListingRequest = {
   status: string; createdAt: number;
 };
 
-export const POINTS_PER_ITEM = 10;
 export const CONDITIONS = ["new", "likeNew", "good", "worn"] as const;
 
 export async function fetchList<T>(name: string, ...constraints: QueryConstraint[]): Promise<T[]> {

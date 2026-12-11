@@ -24,7 +24,8 @@
     "darkMode": "深色模式",
     "lightMode": "浅色模式",
     "more": "更多探索",
-    "myAccount": "我的账户"
+    "myAccount": "我的账户",
+    "track": "订单追踪"
   },
   "intro": {
     "skip": "跳过",
@@ -179,7 +180,7 @@
   },
   "checkout": {
     "title": "结算",
-    "note": "演示结算——不会产生真实付款。",
+    "note": "货到付款。发货前我们会致电与您确认订单。",
     "contact": "联系方式",
     "shipping": "配送",
     "name": "姓名",
@@ -188,14 +189,30 @@
     "country": "国家/地区",
     "address": "地址",
     "points": "使用积分",
-    "pointsHint": "您有 {points} 积分（100 积分 = 减 ₪10）",
-    "discount": "折扣",
+    "pointsHint": "您有 {points} 积分——使用 {used} 积分可为本单节省 {amount}。",
+    "discount": "积分抵扣",
     "total": "合计",
     "place": "提交订单",
     "placing": "正在提交…",
-    "success": "订单已提交！",
-    "successText": "感谢您的订购。您的订单号为 {code}，我们将通过 WhatsApp 与您联系。",
-    "error": "出现问题，请重试。"
+    "success": "订单已收到",
+    "successText": "感谢您的订购。请保存订单号以便追踪，我们将致电与您确认。",
+    "error": "出现问题，请重试。",
+    "city": "城市",
+    "notes": "备注（可选）",
+    "notesPh": "例如：方便收货的时间或地址说明",
+    "payment": "付款方式",
+    "cod": "货到付款",
+    "codText": "收货时以现金支付给配送员。",
+    "shippingFee": "运费",
+    "free": "免费",
+    "orderNumber": "订单号",
+    "trackCta": "追踪订单",
+    "pointsNotYet": "您有 {points} 积分。积分适用于 {min} 及以上的订单，最多抵扣订单金额的 10%。",
+    "errStock": "其中一件商品库存不足。请调整购物袋后重试。",
+    "errInvalid": "请检查您填写的信息。",
+    "agree": "提交订单即表示您同意我们的<link>配送、退换与隐私政策</link>。",
+    "earnHint": "订单送达后您将获得 {points} 积分。",
+    "otherCountry": "其他国家"
   },
   "design": {
     "title": "设计您的作品",
@@ -231,8 +248,8 @@
     "subtitle": "旧衣物不是垃圾。将其投放至回收箱或预约上门取件，即可获得积分用于下一件作品。",
     "how1": "收集不再穿的衣物——任何品牌均可。",
     "how2": "送至回收点或预约上门取件。",
-    "how3": "取件完成后，每件获得 10 积分。",
-    "how4": "100 积分可抵扣 ₪10。",
+    "how3": "每件衣物取件后获得 5 积分。",
+    "how4": "每 100 积分 = 下次订单减 ₪5。",
     "mapTitle": "回收点",
     "hours": "营业时间",
     "requestTitle": "预约上门取件",
@@ -263,7 +280,7 @@
     "accept2": "旧包袋、围巾和库菲亚头巾",
     "accept3": "任何品牌的衣物，不限于 Cliché",
     "accept4": "状况良好的衣物将进入“传递”计划",
-    "mathItem": "件",
+    "mathItem": "每次取件最多件数",
     "mathPoints": "积分",
     "mathOff": "抵扣",
     "examplesEyebrow": "Cliché 系列示例",
@@ -278,7 +295,7 @@
     "faq1q": "你们接收哪些衣物？",
     "faq1a": "任何品牌的干净、干燥衣物——即使破损或有污渍。也接收包袋、围巾和库菲亚头巾。",
     "faq2q": "积分如何计算？",
-    "faq2a": "每件 = 10 积分。每 100 积分可抵扣 ₪10，结算时即可直接使用。",
+    "faq2a": "每件 = 5 积分，每次取件最多计 20 件。每 100 积分可抵扣 ₪5，适用于 ₪150 及以上的订单，最多抵扣订单金额的 10%。此外，每消费 ₪10 可获得 1 积分。",
     "faq3q": "积分何时到账？",
     "faq3a": "我们的团队取件并将申请标记为“已取件”后即到账。请在申请时登录，以便积分存入您的账户。",
     "faq4q": "如何得知取件时间？",
@@ -366,7 +383,7 @@
     "panelTitle": "您的 Cliché 账户",
     "panelText": "您的订单、积分以及传递出去的作品——尽在一处。",
     "perk1Title": "每件作品都可积分",
-    "perk1Text": "每 100 积分 = 下次订单减 ₪10。",
+    "perk1Text": "每消费 ₪10 得 1 积分；100 积分 = 减 ₪5。",
     "perk2Title": "一键回收",
     "perk2Text": "预约旧衣上门取件并实时跟踪。",
     "perk3Title": "传递",
@@ -390,7 +407,7 @@
     "qaDesign": "设计作品",
     "qaDesignText": "将您的创意印在连帽衫或T恤上",
     "qaRecycle": "预约取件",
-    "qaRecycleText": "每件 10 积分",
+    "qaRecycleText": "每件 5 积分",
     "qaGive": "赠送作品",
     "qaGiveText": "传递您不再穿的衣物",
     "qaPlay": "游戏",
@@ -398,7 +415,12 @@
     "shipTo": "收货地址",
     "subtotal": "小计",
     "pointsUsed": "已抵扣 {points} 积分",
-    "total": "合计"
+    "total": "合计",
+    "itemsCount": "{count, plural, other {# 件}}",
+    "pointsEarned": "此订单已为您增加 {points} 积分",
+    "pointsOnDelivery": "订单送达后您将获得 {points} 积分",
+    "trackOrder": "追踪订单",
+    "needHelp": "订单帮助"
   },
   "status": {
     "new": "新订单",
@@ -420,11 +442,13 @@
     "visit": "欢迎到店",
     "address": "ICON Mall 3 楼——以及 Alahleah 街 Albajeh Center——拉姆安拉",
     "follow": "关注我们",
-    "rights": "黑客松原型。商品数据来自 cliche.ps",
+    "rights": "版权所有。",
     "newsTitle": "第一时间获取新品上市消息。",
     "newsPlaceholder": "您的电子邮箱",
     "newsCta": "订阅",
-    "explore": "探索"
+    "explore": "探索",
+    "policies": "配送、退换与隐私",
+    "track": "追踪订单"
   },
   "common": {
     "loading": "加载中…",
@@ -585,7 +609,11 @@
       "revenue": "收入",
       "orders": "订单",
       "openPickups": "待处理取件",
-      "recycledItems": "已回收件数"
+      "recycledItems": "已回收件数",
+      "month": "本月销售额",
+      "avg": "平均订单金额",
+      "unpaid": "待收款",
+      "liability": "客户积分价值"
     },
     "sales14": "销售额——最近 14 天",
     "todo": "待办事项",
@@ -595,12 +623,18 @@
     "todoStock": "低库存商品",
     "empty": "暂无内容。",
     "col": {
-      "code": "编号",
+      "code": "订单",
       "customer": "客户",
       "items": "商品",
       "total": "合计",
       "date": "日期",
-      "status": "状态"
+      "status": "状态",
+      "product": "商品",
+      "price": "价格",
+      "stock": "库存",
+      "actions": "操作",
+      "points": "积分",
+      "joined": "注册时间"
     },
     "flow": {
       "new": "新订单",
@@ -609,7 +643,7 @@
       "delivered": "已送达",
       "cancelled": "已取消"
     },
-    "itemsCount": "{count} 件商品",
+    "itemsCount": "{count, plural, other {# 件}}",
     "guest": "未注册访客——无积分",
     "schedule": "安排",
     "collect": "已取件",
@@ -754,8 +788,45 @@
     "whatNext": "后续步骤",
     "pickupStep1": "联系客户并确定取件时间。",
     "pickupStep2": "收取并分拣物品：再利用或回收。",
-    "pickupStep3": "标记为“已取件”——{points} 积分将自动存入客户账户。",
-    "printFile": "印刷文件"
+    "pickupStep3": "输入实际收到的件数并确认——客户将获得 {points} 积分。",
+    "printFile": "印刷文件",
+    "noSales": "此期间暂无销售。",
+    "searchOrders": "按订单号、客户、电话或邮箱搜索…",
+    "outOfStock": "已售罄",
+    "freeShipping": "免费",
+    "paid": "已付款",
+    "unpaid": "未付款",
+    "markPaid": "标记为已付款",
+    "markUnpaid": "标记为未付款",
+    "cod": "货到付款",
+    "pointsOnDelivery": "送达后客户将获得 {points} 积分",
+    "pointsEarnedDone": "客户已从此订单获得 {points} 积分",
+    "fulfilment": "配送与跟进",
+    "carrier": "承运商",
+    "trackingNo": "运单号",
+    "adminNote": "内部备注",
+    "adminNotePh": "客户不可见",
+    "trackingHint": "承运商和运单号会显示在客户的订单追踪页面。",
+    "cancelConfirm": "订单将被取消，商品退回库存，并退还客户积分。是否继续？",
+    "rejectConfirm": "确定拒绝此申请吗？",
+    "collectedCount": "实收件数",
+    "topSellers": "畅销商品",
+    "soldCount": "{count, plural, other {已售 # 件}}",
+    "adjustPoints": "调整",
+    "goTo": "查看",
+    "viewStore": "查看商店",
+    "recentOrders": "最新订单",
+    "viewAll": "查看全部",
+    "searchUsers": "按姓名或邮箱搜索…",
+    "acceptOrder": "接受订单",
+    "rejectOrder": "拒绝订单",
+    "deleteOrder": "删除订单",
+    "deleteConfirm": "订单将被永久删除（若未取消，将先取消并退回库存和积分）。是否继续？",
+    "orderDeleted": "订单已删除",
+    "selected": "{count, plural, other {已选 # 个订单}}",
+    "selectAll": "全选",
+    "clearSelection": "取消选择",
+    "exportCsv": "导出 CSV"
   },
   "explore": {
     "eyebrow": "继续探索",
@@ -879,6 +950,70 @@
           "325 克/平方米保暖面料"
         ]
       }
+    }
+  },
+  "track": {
+    "eyebrow": "订单追踪",
+    "title": "我的订单在哪里？",
+    "subtitle": "请输入订单号，以及下单时填写的电话或电子邮箱。",
+    "code": "订单号",
+    "contact": "电话或电子邮箱",
+    "submit": "追踪订单",
+    "searching": "正在查询…",
+    "notFound": "未找到与此信息匹配的订单。请核对订单号和联系方式。",
+    "error": "网络连接问题，请重试。",
+    "placed": "下单日期",
+    "items": "订单商品",
+    "summary": "付款明细",
+    "subtotal": "小计",
+    "shipping": "运费",
+    "free": "免费",
+    "discount": "积分抵扣",
+    "total": "合计",
+    "cod": "货到付款",
+    "paid": "已付款",
+    "unpaid": "收货时付款",
+    "carrier": "承运商",
+    "trackingNo": "运单号",
+    "custom": "定制设计",
+    "cancelled": "此订单已取消。如有疑问，请联系我们。",
+    "hint": {
+      "new": "我们已收到您的订单，将与您联系确认。",
+      "processing": "您的商品正在备货与刺绣中。",
+      "shipped": "您的订单已交由承运商配送。",
+      "delivered": "订单已送达，希望您喜欢。"
+    },
+    "help": "需要帮助？请通过 WhatsApp 联系我们",
+    "another": "追踪其他订单",
+    "hello": "您好，{name}"
+  },
+  "policies": {
+    "eyebrow": "商店信息",
+    "title": "配送、退换与隐私",
+    "updated": "最后更新：2026 年 12 月",
+    "shipping": {
+      "title": "配送",
+      "text": "巴勒斯坦境内：₪20，订单满 ₪300 免运费；2–4 个工作日送达。\n约旦、埃及、黎巴嫩及海湾国家：₪70；5–10 个工作日送达。\n其他国家和地区：₪110；7–15 个工作日送达。\n定制设计商品需额外 3–5 个工作日进行印制或刺绣。"
+    },
+    "returns": {
+      "title": "换货与退货",
+      "text": "未穿着、保持原状并带吊牌的商品，可在收货后 14 天内换货。\n定制设计商品为您专门制作，仅在存在制造缺陷时可退货。\n如需换货，请联系我们并提供订单号。"
+    },
+    "payment": {
+      "title": "付款",
+      "text": "采用货到付款。每笔订单备货前我们都会致电确认；48 小时内无法确认的订单可能会被取消。\n以其他货币显示的价格仅供参考，应付金额以谢克尔计算。"
+    },
+    "points": {
+      "title": "会员积分",
+      "text": "每消费 ₪10 获得 1 积分，订单送达后到账。\n每回收一件衣物获得 5 积分，每次取件最多计 20 件。\n每 100 积分可抵扣 ₪5，适用于 ₪150 及以上的订单，最多抵扣订单金额的 10%。\n订单取消后，已使用的积分将退回。"
+    },
+    "privacy": {
+      "title": "隐私",
+      "text": "我们仅将您的姓名、电话和地址用于处理、配送订单及与您联系。\n我们仅在配送所需范围内与承运商共享您的信息，绝不出售。\n您可随时要求我们删除您的账户和数据。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "text": "WhatsApp：+970 59 212 2542\n电子邮箱：cliche.ps@gmail.com\n地址：拉姆安拉 ICON Mall 3 楼，以及 Alahleah 街 Albajeh Center"
     }
   }
 }

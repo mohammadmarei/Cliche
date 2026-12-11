@@ -24,7 +24,8 @@
     "darkMode": "Modo oscuro",
     "lightMode": "Modo claro",
     "more": "Descubre también",
-    "myAccount": "Mi cuenta"
+    "myAccount": "Mi cuenta",
+    "track": "Seguir pedido"
   },
   "intro": {
     "skip": "Saltar",
@@ -179,7 +180,7 @@
   },
   "checkout": {
     "title": "Pago",
-    "note": "Pago de demostración: no se cobra nada.",
+    "note": "Pago contra reembolso. Te llamaremos para confirmar el pedido antes del envío.",
     "contact": "Contacto",
     "shipping": "Envío",
     "name": "Nombre completo",
@@ -188,14 +189,30 @@
     "country": "País",
     "address": "Dirección",
     "points": "Usar mis puntos",
-    "pointsHint": "Tienes {points} puntos (100 puntos = 10 ₪ de descuento)",
-    "discount": "Descuento",
+    "pointsHint": "Tienes {points} puntos: usar {used} puntos te ahorra {amount} en este pedido.",
+    "discount": "Descuento por puntos",
     "total": "Total",
     "place": "Confirmar pedido",
     "placing": "Confirmando…",
-    "success": "¡Pedido realizado!",
-    "successText": "Gracias. Tu número de pedido es {code}. Te escribiremos por WhatsApp.",
-    "error": "Algo salió mal. Inténtalo de nuevo."
+    "success": "Pedido recibido",
+    "successText": "Gracias. Guarda tu número de pedido para seguirlo; te llamaremos para confirmarlo.",
+    "error": "Algo salió mal. Inténtalo de nuevo.",
+    "city": "Ciudad",
+    "notes": "Notas (opcional)",
+    "notesPh": "p. ej. mejor horario de entrega o indicaciones",
+    "payment": "Forma de pago",
+    "cod": "Pago contra reembolso",
+    "codText": "Pagas en efectivo al repartidor cuando recibes el pedido.",
+    "shippingFee": "Envío",
+    "free": "Gratis",
+    "orderNumber": "Número de pedido",
+    "trackCta": "Seguir pedido",
+    "pointsNotYet": "Tienes {points} puntos. Se pueden usar en pedidos de {min} o más, hasta el 10 % del pedido.",
+    "errStock": "Una de las piezas ya no está disponible en esa cantidad. Actualiza tu carrito e inténtalo de nuevo.",
+    "errInvalid": "Revisa los datos introducidos.",
+    "agree": "Al confirmar el pedido aceptas nuestras <link>políticas de envío, devoluciones y privacidad</link>.",
+    "earnHint": "Ganarás {points} puntos cuando se entregue este pedido.",
+    "otherCountry": "Otro país"
   },
   "design": {
     "title": "Diseña tu pieza",
@@ -231,8 +248,8 @@
     "subtitle": "La ropa vieja no es basura. Déjala en un contenedor o pide una recogida y gana puntos para tu próxima prenda.",
     "how1": "Junta la ropa que ya no usas, de cualquier marca.",
     "how2": "Déjala en un punto o pide una recogida.",
-    "how3": "Gana 10 puntos por prenda al recogerla.",
-    "how4": "Canjea 100 puntos por 10 ₪ de descuento.",
+    "how3": "Recibe 5 puntos por pieza una vez recogida.",
+    "how4": "Cada 100 puntos = 5 ₪ de descuento en tu próximo pedido.",
     "mapTitle": "Puntos de entrega",
     "hours": "Horario",
     "requestTitle": "Pedir una recogida",
@@ -263,7 +280,7 @@
     "accept2": "Bolsos, bufandas y kufiyas viejas",
     "accept3": "Piezas de cualquier marca, no solo Cliché",
     "accept4": "Las piezas en buen estado van a «Regálala»",
-    "mathItem": "pieza",
+    "mathItem": "piezas máx. por recogida",
     "mathPoints": "puntos",
     "mathOff": "descuento",
     "examplesEyebrow": "Ejemplos de la colección Cliché",
@@ -278,7 +295,7 @@
     "faq1q": "¿Qué ropa aceptáis?",
     "faq1a": "Cualquier ropa limpia y seca de cualquier marca, aunque esté rota o manchada. También bolsos, bufandas y kufiyas.",
     "faq2q": "¿Cómo se cuentan los puntos?",
-    "faq2a": "Cada pieza = 10 puntos. Cada 100 puntos te dan ₪10 de descuento al pagar.",
+    "faq2a": "Cada pieza = 5 puntos, hasta 20 piezas por recogida. Cada 100 puntos equivalen a 5 ₪ de descuento, utilizables en pedidos de 150 ₪ o más, hasta el 10 % del pedido. Además ganas 1 punto por cada 10 ₪ que gastas.",
     "faq3q": "¿Cuándo llegan los puntos a mi cuenta?",
     "faq3a": "Cuando el equipo recoge las piezas y marca la solicitud como recogida. Inicia sesión al pedir para que los puntos vayan a tu cuenta.",
     "faq4q": "¿Cómo sé la hora de la recogida?",
@@ -366,7 +383,7 @@
     "panelTitle": "Tu cuenta Cliché",
     "panelText": "Tus pedidos, puntos y las piezas que regalas — todo en un lugar.",
     "perk1Title": "Puntos en cada pieza",
-    "perk1Text": "Cada 100 puntos = ₪10 de descuento.",
+    "perk1Text": "1 punto por cada 10 ₪; 100 puntos = 5 ₪ de descuento.",
     "perk2Title": "Reciclaje en un toque",
     "perk2Text": "Pide una recogida de ropa vieja y síguela.",
     "perk3Title": "Regálala",
@@ -390,7 +407,7 @@
     "qaDesign": "Diseña una pieza",
     "qaDesignText": "Tu arte en sudadera o camiseta",
     "qaRecycle": "Pide una recogida",
-    "qaRecycleText": "10 puntos por pieza",
+    "qaRecycleText": "5 puntos por pieza",
     "qaGive": "Regala una pieza",
     "qaGiveText": "Lo que ya no usas",
     "qaPlay": "Jugar",
@@ -398,7 +415,12 @@
     "shipTo": "Enviar a",
     "subtotal": "Subtotal",
     "pointsUsed": "{points} puntos de descuento",
-    "total": "Total"
+    "total": "Total",
+    "itemsCount": "{count, plural, one {# artículo} other {# artículos}}",
+    "pointsEarned": "Se añadieron {points} puntos a tu saldo por este pedido",
+    "pointsOnDelivery": "Ganarás {points} puntos cuando se entregue el pedido",
+    "trackOrder": "Seguir pedido",
+    "needHelp": "Ayuda con este pedido"
   },
   "status": {
     "new": "Nuevo",
@@ -420,11 +442,13 @@
     "visit": "Visítanos",
     "address": "ICON Mall, 3.ª planta — y Centro Albajeh, calle Alahleah — Ramala",
     "follow": "Síguenos",
-    "rights": "Prototipo de hackathon. Datos de producto de cliche.ps",
+    "rights": "Todos los derechos reservados.",
     "newsTitle": "Entérate primero del próximo lanzamiento.",
     "newsPlaceholder": "Tu email",
     "newsCta": "Suscribirme",
-    "explore": "Explorar"
+    "explore": "Explorar",
+    "policies": "Envíos, devoluciones y privacidad",
+    "track": "Sigue tu pedido"
   },
   "common": {
     "loading": "Cargando…",
@@ -585,7 +609,11 @@
       "revenue": "Ventas",
       "orders": "Pedidos",
       "openPickups": "Recogidas abiertas",
-      "recycledItems": "Piezas recicladas"
+      "recycledItems": "Piezas recicladas",
+      "month": "Ventas del mes",
+      "avg": "Pedido medio",
+      "unpaid": "Pendiente de cobro",
+      "liability": "Valor de los puntos"
     },
     "sales14": "Ventas — últimos 14 días",
     "todo": "Pendiente",
@@ -595,12 +623,18 @@
     "todoStock": "Productos con poco stock",
     "empty": "Nada por aquí todavía.",
     "col": {
-      "code": "Código",
+      "code": "Pedido",
       "customer": "Cliente",
       "items": "Piezas",
       "total": "Total",
       "date": "Fecha",
-      "status": "Estado"
+      "status": "Estado",
+      "product": "Producto",
+      "price": "Precio",
+      "stock": "Stock",
+      "actions": "Acciones",
+      "points": "Puntos",
+      "joined": "Alta"
     },
     "flow": {
       "new": "Nuevo",
@@ -609,7 +643,7 @@
       "delivered": "Entregado",
       "cancelled": "Cancelado"
     },
-    "itemsCount": "{count} piezas",
+    "itemsCount": "{count, plural, one {# artículo} other {# artículos}}",
     "guest": "Invitado sin cuenta — sin puntos",
     "schedule": "Programar",
     "collect": "Recogido",
@@ -754,8 +788,45 @@
     "whatNext": "Siguientes pasos",
     "pickupStep1": "Contacta al cliente y acuerda la recogida.",
     "pickupStep2": "Recoge y clasifica las piezas: reutilizar o reciclar.",
-    "pickupStep3": "Márcala «recogida»: {points} puntos van al cliente automáticamente.",
-    "printFile": "Archivo de impresión"
+    "pickupStep3": "Introduce el número real de piezas recibidas y confirma: el cliente recibirá {points} puntos.",
+    "printFile": "Archivo de impresión",
+    "noSales": "No hay ventas en este periodo.",
+    "searchOrders": "Buscar por número de pedido, cliente, teléfono o correo…",
+    "outOfStock": "Agotado",
+    "freeShipping": "Gratis",
+    "paid": "Pagado",
+    "unpaid": "No pagado",
+    "markPaid": "Marcar como pagado",
+    "markUnpaid": "Marcar como no pagado",
+    "cod": "Pago contra reembolso",
+    "pointsOnDelivery": "El cliente ganará {points} puntos al entregarse",
+    "pointsEarnedDone": "El cliente ganó {points} puntos con este pedido",
+    "fulfilment": "Envío y seguimiento",
+    "carrier": "Transportista",
+    "trackingNo": "Número de seguimiento",
+    "adminNote": "Nota interna",
+    "adminNotePh": "No la ve el cliente",
+    "trackingHint": "El transportista y el número de seguimiento se muestran al cliente en la página de seguimiento.",
+    "cancelConfirm": "Se cancelará el pedido, las piezas volverán al stock y se devolverán los puntos al cliente. ¿Continuar?",
+    "rejectConfirm": "¿Rechazar esta solicitud?",
+    "collectedCount": "Piezas recibidas",
+    "topSellers": "Más vendidos",
+    "soldCount": "{count, plural, one {# vendido} other {# vendidos}}",
+    "adjustPoints": "Ajustar",
+    "goTo": "Ver",
+    "viewStore": "Ver tienda",
+    "recentOrders": "Pedidos recientes",
+    "viewAll": "Ver todo",
+    "searchUsers": "Buscar por nombre o correo…",
+    "acceptOrder": "Aceptar pedido",
+    "rejectOrder": "Rechazar pedido",
+    "deleteOrder": "Eliminar pedido",
+    "deleteConfirm": "El pedido se eliminará definitivamente (si no está cancelado, primero se cancela y se devuelven stock y puntos). ¿Continuar?",
+    "orderDeleted": "Pedido eliminado",
+    "selected": "{count, plural, one {# pedido seleccionado} other {# pedidos seleccionados}}",
+    "selectAll": "Seleccionar todo",
+    "clearSelection": "Quitar selección",
+    "exportCsv": "Exportar CSV"
   },
   "explore": {
     "eyebrow": "Sigue explorando",
@@ -879,6 +950,70 @@
           "Tejido cálido de 325 g"
         ]
       }
+    }
+  },
+  "track": {
+    "eyebrow": "Seguimiento",
+    "title": "¿Dónde está mi pedido?",
+    "subtitle": "Introduce tu número de pedido y el teléfono o correo que usaste al comprar.",
+    "code": "Número de pedido",
+    "contact": "Teléfono o correo electrónico",
+    "submit": "Seguir pedido",
+    "searching": "Buscando…",
+    "notFound": "No encontramos un pedido con estos datos. Revisa el número de pedido y el contacto.",
+    "error": "Problema de conexión, inténtalo de nuevo.",
+    "placed": "Fecha del pedido",
+    "items": "Artículos",
+    "summary": "Resumen del pago",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "free": "Gratis",
+    "discount": "Descuento por puntos",
+    "total": "Total",
+    "cod": "Pago contra reembolso",
+    "paid": "Pagado",
+    "unpaid": "A pagar en la entrega",
+    "carrier": "Transportista",
+    "trackingNo": "Número de seguimiento",
+    "custom": "Diseño personalizado",
+    "cancelled": "Este pedido fue cancelado. Si tienes alguna pregunta, contáctanos.",
+    "hint": {
+      "new": "Hemos recibido tu pedido y te contactaremos para confirmarlo.",
+      "processing": "Estamos preparando y bordando tus piezas.",
+      "shipped": "Tu pedido va en camino con el transportista.",
+      "delivered": "Tu pedido ha sido entregado. Esperamos que te encante."
+    },
+    "help": "¿Necesitas ayuda? Escríbenos por WhatsApp",
+    "another": "Seguir otro pedido",
+    "hello": "Hola, {name}"
+  },
+  "policies": {
+    "eyebrow": "Información de la tienda",
+    "title": "Envíos, devoluciones y privacidad",
+    "updated": "Última actualización: diciembre de 2026",
+    "shipping": {
+      "title": "Envío y entrega",
+      "text": "Dentro de Palestina: 20 ₪, gratis en pedidos de 300 ₪ o más; 2–4 días hábiles.\nJordania, Egipto, Líbano y el Golfo: 70 ₪; 5–10 días hábiles.\nResto del mundo: 110 ₪; 7–15 días hábiles.\nLas piezas con diseño personalizado necesitan 3–5 días hábiles extra de impresión o bordado antes del envío."
+    },
+    "returns": {
+      "title": "Cambios y devoluciones",
+      "text": "Las piezas sin usar, en su estado original y con etiqueta, se pueden cambiar en los 14 días siguientes a la entrega.\nLas piezas personalizadas se hacen especialmente para ti y solo se devuelven si tienen un defecto de fabricación.\nPara solicitar un cambio, contáctanos con tu número de pedido."
+    },
+    "payment": {
+      "title": "Pago",
+      "text": "El pago es contra reembolso. Llamamos para confirmar cada pedido antes de prepararlo; los pedidos que no podamos confirmar en 48 horas pueden cancelarse.\nLos precios en otras monedas son aproximados; el importe se calcula en séquels."
+    },
+    "points": {
+      "title": "Puntos de fidelidad",
+      "text": "Ganas 1 punto por cada 10 ₪ gastados, que se abonan al entregarse el pedido.\nGanas 5 puntos por cada pieza que traes a reciclar, hasta 20 piezas por recogida.\nCada 100 puntos equivalen a 5 ₪ de descuento, en pedidos de 150 ₪ o más y hasta el 10 % del pedido.\nSi se cancela un pedido, se devuelven los puntos usados."
+    },
+    "privacy": {
+      "title": "Privacidad",
+      "text": "Usamos tu nombre, teléfono y dirección solo para preparar y entregar tu pedido y contactarte sobre él.\nSolo compartimos tus datos con el transportista en lo necesario para la entrega, y nunca los vendemos.\nPuedes pedirnos que borremos tu cuenta y tus datos en cualquier momento."
+    },
+    "contact": {
+      "title": "Contacto",
+      "text": "WhatsApp: +970 59 212 2542\nCorreo: cliche.ps@gmail.com\nDirección: ICON Mall, 3.ª planta — y Albajeh Center, calle Alahleah — Ramala"
     }
   }
 }

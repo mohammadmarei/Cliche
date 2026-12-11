@@ -16,16 +16,16 @@ service cloud.firestore {
     match /artisans/{id}      { allow read: if true; allow write: if isAdmin(); }
     match /recyclePoints/{id} { allow read: if true; allow write: if isAdmin(); }
 
-    // Users: own profile; points can only go down by the user (redeem), admin can do anything
+    // Users: own profile; only the admin (and the server, signed in as admin) can change points
     match /users/{uid} {
       allow read: if isOwner(uid) || isAdmin();
       allow create: if isOwner(uid) && request.resource.data.points == 0;
-      allow update: if isAdmin() || (isOwner(uid) && request.resource.data.points <= resource.data.points);
+      allow update: if isAdmin() || (isOwner(uid) && request.resource.data.points == resource.data.points);
     }
 
-    // Orders: anyone can place; owner and admin can read
+    // Orders: placed only through /api/orders (the server prices them); owner and admin can read
     match /orders/{id} {
-      allow create: if true;
+      allow create: if isAdmin();
       allow read: if isAdmin() || (signedIn() && resource.data.userId == request.auth.uid);
       allow update, delete: if isAdmin();
     }

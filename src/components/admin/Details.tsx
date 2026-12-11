@@ -9,9 +9,11 @@ import { Link } from "@/i18n/navigation";
 import { formatPrice, tx } from "@/lib/i18n-text";
 import { svgDataUri } from "@/lib/design-art";
 import { fmtDate, type Order, type OrderItem, type Pickup } from "@/lib/community";
+import { orderPoints, pickupPoints, MAX_PIECES_PER_PICKUP, countryName } from "@/lib/loyalty";
 import type { Product } from "@/lib/types";
 import { Mockup, VIEWS, type View } from "@/components/design/Mockup";
 import { StatusChip } from "@/components/ui/StatusChip";
+import { Icon } from "./Icon";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 type Garment = "tee" | "hoodie" | "tote" | "cap";
@@ -69,7 +71,7 @@ function Steps({ steps, current, stopped, label }: { steps: string[]; current: s
           <li key={s} className="grid gap-2">
             <span className={`h-2 rounded-full ${now ? "bg-sun" : done ? "bg-ink" : "bg-ink/10"}`} />
             <span className="flex items-center gap-1.5 text-xs">
-              <span className={`grid h-5 w-5 place-items-center rounded-full text-[10px] font-bold ${now ? "bg-sun text-ink" : done ? "bg-ink text-paper" : "bg-chalk text-mute"}`}>{done && !now ? "✓" : i + 1}</span>
+              <span className={`grid h-5 w-5 place-items-center rounded-full text-[10px] font-bold ${now ? "bg-sun text-ink" : done ? "bg-ink text-paper" : "bg-chalk text-mute"}`}>{done && !now ? <Icon name="check" className="h-3 w-3" /> : i + 1}</span>
               <span className={done ? "font-semibold" : "text-mute"}>{label(s)}</span>
             </span>
           </li>
@@ -102,7 +104,7 @@ function CopyBtn({ text }: { text: string }) {
   const [ok, setOk] = useState(false);
   return (
     <button type="button" onClick={() => { navigator.clipboard?.writeText(text); setOk(true); setTimeout(() => setOk(false), 1400); }} className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-mute transition hover:bg-chalk hover:text-ink">
-      {ok ? "✓" : t("copy")}
+      {ok ? <Icon name="check" className="h-3.5 w-3.5" /> : t("copy")}
     </button>
   );
 }
@@ -144,7 +146,7 @@ function ItemCard({ it, product }: { it: OrderItem; product?: Product }) {
     return (
       <article className="overflow-hidden rounded-2xl border border-ink/10">
         <div className="flex flex-wrap items-center gap-3 border-b border-ink/10 bg-sun/90 px-4 py-2.5 text-ink">
-          <span className="text-sm font-bold">✦ {t("custom")}</span>
+          <span className="flex items-center gap-1.5 text-sm font-bold"><Icon name="sparkle" className="h-4 w-4" />{t("custom")}</span>
           <span className="text-xs">{ts(`garments.${g}`)} · {t("sidesCount", { count: sides.length })}</span>
           <button type="button" onClick={download} className="ms-auto rounded-full bg-ink px-3 py-1.5 text-[11px] font-semibold text-paper transition hover:bg-paper hover:text-ink">↓ {t("downloadSvg")}</button>
         </div>
@@ -232,27 +234,34 @@ export function OrderHead({ o }: { o: Order }) {
   );
 }
 
-/** Status actions: next step, cancel / reopen, print. */
-export function OrderActions({ o, onStatus }: { o: Order; onStatus: (s: string) => void }) {
+/** Status actions: accept / reject a new order, next step, reopen, print, delete. */
+export function OrderActions({ o, onStatus, onDelete }: { o: Order; onStatus: (s: string) => void; onDelete?: () => void }) {
   const t = useTranslations("admin");
+  const ghost = "inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition";
   return (
     <>
-      {ORDER_NEXT[o.status] && (
-        <button type="button" onClick={() => onStatus(ORDER_NEXT[o.status])} className="btn !px-6 !py-3">
-          {t(`next.${ORDER_NEXT[o.status]}`)} <span className="rtl:-scale-x-100">→</span>
+      {o.status === "new" ? (
+        <>
+          <button type="button" onClick={() => onStatus("processing")} className={`${ghost} bg-sun text-ink hover:bg-ink hover:text-sun`}><Icon name="check" className="h-4 w-4" />{t("acceptOrder")}</button>
+          <button type="button" onClick={() => window.confirm(t("cancelConfirm")) && onStatus("cancelled")} className={`${ghost} border border-ink/15 hover:border-ink`}><Icon name="close" className="h-4 w-4" />{t("rejectOrder")}</button>
+        </>
+      ) : ORDER_NEXT[o.status] ? (
+        <button type="button" onClick={() => onStatus(ORDER_NEXT[o.status])} className={`${ghost} bg-ink text-paper hover:bg-sun hover:text-ink`}>
+          {t(`next.${ORDER_NEXT[o.status]}`)}<Icon name="arrow" className="h-4 w-4 rtl:-scale-x-100" />
         </button>
+      ) : null}
+      {o.status !== "cancelled" && o.status !== "delivered" && o.status !== "new" && (
+        <button type="button" onClick={() => window.confirm(t("cancelConfirm")) && onStatus("cancelled")} className={`${ghost} text-ink/55 hover:bg-chalk hover:text-ink`}><Icon name="close" className="h-4 w-4" />{t("cancelOrder")}</button>
       )}
-      {o.status !== "cancelled" && o.status !== "delivered" && (
-        <button type="button" onClick={() => onStatus("cancelled")} className="rounded-full px-4 py-3 text-sm font-semibold text-ink/50 transition hover:bg-chalk hover:text-ink">{t("cancelOrder")}</button>
-      )}
-      {o.status === "cancelled" && <button type="button" onClick={() => onStatus("new")} className="btn btn-ghost !px-5 !py-3">{t("reopen")}</button>}
-      <button type="button" onClick={() => window.print()} className="rounded-full border border-ink/15 px-4 py-3 text-sm font-semibold transition hover:border-ink print:hidden">⎙ {t("print")}</button>
+      {o.status === "cancelled" && <button type="button" onClick={() => onStatus("new")} className={`${ghost} border border-ink/15 hover:border-ink`}><Icon name="refresh" className="h-4 w-4" />{t("reopen")}</button>}
+      <button type="button" onClick={() => window.print()} className={`${ghost} border border-ink/15 hover:border-ink print:hidden`}><Icon name="print" className="h-4 w-4" />{t("print")}</button>
+      {onDelete && <button type="button" onClick={onDelete} title={t("deleteOrder")} aria-label={t("deleteOrder")} className="grid h-[46px] w-[46px] place-items-center rounded-xl text-ink/50 transition hover:bg-ink hover:text-paper"><Icon name="trash" className="h-4 w-4" /></button>}
     </>
   );
 }
 
 /** Everything about an order: progress, facts, every piece (custom designs on all sides), customer, shipping, payment. */
-export function OrderBody({ o, products }: { o: Order; products: Product[] }) {
+export function OrderBody({ o, products, onPatch }: { o: Order; products: Product[]; onPatch?: (patch: Partial<Order>) => void }) {
   const t = useTranslations("admin");
   const locale = useLocale();
   const pieces = o.items.reduce((n, it) => n + it.qty, 0);
@@ -264,8 +273,19 @@ export function OrderBody({ o, products }: { o: Order; products: Product[] }) {
     <div className="grid gap-5">
       <Box title={t("progress")}>
         <Steps steps={ORDER_STEPS} current={o.status} stopped={o.status === "cancelled"} label={(s) => t(`flow.${s}`)} />
-        {o.status === "cancelled" && <p className="mt-3 text-sm font-semibold">✕ {t("flow.cancelled")}</p>}
+        {o.status === "cancelled" && <p className="mt-3 flex items-center gap-2 text-sm font-semibold"><Icon name="close" className="h-4 w-4" />{t("flow.cancelled")}</p>}
+        {o.history && o.history.length > 0 && (
+          <ol className="mt-4 flex flex-wrap gap-x-5 gap-y-1 border-t border-ink/10 pt-3 text-xs text-mute">
+            {o.history.map((h, i) => <li key={i}><b className="text-ink">{t(`flow.${h.status}`)}</b> · {fmtTime(h.at, locale)}</li>)}
+          </ol>
+        )}
       </Box>
+
+      {o.notes && (
+        <Box title={t("customerNote")}>
+          <p className="text-lg leading-relaxed">“{o.notes}”</p>
+        </Box>
+      )}
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
@@ -283,7 +303,7 @@ export function OrderBody({ o, products }: { o: Order; products: Product[] }) {
 
       {custom.length > 0 && (
         <section>
-          <p className="eyebrow mb-3 text-mute">✦ {t("toProduce", { count: custom.length })}</p>
+          <p className="eyebrow mb-3 flex items-center gap-1.5 text-mute"><Icon name="sparkle" className="h-3.5 w-3.5" />{t("toProduce", { count: custom.length })}</p>
           <div className="grid gap-4">{custom.map((it, i) => <ItemCard key={i} it={it} />)}</div>
         </section>
       )}
@@ -306,13 +326,13 @@ export function OrderBody({ o, products }: { o: Order; products: Product[] }) {
         <Box title={t("shipTo")}>
           <p className="font-semibold">{o.name}</p>
           <p className="mt-1 text-sm text-ink/70">{o.address}</p>
-          <p className="text-sm text-ink/70">{o.country}</p>
+          <p className="text-sm text-ink/70">{[o.city, countryName(o.country, locale)].filter(Boolean).join(locale === "ar" ? "، " : ", ")}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <CopyBtn text={`${o.name}
 ${o.address}
-${o.country}
+${[o.city, o.country].filter(Boolean).join(", ")}
 ${o.phone ?? ""}`} />
-            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${o.address}, ${o.country}`)}`} target="_blank" rel="noreferrer" className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-mute transition hover:bg-chalk hover:text-ink">{t("onMap")} ↗</a>
+            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([o.address, o.city, o.country].filter(Boolean).join(", "))}`} target="_blank" rel="noreferrer" className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-mute transition hover:bg-chalk hover:text-ink"><Icon name="map" className="me-1 inline h-3 w-3 align-[-2px]" />{t("onMap")}</a>
           </div>
         </Box>
       </div>
@@ -322,11 +342,48 @@ ${o.phone ?? ""}`} />
         <div className="my-2 border-t border-ink/10" />
         <Row k={t("subtotal")} v={formatPrice(o.subtotal, locale)} />
         {o.discount > 0 && <Row k={t("pointsDiscountN", { points: o.pointsUsed })} v={`−${formatPrice(o.discount, locale)}`} />}
-        <Row k={t("shipping")} v={t("shippingNote")} />
+        <Row k={t("shipping")} v={o.shipping === undefined ? "—" : o.shipping === 0 ? t("freeShipping") : formatPrice(o.shipping, locale)} />
         <div className="my-2 border-t border-ink/10" />
         <Row k={t("col.total")} v={<span className="display text-xl">{formatPrice(o.total, locale)}</span>} strong />
+        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-ink/10 pt-3 text-sm">
+          <span className="text-mute">{t("cod")}</span>
+          <span className={`rounded-full px-2.5 py-1 text-xs font-bold ${o.paid ? "always-dark bg-ink text-sun" : "bg-sun text-ink"}`}>{o.paid ? t("paid") : t("unpaid")}</span>
+          {onPatch && o.status !== "cancelled" && (
+            <button type="button" onClick={() => onPatch({ paid: !o.paid })} className="ms-auto rounded-full border border-ink/15 px-3 py-1.5 text-xs font-semibold transition hover:border-ink">{o.paid ? t("markUnpaid") : t("markPaid")}</button>
+          )}
+        </div>
+        {o.userId && (
+          <p className="mt-2 text-xs text-mute">
+            <Icon name="star" className="me-1.5 inline h-3.5 w-3.5 align-[-2px]" />{o.pointsAwarded ? t("pointsEarnedDone", { points: o.pointsAwarded }) : t("pointsOnDelivery", { points: orderPoints((o.subtotal ?? 0) - (o.discount ?? 0)) })}
+          </p>
+        )}
       </Box>
+
+      {onPatch && <Fulfilment o={o} onPatch={onPatch} />}
     </div>
+  );
+}
+
+/** Courier + tracking number (shown to the customer on the tracking page) and an internal note. */
+function Fulfilment({ o, onPatch }: { o: Order; onPatch: (patch: Partial<Order>) => void }) {
+  const t = useTranslations("admin");
+  const [carrier, setCarrier] = useState(o.carrier ?? "");
+  const [trackingNo, setTrackingNo] = useState(o.trackingNo ?? "");
+  const [adminNote, setAdminNote] = useState(o.adminNote ?? "");
+  const dirty = carrier !== (o.carrier ?? "") || trackingNo !== (o.trackingNo ?? "") || adminNote !== (o.adminNote ?? "");
+  const input = "w-full rounded-xl border border-ink/15 bg-paper px-3 py-2.5 text-sm outline-none focus:border-ink";
+  return (
+    <Box title={t("fulfilment")} className="print:hidden">
+      <div className="grid gap-3 sm:grid-cols-2">
+        <label className="grid gap-1 text-xs text-mute">{t("carrier")}<input value={carrier} onChange={(e) => setCarrier(e.target.value)} placeholder="Aramex, DHL…" className={input} /></label>
+        <label className="grid gap-1 text-xs text-mute">{t("trackingNo")}<input value={trackingNo} onChange={(e) => setTrackingNo(e.target.value)} className={input} dir="ltr" /></label>
+      </div>
+      <label className="mt-3 grid gap-1 text-xs text-mute">{t("adminNote")}<textarea value={adminNote} onChange={(e) => setAdminNote(e.target.value)} rows={2} placeholder={t("adminNotePh")} className={input} /></label>
+      <div className="mt-3 flex items-center gap-3">
+        <button type="button" disabled={!dirty} onClick={() => onPatch({ carrier: carrier.trim(), trackingNo: trackingNo.trim(), adminNote: adminNote.trim() })} className="rounded-full bg-ink px-4 py-2 text-xs font-semibold text-paper transition disabled:opacity-25">{t("save")}</button>
+        <span className="text-xs text-mute">{t("trackingHint")}</span>
+      </div>
+    </Box>
   );
 }
 
@@ -334,17 +391,20 @@ ${o.phone ?? ""}`} />
 /* Pickup                                                              */
 /* ------------------------------------------------------------------ */
 
-export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | null; onClose: () => void; onStatus: (p: Pickup, s: string) => void }) {
+export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | null; onClose: () => void; onStatus: (p: Pickup, s: string, pieces?: number) => void }) {
   const t = useTranslations("admin");
   const locale = useLocale();
   const p = pickup;
-  const pts = p ? p.points ?? p.items * 10 : 0;
+  const [pieces, setPieces] = useState<number | null>(null);
+  const count = pieces ?? p?.collectedItems ?? p?.items ?? 0;
+  const pts = p ? (p.status === "collected" ? p.points ?? pickupPoints(count) : pickupPoints(count)) : 0;
+  const close = () => { setPieces(null); onClose(); };
   const open = p && (p.status === "pending" || p.status === "scheduled");
 
   return (
     <Panel
       open={!!p}
-      onClose={onClose}
+      onClose={close}
       head={p && (
         <>
           <p className="eyebrow text-mute">{t("pickupEyebrow")}</p>
@@ -358,7 +418,11 @@ export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | nu
       foot={p && open && (
         <>
           {p.status === "pending" && <button type="button" onClick={() => onStatus(p, "scheduled")} className="btn btn-ghost !px-5 !py-3">{t("pnext.scheduled")}</button>}
-          <button type="button" onClick={() => onStatus(p, "collected")} className="btn !px-6 !py-3">{t("pnext.collected")}{p.userId ? ` · +${pts}` : ""}</button>
+          <label className="flex items-center gap-2 rounded-full border border-ink/15 py-1 pe-1 ps-4 text-sm">
+            {t("collectedCount")}
+            <input type="number" min={0} max={200} value={count} onChange={(e) => setPieces(Math.max(0, Number(e.target.value)))} className="w-16 rounded-full bg-chalk px-3 py-2 text-center font-semibold outline-none" />
+          </label>
+          <button type="button" onClick={() => { onStatus(p, "collected", count); setPieces(null); }} className="btn !px-6 !py-3">{t("pnext.collected")}{p.userId ? ` · +${pts}` : ""}</button>
           <button type="button" onClick={() => onStatus(p, "rejected")} className="ms-auto rounded-full px-4 py-3 text-sm font-semibold text-ink/50 transition hover:bg-chalk hover:text-ink">{t("reject")}</button>
         </>
       )}
@@ -367,12 +431,12 @@ export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | nu
         <div className="grid gap-5">
           <Box title={t("progress")}>
             <Steps steps={["pending", "scheduled", "collected"]} current={p.status} stopped={p.status === "rejected"} label={(s) => t(`pflow.${s}`)} />
-            {p.status === "rejected" && <p className="mt-3 text-sm font-semibold">✕ {t("pflow.rejected")}</p>}
+            {p.status === "rejected" && <p className="mt-3 flex items-center gap-2 text-sm font-semibold"><Icon name="close" className="h-4 w-4" />{t("pflow.rejected")}</p>}
           </Box>
 
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[
-              { k: t("pieces"), v: p.items, hi: true },
+              { k: t("pieces"), v: p.status === "collected" && p.collectedItems !== undefined ? `${p.collectedItems} / ${p.items}` : p.items, hi: true },
               { k: t("pointsLabel"), v: p.userId ? `+${pts}` : "—" },
               { k: t("preferredDate"), v: p.date ? fmtDate(new Date(p.date).getTime(), locale) : t("anyTime") },
               { k: t("account"), v: p.userId ? t("member") : t("guestShort") },
@@ -401,7 +465,7 @@ export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | nu
               <p className="mt-1 text-sm text-ink/70">{p.address}</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <CopyBtn text={`${p.name}\n${p.address}, ${p.city}\n${p.phone}`} />
-                <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.address}, ${p.city}`)}`} target="_blank" rel="noreferrer" className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-mute transition hover:bg-chalk hover:text-ink">{t("onMap")} ↗</a>
+                <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.address}, ${p.city}`)}`} target="_blank" rel="noreferrer" className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-mute transition hover:bg-chalk hover:text-ink"><Icon name="map" className="me-1 inline h-3 w-3 align-[-2px]" />{t("onMap")}</a>
               </div>
             </Box>
           </div>
@@ -411,7 +475,7 @@ export function PickupPanel({ pickup, onClose, onStatus }: { pickup: Pickup | nu
               {[1, 2, 3].map((n) => (
                 <li key={n} className="flex gap-3">
                   <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-chalk text-xs font-bold">{n}</span>
-                  <span className="text-ink/75">{t(`pickupStep${n}`, { points: pts })}</span>
+                  <span className="text-ink/75">{t(`pickupStep${n}`, { points: pts, max: MAX_PIECES_PER_PICKUP })}</span>
                 </li>
               ))}
             </ol>

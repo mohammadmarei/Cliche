@@ -15,7 +15,7 @@ export function Footer() {
   const link = "text-sm text-paper/60 transition hover:text-sun";
 
   return (
-    <footer className="mt-28 bg-ink text-paper">
+    <footer className="mt-28 bg-ink text-paper print:hidden">
       {/* Newsletter strip */}
       <div className="border-b border-paper/10">
         <div className="wrap flex flex-col gap-6 py-12 md:flex-row md:items-center md:justify-between">
@@ -39,6 +39,8 @@ export function Footer() {
             {(["shop", "design", "play", "recycle", "secondhand", "account"] as const).map((k) => (
               <li key={k}><Link href={`/${k}`} className={link}>{nav(k)}</Link></li>
             ))}
+            <li><Link href="/track" className={link}>{t("track")}</Link></li>
+            <li><Link href="/policies" className={link}>{t("policies")}</Link></li>
           </ul>
         </div>
         <div>

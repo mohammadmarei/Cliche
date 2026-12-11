@@ -8,6 +8,7 @@ import { PickupForm } from "@/components/recycle/PickupForm";
 import { getProducts, getRecyclePoints } from "@/lib/data";
 import Image from "next/image";
 import { tx } from "@/lib/i18n-text";
+import { MAX_PIECES_PER_PICKUP, pickupPoints, pointsWorth } from "@/lib/loyalty";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/recycle">) {
   const { locale } = await params;
@@ -78,12 +79,12 @@ export default async function RecyclePage({ params }: PageProps<"/[locale]/recyc
                   <span className={`absolute start-3 top-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold ${route === "recycle" ? "always-dark bg-ink text-paper" : "bg-sun text-ink"}`}>
                     {route === "recycle" ? <span className="text-sun">♻</span> : "⇄"} {route === "recycle" ? t("routeRecycle") : t("routePass")}
                   </span>
-                  <span className="absolute bottom-3 end-3 rounded-full bg-paper/95 px-2.5 py-1 text-[11px] font-bold">+{items * 10} ✦</span>
+                  <span className="absolute bottom-3 end-3 rounded-full bg-paper/95 px-2.5 py-1 text-[11px] font-bold">+{pickupPoints(items)} ✦</span>
                 </div>
                 <div className="flex flex-1 flex-col p-4">
                   <h3 className="font-semibold leading-snug">{tx(p!.name, locale)}</h3>
                   <p className="mt-1.5 text-sm text-ink/60">{route === "recycle" ? t("routeRecycleText") : t("routePassText")}</p>
-                  <p className="mt-auto pt-3 text-xs text-mute">{t("exampleItems", { count: items, points: items * 10 })}</p>
+                  <p className="mt-auto pt-3 text-xs text-mute">{t("exampleItems", { count: items, points: pickupPoints(items) })}</p>
                 </div>
               </article>
             </Reveal>
@@ -122,9 +123,9 @@ export default async function RecyclePage({ params }: PageProps<"/[locale]/recyc
             <div className="mt-auto pt-10">
               <div className="grid grid-cols-3 divide-x divide-paper/10 overflow-hidden rounded-2xl border border-paper/10 text-center">
                 {[
-                  { v: "1", l: t("mathItem") },
-                  { v: "10", l: t("mathPoints") },
-                  { v: "₪1", l: t("mathOff") },
+                  { v: String(MAX_PIECES_PER_PICKUP), l: t("mathItem") },
+                  { v: String(pickupPoints(MAX_PIECES_PER_PICKUP)), l: t("mathPoints") },
+                  { v: `₪${pointsWorth(pickupPoints(MAX_PIECES_PER_PICKUP))}`, l: t("mathOff") },
                 ].map((m) => (
                   <div key={m.l} className="px-2 py-4">
                     <p className="display text-2xl text-sun" dir="ltr">{m.v}</p>

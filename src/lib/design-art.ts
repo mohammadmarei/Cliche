@@ -3,6 +3,7 @@
 
 export type Garment = "tee" | "hoodie" | "tote" | "cap";
 
+export const EXTRA_SIDE = 20; // ₪ per printed side beyond the first
 export const GARMENTS: { id: Garment; price: number }[] = [
   { id: "tee", price: 90 },
   { id: "hoodie", price: 150 },

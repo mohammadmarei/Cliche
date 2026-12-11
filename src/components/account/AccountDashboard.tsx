@@ -7,10 +7,11 @@ import { doc, updateDoc } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { useAuth } from "@/lib/auth";
 import { Link } from "@/i18n/navigation";
-import { formatPrice, tx } from "@/lib/i18n-text";
+import { formatPrice } from "@/lib/i18n-text";
 import { fetchList, fmtDate, mine, type Listing, type ListingRequest, type Order, type Pickup } from "@/lib/community";
 import { StatusChip } from "@/components/ui/StatusChip";
-import { POINTS_PER_10_ILS } from "@/components/shop/Checkout";
+import { OrderCard } from "./OrderCard";
+import { POINTS_BLOCK, pointsWorth } from "@/lib/loyalty";
 
 type Tab = "orders" | "pickups" | "listings" | "requests";
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -23,10 +24,6 @@ function Empty({ cta, href }: { cta: string; href: "/shop" | "/recycle" | "/seco
       <Link href={href} className="btn btn-ghost mt-5 !px-5 !py-2.5 text-sm">{cta}</Link>
     </div>
   );
-}
-function StatusLabel({ s }: { s: string }) {
-  const t = useTranslations("status");
-  return <>{t(s)}</>;
 }
 const Loading = () => <div className="h-40 animate-pulse rounded-2xl bg-chalk" />;
 
@@ -57,8 +54,8 @@ export function AccountDashboard() {
   useEffect(() => { load(); }, [load]);
 
   const points = profile?.points ?? 0;
-  const toNext = POINTS_PER_10_ILS - (points % POINTS_PER_10_ILS);
-  const worth = Math.floor(points / POINTS_PER_10_ILS) * 10;
+  const toNext = POINTS_BLOCK - (points % POINTS_BLOCK);
+  const worth = pointsWorth(points);
   const name = profile?.name || user?.displayName || user?.email?.split("@")[0] || "";
 
   const acceptRequest = async (r: ListingRequest) => {
@@ -124,7 +121,7 @@ export function AccountDashboard() {
           <p className="mt-3 text-sm font-medium text-ink/70">{t("pointsWorth", { worth: formatPrice(worth, locale) })}</p>
           <div className="mt-6">
             <div className="h-2 overflow-hidden rounded-full bg-ink/15">
-              <motion.div className="h-full rounded-full bg-ink" initial={{ width: 0 }} animate={{ width: `${((POINTS_PER_10_ILS - toNext) / POINTS_PER_10_ILS) * 100}%` }} transition={{ delay: 0.4, duration: 1, ease: EASE }} />
+              <motion.div className="h-full rounded-full bg-ink" initial={{ width: 0 }} animate={{ width: `${((POINTS_BLOCK - toNext) / POINTS_BLOCK) * 100}%` }} transition={{ delay: 0.4, duration: 1, ease: EASE }} />
             </div>
             <p className="mt-2 text-xs text-ink/60">{t("pointsNext", { left: toNext })}</p>
           </div>
@@ -172,53 +169,7 @@ export function AccountDashboard() {
           (orders === null ? <Loading /> : orders.length === 0 ? <Empty cta={t("goShop")} href="/shop" /> : (
             <ul className="grid gap-3">
               {orders.map((o) => (
-                <li key={o.id} className="rounded-2xl border border-ink/10 p-5">
-                  <div className="flex flex-wrap items-center gap-3">
-                    <button type="button" onClick={() => setOpenOrder(openOrder === o.id ? null : o.id)} className="flex items-center gap-2 font-mono text-sm font-semibold" dir="ltr" aria-expanded={openOrder === o.id}>
-                      <span className={`grid h-6 w-6 place-items-center rounded-full bg-chalk text-xs transition ${openOrder === o.id ? "rotate-90 bg-sun" : ""}`}>›</span>
-                      {o.code}
-                    </button>
-                    <StatusChip status={o.status} />
-                    <span className="text-sm text-mute">{fmtDate(o.createdAt, locale)}</span>
-                    <span className="ms-auto display text-xl">{formatPrice(o.total, locale)}</span>
-                  </div>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {o.items.map((it, i) => (
-                      <span key={i} className="rounded-full bg-chalk px-3 py-1.5 text-xs">
-                        {tx(it.name, locale)}{it.size ? ` · ${it.size}` : ""} × {it.qty}
-                      </span>
-                    ))}
-                  </div>
-                  {openOrder === o.id && (
-                    <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} className="overflow-hidden">
-                      {/* progress */}
-                      <ol className="mt-5 grid grid-cols-4 gap-1" dir="ltr">
-                        {["new", "processing", "shipped", "delivered"].map((st, i, arr) => {
-                          const at = arr.indexOf(o.status);
-                          const done = o.status !== "cancelled" && i <= at;
-                          return (
-                            <li key={st} className="grid gap-1.5">
-                              <span className={`h-1.5 rounded-full ${done ? (i === at ? "bg-sun" : "bg-ink") : "bg-ink/10"}`} />
-                              <span className={`text-[11px] ${done ? "font-semibold" : "text-mute"}`}><StatusLabel s={st} /></span>
-                            </li>
-                          );
-                        })}
-                      </ol>
-                      <div className="mt-4 grid gap-3 rounded-xl bg-chalk p-4 text-sm sm:grid-cols-2">
-                        <div>
-                          <p className="text-xs text-mute">{t("shipTo")}</p>
-                          <p className="font-medium">{o.name}</p>
-                          <p className="text-ink/70">{o.address} · {o.country}</p>
-                        </div>
-                        <div className="grid content-start gap-1">
-                          <p className="flex justify-between"><span className="text-mute">{t("subtotal")}</span>{formatPrice(o.subtotal, locale)}</p>
-                          {o.discount > 0 && <p className="flex justify-between"><span className="text-mute">{t("pointsUsed", { points: o.pointsUsed })}</span>−{formatPrice(o.discount, locale)}</p>}
-                          <p className="flex justify-between font-semibold"><span>{t("total")}</span>{formatPrice(o.total, locale)}</p>
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </li>
+                <OrderCard key={o.id} o={o} open={openOrder === o.id} onToggle={() => setOpenOrder(openOrder === o.id ? null : o.id)} />
               ))}
             </ul>
           ))}
