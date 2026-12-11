@@ -15,8 +15,22 @@ assign("ru", "RU BY KZ KG");
 assign("zh", "CN TW HK MO");
 
 /** Best locale for a first visit: hosting geo header first, then the browser's languages, else English. */
+/** Visitor's country code from the hosting platform (Netlify, Vercel or Cloudflare). */
+function countryOf(req: NextRequest): string {
+  const h = req.headers;
+  const direct = h.get("x-country") || h.get("x-vercel-ip-country") || h.get("cf-ipcountry");
+  if (direct) return direct.toUpperCase();
+  const nf = h.get("x-nf-geo"); // Netlify: base64-encoded JSON { country: { code } }
+  if (nf) {
+    try {
+      return String(JSON.parse(atob(nf))?.country?.code || "").toUpperCase();
+    } catch {}
+  }
+  return "";
+}
+
 function detect(req: NextRequest): Locale {
-  const country = (req.headers.get("x-vercel-ip-country") || req.headers.get("cf-ipcountry") || "").toUpperCase();
+  const country = countryOf(req);
   if (country && BY_COUNTRY[country]) return BY_COUNTRY[country];
   if (country) return "en";
   const accepted = (req.headers.get("accept-language") || "")
