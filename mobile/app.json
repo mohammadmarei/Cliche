@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "Cliché",
+    "slug": "cliche",
+    "scheme": "cliche",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ps.cliche.app"
+    },
+    "android": {
+      "package": "ps.cliche.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-fg.png",
+        "backgroundColor": "#0A0A0A"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-localization",
+        {
+          "supportsRTL": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 220,
+          "backgroundColor": "#0A0A0A"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cliché uses the camera to scan the QR code on a piece's tag, to photograph pieces you give away and to try pieces on."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cliché uses your photos to show a piece you give away.",
+          "cameraPermission": "Cliché uses the camera to photograph pieces you give away."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Cliché uses your location to show the nearest recycling drop-off point."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#FFE600"
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-media-library",
+        {
+          "savePhotosPermission": "Cliché saves your try-on photos to your gallery.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

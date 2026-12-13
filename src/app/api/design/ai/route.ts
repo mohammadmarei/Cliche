@@ -205,10 +205,26 @@ function callGemini(model: string, d: z.infer<typeof Input>) {
   });
 }
 
+// The host cuts a function off after ~26 s (a bare 502). Answer before that: if the model
+// is still working at the deadline, the local generator's design is returned instead.
+const DEADLINE_MS = Number(process.env.AI_DEADLINE_MS) || 24_000;
+
 export async function POST(req: Request) {
   const parsed = Input.safeParse(await req.json().catch(() => ({})));
   if (!parsed.success) return Response.json({ error: "bad_input" }, { status: 400 });
   const d = parsed.data;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const late = new Promise<Response>((resolve) => {
+    timer = setTimeout(() => resolve(fallback(d, "timeout")), DEADLINE_MS);
+  });
+  try {
+    return await Promise.race([generate(d), late]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function generate(d: z.infer<typeof Input>): Promise<Response> {
   if (process.env.GEMINI_API_KEY) {
     try {
       const img = await geminiImage(d).catch(() => null);
