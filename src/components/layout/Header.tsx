@@ -246,7 +246,7 @@ export function Header({ categories }: { categories: NavCategory[] }) {
               </button>
             </div>
             <nav className="flex flex-1 flex-col justify-center gap-1 overflow-y-auto px-6">
-              {[{ href: "/shop", label: t("shop") }, { href: "/design", label: t("design") }, { href: "/recycle", label: t("recycle") }, { href: "/secondhand", label: t("secondhand") }, { href: "/play", label: t("play") }, { href: "/account", label: user ? t("myAccount") : t("account") }, ...(isAdmin ? [{ href: "/admin", label: t("admin") }] : [])].map((l, i) => (
+              {[{ href: "/shop", label: t("shop") }, { href: "/design", label: t("design") }, { href: "/tryon", label: t("tryon") }, { href: "/recycle", label: t("recycle") }, { href: "/secondhand", label: t("secondhand") }, { href: "/play", label: t("play") }, { href: "/account", label: user ? t("myAccount") : t("account") }, ...(isAdmin ? [{ href: "/admin", label: t("admin") }] : [])].map((l, i) => (
                 <div key={l.href} className="overflow-hidden">
                   <motion.div initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ delay: 0.15 + i * 0.05, duration: 0.7, ease: EASE }}>
                     <Link href={l.href as "/shop"} className="display flex items-center gap-3 py-1 text-4xl transition-colors hover:text-sun">

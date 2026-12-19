@@ -12,6 +12,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { getCatalog, getProduct } from "@/lib/data";
 import { formatPrice, tx } from "@/lib/i18n-text";
 import { productArt } from "@/lib/product-art";
+import { TRY_PIECES } from "@/lib/tryon";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/shop/[slug]">) {
   const { locale, slug } = await params;
@@ -42,6 +43,7 @@ export default async function ProductPage({ params }: PageProps<"/[locale]/shop/
 
   const t = await getTranslations("product");
   const ts = await getTranslations("shop");
+  const tt = await getTranslations("tryon");
   const { materials, products, categories, patterns } = catalog;
   const category = categories.find((c) => c.id === product.category);
   const name = tx(product.name, locale);
@@ -100,6 +102,19 @@ export default async function ProductPage({ params }: PageProps<"/[locale]/shop/
             <div className="mt-7 border-t border-ink/10 pt-7">
               <Purchase product={product} />
             </div>
+
+            {TRY_PIECES.some((x) => x.id === product.id) && (
+              <Link href={{ pathname: "/tryon", query: { piece: product.id } }} className="group mt-4 flex items-center gap-4 rounded-2xl bg-sun p-4 text-ink transition hover:-translate-y-0.5">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-ink text-sun">
+                  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><circle cx="12" cy="9.5" r="2" /><path d="M8 16.5a4 4 0 0 1 8 0" /></svg>
+                </span>
+                <span className="flex-1 text-sm">
+                  <span className="block font-semibold">{tt("cta")}</span>
+                  <span className="block opacity-70">{tt("ctaText")}</span>
+                </span>
+                <span className="rtl:-scale-x-100">→</span>
+              </Link>
+            )}
 
             <Link href="/design?mode=manual" className="group mt-4 flex items-center gap-4 rounded-2xl border border-ink/10 bg-chalk/60 p-4 transition hover:border-ink">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-ink text-sun transition group-hover:rotate-90">✦</span>

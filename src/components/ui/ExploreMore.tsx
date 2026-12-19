@@ -4,20 +4,21 @@ import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
 import { Link } from "@/i18n/navigation";
 
-export type ExploreKey = "shop" | "design" | "recycle" | "secondhand" | "play" | "account";
+export type ExploreKey = "shop" | "design" | "tryon" | "recycle" | "secondhand" | "play" | "account";
 
 const ICONS: Record<ExploreKey, React.ReactNode> = {
   shop: <><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></>,
   design: <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" />,
+  tryon: <><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16" /><circle cx="12" cy="9.5" r="2" /><path d="M8 16.5a4 4 0 0 1 8 0" /></>,
   recycle: <><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L5.4 12.5" /><path d="m11 19 3-3-3-3" /><path d="M14 16h5.2a1.8 1.8 0 0 0 1.6-2.7l-1.4-2.4" /><path d="m9.6 7.6 1.6-2.7a1.8 1.8 0 0 1 3.1 0l2.6 4.5" /></>,
   secondhand: <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" />,
   play: <><rect x="2.5" y="7" width="19" height="11" rx="5.5" /><path d="M7.5 10.5v4M5.5 12.5h4" /><circle cx="16" cy="12.5" r="1" /></>,
   account: <><circle cx="12" cy="8" r="3.5" /><path d="M5 20a7 7 0 0 1 14 0" /></>,
 };
-const HREF: Record<ExploreKey, "/shop" | "/design" | "/recycle" | "/secondhand" | "/play" | "/account"> = {
-  shop: "/shop", design: "/design", recycle: "/recycle", secondhand: "/secondhand", play: "/play", account: "/account",
+const HREF: Record<ExploreKey, "/shop" | "/design" | "/tryon" | "/recycle" | "/secondhand" | "/play" | "/account"> = {
+  shop: "/shop", design: "/design", tryon: "/tryon", recycle: "/recycle", secondhand: "/secondhand", play: "/play", account: "/account",
 };
-export const EXPLORE: ExploreKey[] = ["shop", "design", "recycle", "secondhand", "play", "account"];
+export const EXPLORE: ExploreKey[] = ["shop", "design", "tryon", "recycle", "secondhand", "play", "account"];
 
 /** "Keep exploring" strip at the bottom of a page: the other sections of the site, one tap away. */
 export function ExploreMore({ current, className = "" }: { current?: ExploreKey; className?: string }) {

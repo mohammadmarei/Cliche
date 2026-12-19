@@ -36,7 +36,7 @@ export function Footer() {
         <div>
           <p className={head}>{t("explore")}</p>
           <ul className="space-y-2.5">
-            {(["shop", "design", "play", "recycle", "secondhand", "account"] as const).map((k) => (
+            {(["shop", "design", "tryon", "play", "recycle", "secondhand", "account"] as const).map((k) => (
               <li key={k}><Link href={`/${k}`} className={link}>{nav(k)}</Link></li>
             ))}
             <li><Link href="/track" className={link}>{t("track")}</Link></li>

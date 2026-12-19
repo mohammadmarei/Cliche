@@ -25,7 +25,8 @@
     "lightMode": "Mode clair",
     "more": "À découvrir aussi",
     "myAccount": "Mon compte",
-    "track": "Suivre ma commande"
+    "track": "Suivre ma commande",
+    "tryon": "Essayer"
   },
   "intro": {
     "skip": "Passer",
@@ -854,6 +855,10 @@
     "account": {
       "title": "Mon compte",
       "text": "Commandes et points au même endroit."
+    },
+    "tryon": {
+      "title": "Essayez-le",
+      "text": "Portez une pièce à la caméra, comme un filtre."
     }
   },
   "anatomy": {
@@ -1014,6 +1019,36 @@
     "contact": {
       "title": "Contact",
       "text": "WhatsApp : +970 59 212 2542\nE-mail : cliche.ps@gmail.com\nAdresse : ICON Mall, 3e étage — et Albajeh Center, rue Alahleah — Ramallah"
+    }
+  },
+  "tryon": {
+    "title": "Essayez-le",
+    "eyebrow": "Filtre Cliché",
+    "subtitle": "Ouvrez la caméra, portez les pièces Cliché comme un filtre et prenez votre photo.",
+    "start": "Choisissez une pièce, puis ouvrez la caméra ou importez une photo où l'on voit vos épaules.",
+    "openCamera": "Ouvrir la caméra",
+    "upload": "Importer une photo",
+    "privacy": "Votre image reste sur votre appareil. Nous ne l'envoyons jamais.",
+    "loading": "Préparation du filtre…",
+    "findBody": "Placez-vous face à la caméra pour qu'on voie vos épaules et votre taille.",
+    "findFace": "Dirigez la caméra vers votre visage.",
+    "noPerson": "Personne n'a été trouvé sur cette photo. Essayez-en une plus nette.",
+    "snap": "Prendre la photo",
+    "flip": "Changer de caméra",
+    "close": "Fermer",
+    "save": "Enregistrer la photo",
+    "share": "Partager",
+    "retake": "Nouvelle photo",
+    "pick": "Choisissez une pièce",
+    "view": "Voir la pièce",
+    "note": "Le filtre donne un aperçu approximatif. Le rendu réel peut varier.",
+    "photoAlt": "Votre photo avec une pièce Cliché",
+    "cta": "Essayez-le avec la caméra",
+    "ctaText": "Voyez la pièce sur vous avant de commander.",
+    "error": {
+      "camera": "Impossible d'ouvrir la caméra. Autorisez-la dans le navigateur ou importez une photo.",
+      "model": "Impossible de lancer le filtre. Vérifiez votre connexion et réessayez.",
+      "photo": "Impossible d'ouvrir cette photo. Essayez un fichier JPG ou PNG."
     }
   }
 }

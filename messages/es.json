@@ -25,7 +25,8 @@
     "lightMode": "Modo claro",
     "more": "Descubre también",
     "myAccount": "Mi cuenta",
-    "track": "Seguir pedido"
+    "track": "Seguir pedido",
+    "tryon": "Pruébatelo"
   },
   "intro": {
     "skip": "Saltar",
@@ -854,6 +855,10 @@
     "account": {
       "title": "Mi cuenta",
       "text": "Pedidos y puntos en un lugar."
+    },
+    "tryon": {
+      "title": "Pruébatelo",
+      "text": "Lleva una prenda en cámara, como un filtro."
     }
   },
   "anatomy": {
@@ -1014,6 +1019,36 @@
     "contact": {
       "title": "Contacto",
       "text": "WhatsApp: +970 59 212 2542\nCorreo: cliche.ps@gmail.com\nDirección: ICON Mall, 3.ª planta — y Albajeh Center, calle Alahleah — Ramala"
+    }
+  },
+  "tryon": {
+    "title": "Pruébatelo",
+    "eyebrow": "Filtro Cliché",
+    "subtitle": "Abre la cámara, lleva las prendas de Cliché como un filtro y hazte una foto.",
+    "start": "Elige una prenda y abre la cámara, o sube una foto en la que se vean tus hombros.",
+    "openCamera": "Abrir cámara",
+    "upload": "Subir una foto",
+    "privacy": "Tu imagen se queda en tu dispositivo. Nunca la subimos.",
+    "loading": "Preparando el filtro…",
+    "findBody": "Ponte frente a la cámara para que se vean tus hombros y cintura.",
+    "findFace": "Apunta la cámara a tu cara.",
+    "noPerson": "No encontramos a nadie en la foto. Prueba con una más clara.",
+    "snap": "Hacer foto",
+    "flip": "Cambiar cámara",
+    "close": "Cerrar",
+    "save": "Guardar foto",
+    "share": "Compartir",
+    "retake": "Nueva foto",
+    "pick": "Elige una prenda",
+    "view": "Ver prenda",
+    "note": "El filtro es una vista aproximada. El ajuste real puede variar.",
+    "photoAlt": "Tu foto con una prenda de Cliché",
+    "cta": "Pruébatelo con la cámara",
+    "ctaText": "Mira cómo te queda antes de pedirla.",
+    "error": {
+      "camera": "No pudimos abrir la cámara. Permítela en el navegador o sube una foto.",
+      "model": "No se pudo iniciar el filtro. Revisa tu conexión e inténtalo de nuevo.",
+      "photo": "No se pudo abrir esta foto. Prueba con JPG o PNG."
     }
   }
 }

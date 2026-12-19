@@ -25,7 +25,8 @@
     "lightMode": "Light mode",
     "more": "Also explore",
     "myAccount": "My account",
-    "track": "Track order"
+    "track": "Track order",
+    "tryon": "Try it on"
   },
   "intro": {
     "skip": "Skip",
@@ -854,6 +855,10 @@
     "account": {
       "title": "My account",
       "text": "Orders and points in one place."
+    },
+    "tryon": {
+      "title": "Try it on",
+      "text": "Wear a piece on camera, like a filter."
     }
   },
   "anatomy": {
@@ -1014,6 +1019,36 @@
     "contact": {
       "title": "Contact",
       "text": "WhatsApp: +970 59 212 2542\nEmail: cliche.ps@gmail.com\nAddress: ICON Mall, 3rd floor — and Albajeh Center, Alahleah St. — Ramallah"
+    }
+  },
+  "tryon": {
+    "title": "Try it on",
+    "eyebrow": "Cliché filter",
+    "subtitle": "Open the camera, wear Cliché pieces like a filter and take your photo.",
+    "start": "Pick a piece, then open the camera or upload a photo that shows your shoulders.",
+    "openCamera": "Open camera",
+    "upload": "Upload a photo",
+    "privacy": "Your picture stays on your device. We never upload it.",
+    "loading": "Getting the filter ready…",
+    "findBody": "Stand in front of the camera so your shoulders and waist show.",
+    "findFace": "Point the camera at your face.",
+    "noPerson": "We couldn't find a person in this photo. Try a clearer one.",
+    "snap": "Take photo",
+    "flip": "Switch camera",
+    "close": "Close",
+    "save": "Save photo",
+    "share": "Share",
+    "retake": "New photo",
+    "pick": "Pick a piece",
+    "view": "View piece",
+    "note": "The filter is an approximate preview. The real fit may differ.",
+    "photoAlt": "Your photo with a Cliché piece on",
+    "cta": "Try it on with the camera",
+    "ctaText": "See the piece on you before you order.",
+    "error": {
+      "camera": "We couldn't open the camera. Allow it in your browser, or upload a photo.",
+      "model": "The filter couldn't start. Check your internet connection and try again.",
+      "photo": "This photo couldn't be opened. Try a JPG or PNG."
     }
   }
 }

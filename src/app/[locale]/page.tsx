@@ -9,6 +9,7 @@ import { getCategories, getProducts } from "@/lib/data";
 import { Anatomy } from "@/components/home/Anatomy";
 import { formatPrice, tx } from "@/lib/i18n-text";
 import { routing } from "@/i18n/routing";
+import { cutout, TRY_PIECES } from "@/lib/tryon";
 
 function SectionHead({ n, title, sub, href, cta }: { n: string; title: string; sub?: string; href?: string; cta?: string }) {
   return (
@@ -55,6 +56,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
   const t = await getTranslations("home");
   const tg = await getTranslations("game");
+  const tt = await getTranslations("tryon");
   const [products, categories] = await Promise.all([getProducts(), getCategories()]);
   const withPhoto = products.filter((p) => p.image);
   const pick = (cat: string, skip = 0) => withPhoto.filter((p) => p.category === cat)[skip];
@@ -145,6 +147,25 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Try-on filter */}
+      <section className="wrap pt-4">
+        <Reveal className="grid items-center gap-8 overflow-hidden rounded-3xl bg-sun p-8 text-ink sm:p-12 lg:grid-cols-2 lg:px-16">
+          <div>
+            <p className="eyebrow text-ink/60">{tt("eyebrow")}</p>
+            <h2 className="display h-section mt-4">{tt("title")}</h2>
+            <p className="mt-5 max-w-md leading-relaxed text-ink/75">{tt("subtitle")}</p>
+            <Link href="/tryon" className="btn mt-8">{tt("cta")} <span className="rtl:-scale-x-100">→</span></Link>
+          </div>
+          <div className="grid grid-cols-3 gap-3">
+            {[TRY_PIECES[0], TRY_PIECES[2], TRY_PIECES[4]].map((p) => (
+              <Link key={p.id} href={{ pathname: "/tryon", query: { piece: p.id } }} aria-label={tx(products.find((x) => x.id === p.id)?.name, locale) || tt("cta")} className="group grid aspect-[3/4] place-items-center rounded-2xl bg-white p-3">
+                <Image src={cutout(p.id)} alt="" width={240} height={300} className="h-full max-h-56 w-full object-contain transition duration-500 group-hover:scale-105" />
+              </Link>
+            ))}
+          </div>
+        </Reveal>
       </section>
 
       {/* Gifts & accessories */}
