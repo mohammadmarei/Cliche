@@ -161,28 +161,37 @@ async function geminiImage(d: z.infer<typeof Input>) {
   return null;
 }
 
-// Google Gemini (REST, JSON output). Model can be changed with GEMINI_MODEL.
-async function gemini(d: z.infer<typeof Input>) {
-  // Best quality first (≈30–40 s); if it is busy or fails, a faster model takes over.
-  const models = [process.env.GEMINI_MODEL || "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"];
-  let reason = "gemini_error";
+type Vector = { title: string; svg: string; model: string };
+const sleep = (ms: number) => new Promise<null>((r) => setTimeout(() => r(null), ms));
+
+/** Gemini draws the SVG: the first of these models that answers with a usable design. */
+async function geminiVector(d: z.infer<typeof Input>, models: string[]): Promise<Vector | null> {
   for (const model of models) {
-    for (let attempt = 0; attempt < 2; attempt++) {
-      if (attempt) await new Promise((r) => setTimeout(r, 1500));
-      const res = await callGemini(model, d).catch(() => null);
-      if (!res) break;
-      if ([429, 500, 503].includes(res.status)) { reason = `gemini_${res.status}`; continue; }
-      if (!res.ok) { reason = `gemini_${res.status}`; break; }
-      const json = await res.json();
-      const raw = json?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
-      const out = Output.safeParse((() => { try { return JSON.parse(raw); } catch { return null; } })());
-      const svg = out.success && sanitizeSvg(out.data.svg);
-      if (out.success && svg) return Response.json({ ai: true, provider: "gemini", model, title: out.data.title, svg });
-      reason = "no_design";
-      break;
-    }
+    const res = await callGemini(model, d).catch(() => null);
+    if (!res?.ok) { console.warn(`[design] ${model}: ${res ? res.status : "no answer"}`); continue; }
+    const json = await res.json().catch(() => null);
+    const raw = json?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
+    const out = Output.safeParse((() => { try { return JSON.parse(raw); } catch { return null; } })());
+    const svg = out.success && sanitizeSvg(out.data.svg);
+    if (out.success && svg) return { title: out.data.title, svg, model };
+    console.warn(`[design] ${model}: no usable design`);
   }
-  return fallback(d, reason);
+  return null;
+}
+
+// Everything starts at once and the best result that is ready in time wins: a real picture, then
+// the bigger vector model (often 30 s or more, or too busy), then the fast one (about 10 s).
+const VECTOR_WAIT_MS = 14_000; // how long a finished fast design waits for the bigger model
+
+async function gemini(d: z.infer<typeof Input>) {
+  const big = geminiVector(d, [process.env.GEMINI_MODEL || "gemini-3.5-flash"]);
+  const fast = geminiVector(d, ["gemini-3.5-flash-lite", "gemini-3-flash-preview"]);
+  const vector = (async () => (await Promise.race([big, sleep(VECTOR_WAIT_MS)])) ?? (await Promise.race([fast, big.then((v) => v ?? fast)])) ?? big)();
+
+  const img = await Promise.race([geminiImage(d).catch(() => null), sleep(DEADLINE_MS - 2000)]);
+  if (img) return Response.json({ ai: true, provider: "gemini-image", title: img.title, svg: img.svg });
+  const v = await vector;
+  return v ? Response.json({ ai: true, provider: "gemini", ...v }) : fallback(d, "gemini_error");
 }
 
 function callGemini(model: string, d: z.infer<typeof Input>) {
@@ -199,9 +208,10 @@ function callGemini(model: string, d: z.infer<typeof Input>) {
           properties: { title: { type: "STRING" }, svg: { type: "STRING" } },
           required: ["title", "svg"],
         },
+        ...(model.includes("lite") ? {} : { thinkingConfig: { thinkingLevel: "low" } }),
       },
     }),
-    signal: AbortSignal.timeout(90_000),
+    signal: AbortSignal.timeout(DEADLINE_MS),
   });
 }
 
@@ -227,8 +237,6 @@ export async function POST(req: Request) {
 async function generate(d: z.infer<typeof Input>): Promise<Response> {
   if (process.env.GEMINI_API_KEY) {
     try {
-      const img = await geminiImage(d).catch(() => null);
-      if (img) return Response.json({ ai: true, provider: "gemini-image", title: img.title, svg: img.svg });
       return await gemini(d);
     } catch {
       return fallback(d, "gemini_error");
